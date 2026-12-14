@@ -1,0 +1,51 @@
+doctor_id,name,specialization,department,contact,experience_years
+D0001,Dr. Odika Madan,Neurology,Neurology,+912151448014,23
+D0002,Dr. Ikshita Khurana,Cardiology,Cardiology,5659956349,29
+D0003,Dr. Sachi Kashyap,Orthopedics,Orthopedics,6566226669,4
+D0004,Dr. Simon Sundaram,Gynecology,Gynecology,06444906505,6
+D0005,Dr. Krishna Ram,Cardiology,Cardiology,8583479626,14
+D0006,Dr. Atharv Nazareth,Dermatology,Dermatology,+915537351878,27
+D0007,Dr. Ekantika Hegde,Neurology,Neurology,03486893033,28
+D0008,Dr. Raghav Muni,Cardiology,Cardiology,02505526446,8
+D0009,Dr. Ranbir Saran,Gynecology,Gynecology,5395285011,25
+D0010,Dr. Indali Viswanathan,Orthopedics,Orthopedics,08463617895,15
+D0011,Dr. Onveer Vala,Pediatrics,Pediatrics,01490974406,16
+D0012,Dr. Geetika Cheema,Neurology,Neurology,4886946321,4
+D0013,Dr. Kai Walia,Neurology,Neurology,+913680341384,8
+D0014,Dr. Nachiket Barad,Gynecology,Gynecology,3721383572,9
+D0015,Dr. Bhavna Swaminathan,Neurology,Neurology,2425336540,17
+D0016,Dr. Kamala Kanda,ENT,ENT,+910882401539,30
+D0017,Dr. Kamya Handa,Gynecology,Gynecology,1449624442,4
+D0018,Dr. Teerth Apte,Gynecology,Gynecology,2105023584,30
+D0019,Dr. Henry Anand,Neurology,Neurology,+913366655089,1
+D0020,Dr. Yoshita Kulkarni,Oncology,Oncology,09846537103,7
+D0021,Dr. Aarnav Pai,Cardiology,Cardiology,+919262487342,1
+D0022,Dr. Jai Rastogi,Oncology,Oncology,+917804979437,1
+D0023,Dr. Zayan Sami,Oncology,Oncology,+918230919603,9
+D0024,Dr. Nidhi Menon,Dermatology,Dermatology,+911715841178,10
+D0025,Dr. Xalak Aurora,ENT,ENT,6451677525,21
+D0026,Dr. Nirja Saini,General Medicine,General Medicine,+915687999305,23
+D0027,Dr. Nihal Dalal,General Medicine,General Medicine,08285432369,26
+D0028,Dr. Jagdish Sengupta,Dermatology,Dermatology,+914962912450,21
+D0029,Dr. Pahal Bajaj,Dermatology,Dermatology,1926525327,14
+D0030,Dr. Qabil Madan,Orthopedics,Orthopedics,+910083137118,23
+D0031,Dr. Daksha Chada,Oncology,Oncology,+913669394199,16
+D0032,Dr. Ekanta Sura,ENT,ENT,+917085257313,16
+D0033,Dr. Arya Patel,Gynecology,Gynecology,7511527450,16
+D0034,Dr. Sarthak Johal,General Medicine,General Medicine,0622218686,6
+D0035,Dr. Priya Bava,Cardiology,Cardiology,6933688397,27
+D0036,Dr. Balveer Chad,Cardiology,Cardiology,+910960413106,1
+D0037,Dr. Yachana Contractor,Orthopedics,Orthopedics,0712831559,11
+D0038,Dr. Tanveer Iyengar,Neurology,Neurology,02616214593,28
+D0039,Dr. Raagini Ram,Gynecology,Gynecology,+917885512308,12
+D0040,Dr. Rehaan Babu,Neurology,Neurology,+910507099828,12
+D0041,Dr. Kashish Rana,Pediatrics,Pediatrics,+914062681952,8
+D0042,Dr. Krish Badami,Dermatology,Dermatology,3061834708,17
+D0043,Dr. Tanvi Mody,Oncology,Oncology,01826813494,23
+D0044,Dr. Hemani Agrawal,Dermatology,Dermatology,9647829951,7
+D0045,Dr. Dhriti Basu,Orthopedics,Orthopedics,04072437148,30
+D0046,Dr. Vinaya Mittal,Neurology,Neurology,+910610230956,24
+D0047,Dr. Viraj Kulkarni,ENT,ENT,0686386461,19
+D0048,Dr. Anay Ganesh,Oncology,Oncology,+915323390632,29
+D0049,Dr. Yauvani Hayre,Gynecology,Gynecology,6174673633,10
+D0050,Dr. Fitan Madan,Pediatrics,Pediatrics,+919295592144,23

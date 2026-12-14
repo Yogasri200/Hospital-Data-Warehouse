@@ -1,0 +1,11 @@
+Flask
+pymongo
+psycopg2-binary
+pandas
+numpy
+scikit-learn
+mlxtend
+SQLAlchemy
+streamlit
+plotly
+Faker
