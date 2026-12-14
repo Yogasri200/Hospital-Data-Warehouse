@@ -8,7 +8,7 @@ A hospital data project that combines a **Flask web app** (MongoDB), a **Postgre
 - **ETL pipeline** – extract → transform (dedupe, trim, type-cast) → load into a star schema
 - **PostgreSQL warehouse** (`hospital_dw`) – patient, doctor, date and treatment dimensions with treatment and appointment facts
 - **Flask web app** – pages for patients, doctors, appointments and treatments, backed by MongoDB CRUD models
-- **Analytics dashboard** – KPIs, cost by department, disease, treatment type and year
+- **Analytics dashboard** – KPIs (treatments, cost, average cost, total patients), cost by department, disease, treatment type and year, plus appointment status
 - **Data mining** – K-Means patient clustering and doctor workload analysis
 
 ## Tech Stack
@@ -137,3 +137,110 @@ python mining/doctor_workload.py       # doctor workload
 ## Author
 
 Built as a Data Warehousing & Data Mining project.
+
+## Project Output
+
+> Figures below were computed with the project's own logic on the included `data/*.csv` files. Warehouse views are not in the repo, so the dashboard numbers are derived directly from `treatments.csv`.
+
+### Dataset
+
+| Entity | Records |
+|---|---|
+| Patients | 500 |
+| Doctors | 50 |
+| Appointments | 2,000 |
+| Treatments | 2,000 |
+
+### Dashboard KPIs
+
+| Total Treatments | Total Cost | Average Cost | Minimum | Maximum |
+|---|---|---|---|---|
+| 2,000 | ₹25,447,811 | ₹12,723.91 | ₹500 | ₹24,949 |
+
+### Top 5 departments by total cost
+
+| Department | Treatments | Total Cost (₹) | Avg Cost (₹) |
+|---|---|---|---|
+| Pediatrics | 426 | 5,637,187 | 13,232.83 |
+| Cardiology | 361 | 4,630,477 | 12,826.81 |
+| Neurology | 275 | 3,484,781 | 12,671.93 |
+| Gynecology | 229 | 2,735,711 | 11,946.34 |
+| ENT | 152 | 2,006,045 | 13,197.66 |
+
+### Top 5 diseases by total cost
+
+| Disease | Treatments | Total Cost (₹) | Avg Cost (₹) |
+|---|---|---|---|
+| Arthritis | 185 | 2,478,574 | 13,397.70 |
+| Migraine | 190 | 2,340,563 | 12,318.75 |
+| Skin Allergy | 165 | 2,229,978 | 13,515.02 |
+| Diabetes | 173 | 2,203,867 | 12,739.12 |
+| Asthma | 169 | 2,156,377 | 12,759.63 |
+
+### Top 5 treatment types by total cost
+
+| Treatment | Count | Total Cost (₹) | Avg Cost (₹) |
+|---|---|---|---|
+| Follow-up Treatment | 303 | 3,874,978 | 12,788.71 |
+| Lifestyle Management | 302 | 3,810,504 | 12,617.56 |
+| Diagnostic Test | 298 | 3,757,847 | 12,610.22 |
+| Surgery | 299 | 3,640,704 | 12,176.27 |
+| Regular Checkup | 281 | 3,637,512 | 12,944.88 |
+
+### Yearly trend
+
+| Year | Treatments | Total Cost (₹) | Avg Cost (₹) |
+|---|---|---|---|
+| 2025 | 1,240 | 15,832,577 | 12,768.21 |
+| 2026 | 760 | 9,615,234 | 12,651.62 |
+
+### Appointment status
+
+| Status | Count |
+|---|---|
+| No Show | 520 |
+| Completed | 504 |
+| Scheduled | 489 |
+| Cancelled | 487 |
+
+### Patient clustering (K-Means, k = 3, `random_state=42`)
+
+| Cluster | Patients | Avg Age | Avg Treatments | Total Cost (₹) |
+|---|---|---|---|---|
+| 0 | 203 | 44.44 | 2.30 | 4,799,137 |
+| 1 | 207 | 42.61 | 4.48 | 11,881,059 |
+| 2 | 90 | 41.91 | 6.74 | 8,767,615 |
+
+Clusters are driven mainly by treatment count and total spend: low-use, mid-use and high-frequency patients. Age differs little between them.
+
+### Screens
+
+> Captured from the running Flask app (`http://127.0.0.1:5000`). Totals on the live dashboard (e.g. ₹25,715,898 across 2,000 treatments) differ slightly from the CSV-derived tables above because the Postgres warehouse also holds a few manually added sample records.
+
+**Dashboard – KPIs, department cost and disease split**
+
+![Dashboard overview](docs/dashboard_overview.png)
+
+**Dashboard – treatment type, yearly trend and appointment status**
+
+![Dashboard charts](docs/dashboard_charts.png)
+
+**Home**
+
+![Home](docs/home.png)
+
+**Patients**
+
+![Patients](docs/patients.png)
+
+**Doctors**
+
+![Doctors](docs/doctors.png)
+
+**Appointments**
+
+![Appointments](docs/appointments.png)
+
+**Treatments**
+
+![Treatments](docs/treatments.png)
