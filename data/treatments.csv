@@ -1,0 +1,2001 @@
+record_id,patient_id,doctor_id,diagnosis,treatment,department,date,treatment_cost
+T00001,P0066,D0022,Hypertension,Lifestyle Management,Pediatrics,2026-03-07,23157
+T00002,P0441,D0041,Diabetes,Physiotherapy,Oncology,2025-02-10,12951
+T00003,P0052,D0031,Fever,Surgery,Neurology,2026-06-25,4002
+T00004,P0184,D0025,Arthritis,Lifestyle Management,Cardiology,2025-11-04,16816
+T00005,P0437,D0026,Back Pain,Physiotherapy,Pediatrics,2025-01-27,7402
+T00006,P0269,D0048,Migraine,Surgery,Orthopedics,2025-06-16,6688
+T00007,P0474,D0021,Hypertension,Follow-up Treatment,Dermatology,2025-02-26,12517
+T00008,P0100,D0034,Fever,Diagnostic Test,General Medicine,2026-01-06,18496
+T00009,P0444,D0014,Fever,Follow-up Treatment,Gynecology,2025-11-24,19918
+T00010,P0368,D0012,Skin Allergy,Medication,Cardiology,2025-06-04,12350
+T00011,P0285,D0030,Back Pain,Diagnostic Test,Gynecology,2026-04-05,1164
+T00012,P0311,D0033,Hypertension,Lifestyle Management,Oncology,2026-02-09,1798
+T00013,P0087,D0006,Hypertension,Medication,Cardiology,2025-12-31,23931
+T00014,P0083,D0016,Asthma,Lifestyle Management,Cardiology,2025-11-13,14979
+T00015,P0259,D0021,Diabetes,Diagnostic Test,Dermatology,2025-11-07,1025
+T00016,P0365,D0009,Gastritis,Diagnostic Test,Gynecology,2025-05-22,11389
+T00017,P0172,D0029,Asthma,Surgery,ENT,2025-08-18,15514
+T00018,P0121,D0033,Fever,Regular Checkup,Oncology,2025-02-23,19659
+T00019,P0286,D0012,Diabetes,Follow-up Treatment,Cardiology,2026-03-31,11197
+T00020,P0162,D0046,Back Pain,Lifestyle Management,General Medicine,2025-10-13,7708
+T00021,P0094,D0036,Fever,Physiotherapy,Gynecology,2026-02-09,18202
+T00022,P0262,D0034,Respiratory Infection,Follow-up Treatment,General Medicine,2025-06-16,16146
+T00023,P0403,D0046,Gastritis,Lifestyle Management,General Medicine,2025-09-09,8597
+T00024,P0390,D0004,Heart Disease,Follow-up Treatment,Pediatrics,2025-01-19,20531
+T00025,P0309,D0029,Asthma,Regular Checkup,ENT,2025-04-24,14331
+T00026,P0413,D0020,Heart Disease,Medication,Dermatology,2026-03-14,12023
+T00027,P0181,D0048,Respiratory Infection,Physiotherapy,Orthopedics,2025-12-02,1769
+T00028,P0282,D0047,Arthritis,Diagnostic Test,Oncology,2025-11-23,3401
+T00029,P0405,D0018,Hypertension,Diagnostic Test,Neurology,2025-12-01,17708
+T00030,P0315,D0044,Heart Disease,Follow-up Treatment,Pediatrics,2026-06-13,7557
+T00031,P0119,D0023,Migraine,Diagnostic Test,ENT,2025-11-01,7875
+T00032,P0040,D0016,Gastritis,Follow-up Treatment,Cardiology,2025-05-29,1024
+T00033,P0216,D0023,Respiratory Infection,Physiotherapy,ENT,2025-07-31,21959
+T00034,P0077,D0043,Migraine,Lifestyle Management,Gastroenterology,2025-08-20,14016
+T00035,P0373,D0045,Gastritis,Surgery,Orthopedics,2025-03-04,23749
+T00036,P0214,D0039,Asthma,Regular Checkup,Pediatrics,2025-03-05,18117
+T00037,P0423,D0035,Fever,Lifestyle Management,Pediatrics,2025-07-31,15741
+T00038,P0454,D0026,Hypertension,Lifestyle Management,Pediatrics,2025-11-20,5651
+T00039,P0149,D0006,Arthritis,Surgery,Cardiology,2025-02-07,8665
+T00040,P0288,D0041,Heart Disease,Diagnostic Test,Oncology,2025-11-18,7206
+T00041,P0129,D0037,Fever,Regular Checkup,Pediatrics,2025-04-07,7235
+T00042,P0376,D0016,Migraine,Follow-up Treatment,Cardiology,2025-09-13,13175
+T00043,P0482,D0037,Migraine,Lifestyle Management,Pediatrics,2025-12-15,4455
+T00044,P0123,D0046,Thyroid Disorder,Surgery,General Medicine,2026-03-02,23918
+T00045,P0130,D0002,Migraine,Surgery,General Medicine,2026-01-08,4939
+T00046,P0195,D0018,Skin Allergy,Lifestyle Management,Neurology,2025-12-18,13586
+T00047,P0370,D0007,Migraine,Medication,Gynecology,2025-04-02,24767
+T00048,P0210,D0033,Thyroid Disorder,Physiotherapy,Oncology,2025-05-01,6341
+T00049,P0422,D0008,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-09-01,8442
+T00050,P0419,D0039,Gastritis,Regular Checkup,Pediatrics,2025-08-01,24617
+T00051,P0448,D0035,Hypertension,Regular Checkup,Pediatrics,2025-10-13,18121
+T00052,P0379,D0025,Respiratory Infection,Lifestyle Management,Cardiology,2025-05-27,6776
+T00053,P0174,D0022,Heart Disease,Medication,Pediatrics,2026-08-17,21405
+T00054,P0410,D0014,Skin Allergy,Regular Checkup,Gynecology,2026-03-27,15759
+T00055,P0283,D0031,Gastritis,Physiotherapy,Neurology,2025-12-12,12817
+T00056,P0375,D0038,Thyroid Disorder,Follow-up Treatment,Neurology,2026-05-02,10191
+T00057,P0077,D0028,Thyroid Disorder,Follow-up Treatment,Cardiology,2025-05-11,8338
+T00058,P0395,D0035,Fever,Follow-up Treatment,Pediatrics,2026-01-30,12101
+T00059,P0457,D0007,Gastritis,Medication,Gynecology,2025-02-19,15359
+T00060,P0153,D0039,Migraine,Physiotherapy,Pediatrics,2025-02-10,7431
+T00061,P0406,D0023,Gastritis,Lifestyle Management,ENT,2026-02-26,7925
+T00062,P0013,D0037,Fever,Regular Checkup,Pediatrics,2025-01-19,677
+T00063,P0466,D0046,Migraine,Physiotherapy,General Medicine,2025-12-07,20159
+T00064,P0267,D0012,Respiratory Infection,Diagnostic Test,Cardiology,2026-07-29,2986
+T00065,P0268,D0050,Back Pain,Follow-up Treatment,Dermatology,2025-03-12,1663
+T00066,P0403,D0013,Arthritis,Lifestyle Management,Cardiology,2026-04-15,3259
+T00067,P0145,D0044,Skin Allergy,Medication,Pediatrics,2026-03-08,19830
+T00068,P0496,D0017,Back Pain,Follow-up Treatment,Pediatrics,2025-09-01,7803
+T00069,P0072,D0001,Heart Disease,Diagnostic Test,Pediatrics,2025-11-13,7474
+T00070,P0104,D0011,Thyroid Disorder,Lifestyle Management,Gynecology,2026-04-18,10345
+T00071,P0348,D0004,Diabetes,Diagnostic Test,Pediatrics,2026-02-02,21522
+T00072,P0393,D0015,Respiratory Infection,Surgery,Neurology,2026-01-16,21095
+T00073,P0466,D0007,Gastritis,Physiotherapy,Gynecology,2025-12-27,15054
+T00074,P0114,D0004,Gastritis,Regular Checkup,Pediatrics,2025-03-27,3509
+T00075,P0256,D0009,Migraine,Diagnostic Test,Gynecology,2025-10-23,11777
+T00076,P0391,D0016,Arthritis,Regular Checkup,Cardiology,2026-07-13,2383
+T00077,P0073,D0013,Arthritis,Follow-up Treatment,Cardiology,2026-08-09,2437
+T00078,P0008,D0027,Back Pain,Regular Checkup,Cardiology,2025-05-20,7771
+T00079,P0428,D0025,Thyroid Disorder,Physiotherapy,Cardiology,2025-05-28,16955
+T00080,P0487,D0030,Respiratory Infection,Medication,Gynecology,2026-06-29,4963
+T00081,P0356,D0013,Migraine,Physiotherapy,Cardiology,2025-10-18,18372
+T00082,P0460,D0040,Arthritis,Physiotherapy,Gastroenterology,2025-03-26,7381
+T00083,P0234,D0049,Thyroid Disorder,Surgery,Neurology,2026-04-11,17302
+T00084,P0449,D0015,Respiratory Infection,Follow-up Treatment,Neurology,2025-03-19,24066
+T00085,P0013,D0029,Back Pain,Lifestyle Management,ENT,2025-04-24,6333
+T00086,P0194,D0048,Skin Allergy,Follow-up Treatment,Orthopedics,2026-03-30,21696
+T00087,P0111,D0028,Diabetes,Follow-up Treatment,Cardiology,2025-05-15,12232
+T00088,P0428,D0023,Asthma,Diagnostic Test,ENT,2025-01-27,13628
+T00089,P0418,D0033,Gastritis,Surgery,Oncology,2026-01-22,8256
+T00090,P0408,D0039,Asthma,Diagnostic Test,Pediatrics,2025-04-01,5948
+T00091,P0434,D0012,Fever,Medication,Cardiology,2026-03-21,10813
+T00092,P0018,D0043,Migraine,Medication,Gastroenterology,2025-11-06,12390
+T00093,P0158,D0004,Diabetes,Medication,Pediatrics,2025-01-20,5314
+T00094,P0009,D0024,Back Pain,Follow-up Treatment,Neurology,2025-06-01,6970
+T00095,P0449,D0024,Thyroid Disorder,Follow-up Treatment,Neurology,2025-12-29,5865
+T00096,P0007,D0046,Heart Disease,Follow-up Treatment,General Medicine,2025-12-13,11593
+T00097,P0094,D0011,Thyroid Disorder,Diagnostic Test,Gynecology,2025-10-01,2013
+T00098,P0337,D0031,Fever,Regular Checkup,Neurology,2026-04-01,3421
+T00099,P0342,D0014,Skin Allergy,Diagnostic Test,Gynecology,2025-11-26,9056
+T00100,P0155,D0006,Arthritis,Medication,Cardiology,2026-06-10,2750
+T00101,P0242,D0045,Skin Allergy,Lifestyle Management,Orthopedics,2026-03-18,6661
+T00102,P0247,D0043,Skin Allergy,Diagnostic Test,Gastroenterology,2026-01-31,15488
+T00103,P0016,D0050,Gastritis,Physiotherapy,Dermatology,2026-08-16,19544
+T00104,P0468,D0013,Back Pain,Medication,Cardiology,2025-02-19,24791
+T00105,P0214,D0019,Gastritis,Regular Checkup,ENT,2025-02-07,21830
+T00106,P0346,D0042,Respiratory Infection,Surgery,Orthopedics,2025-06-18,20614
+T00107,P0227,D0033,Gastritis,Surgery,Oncology,2025-11-18,8322
+T00108,P0308,D0047,Arthritis,Lifestyle Management,Oncology,2025-06-28,15314
+T00109,P0065,D0050,Fever,Medication,Dermatology,2025-02-09,24646
+T00110,P0080,D0001,Asthma,Diagnostic Test,Pediatrics,2026-02-11,1485
+T00111,P0341,D0050,Heart Disease,Follow-up Treatment,Dermatology,2026-01-10,586
+T00112,P0161,D0012,Diabetes,Surgery,Cardiology,2026-08-18,16870
+T00113,P0446,D0023,Back Pain,Lifestyle Management,ENT,2025-07-07,9099
+T00114,P0429,D0048,Heart Disease,Follow-up Treatment,Orthopedics,2025-01-30,12846
+T00115,P0016,D0034,Arthritis,Lifestyle Management,General Medicine,2025-11-28,5094
+T00116,P0352,D0017,Gastritis,Lifestyle Management,Pediatrics,2025-07-06,10902
+T00117,P0428,D0018,Thyroid Disorder,Lifestyle Management,Neurology,2026-07-31,6119
+T00118,P0359,D0016,Migraine,Regular Checkup,Cardiology,2025-04-19,1982
+T00119,P0244,D0017,Thyroid Disorder,Physiotherapy,Pediatrics,2026-04-15,7219
+T00120,P0448,D0022,Asthma,Follow-up Treatment,Pediatrics,2026-01-31,19048
+T00121,P0167,D0044,Arthritis,Physiotherapy,Pediatrics,2025-04-20,10779
+T00122,P0088,D0041,Gastritis,Follow-up Treatment,Oncology,2026-08-09,15450
+T00123,P0072,D0003,Arthritis,Lifestyle Management,Pediatrics,2026-06-18,9108
+T00124,P0186,D0028,Migraine,Lifestyle Management,Cardiology,2025-10-29,6417
+T00125,P0002,D0040,Thyroid Disorder,Follow-up Treatment,Gastroenterology,2025-04-01,10334
+T00126,P0108,D0013,Back Pain,Regular Checkup,Cardiology,2025-04-28,9352
+T00127,P0291,D0009,Respiratory Infection,Physiotherapy,Gynecology,2025-11-20,20147
+T00128,P0264,D0045,Hypertension,Medication,Orthopedics,2026-03-06,11811
+T00129,P0254,D0045,Migraine,Diagnostic Test,Orthopedics,2026-02-07,10493
+T00130,P0206,D0015,Diabetes,Diagnostic Test,Neurology,2026-05-24,8713
+T00131,P0073,D0047,Migraine,Physiotherapy,Oncology,2025-07-08,14917
+T00132,P0027,D0024,Arthritis,Medication,Neurology,2025-07-24,19127
+T00133,P0194,D0006,Back Pain,Regular Checkup,Cardiology,2026-05-20,17309
+T00134,P0116,D0032,Back Pain,Follow-up Treatment,ENT,2025-05-25,12365
+T00135,P0201,D0002,Skin Allergy,Diagnostic Test,General Medicine,2025-05-14,4309
+T00136,P0356,D0004,Back Pain,Regular Checkup,Pediatrics,2025-05-12,18600
+T00137,P0263,D0031,Back Pain,Surgery,Neurology,2025-07-04,20009
+T00138,P0443,D0016,Hypertension,Surgery,Cardiology,2025-12-14,23267
+T00139,P0194,D0047,Asthma,Medication,Oncology,2025-05-28,16969
+T00140,P0440,D0041,Respiratory Infection,Physiotherapy,Oncology,2025-08-27,2000
+T00141,P0173,D0043,Migraine,Physiotherapy,Gastroenterology,2025-06-11,16942
+T00142,P0181,D0016,Gastritis,Physiotherapy,Cardiology,2025-03-11,17787
+T00143,P0188,D0046,Heart Disease,Surgery,General Medicine,2025-05-26,14244
+T00144,P0097,D0037,Respiratory Infection,Physiotherapy,Pediatrics,2025-01-30,20851
+T00145,P0155,D0014,Hypertension,Diagnostic Test,Gynecology,2025-01-08,15314
+T00146,P0347,D0023,Migraine,Follow-up Treatment,ENT,2025-11-29,8858
+T00147,P0476,D0043,Arthritis,Surgery,Gastroenterology,2025-10-17,21715
+T00148,P0024,D0025,Asthma,Physiotherapy,Cardiology,2025-02-19,15115
+T00149,P0484,D0045,Heart Disease,Surgery,Orthopedics,2026-04-06,24689
+T00150,P0389,D0044,Skin Allergy,Surgery,Pediatrics,2025-04-07,10422
+T00151,P0024,D0004,Diabetes,Lifestyle Management,Pediatrics,2025-01-17,12791
+T00152,P0257,D0016,Diabetes,Follow-up Treatment,Cardiology,2025-10-28,14466
+T00153,P0258,D0008,Migraine,Diagnostic Test,Pediatrics,2026-07-25,14887
+T00154,P0252,D0047,Thyroid Disorder,Lifestyle Management,Oncology,2026-05-16,3041
+T00155,P0273,D0050,Hypertension,Follow-up Treatment,Dermatology,2025-06-24,11651
+T00156,P0447,D0024,Asthma,Surgery,Neurology,2026-07-15,22517
+T00157,P0425,D0040,Arthritis,Surgery,Gastroenterology,2025-09-30,4108
+T00158,P0160,D0039,Diabetes,Physiotherapy,Pediatrics,2026-02-27,12778
+T00159,P0461,D0027,Diabetes,Physiotherapy,Cardiology,2025-03-12,8516
+T00160,P0356,D0029,Heart Disease,Medication,ENT,2025-10-19,19016
+T00161,P0300,D0015,Arthritis,Regular Checkup,Neurology,2025-11-28,12703
+T00162,P0426,D0029,Skin Allergy,Medication,ENT,2026-06-13,7900
+T00163,P0014,D0011,Respiratory Infection,Physiotherapy,Gynecology,2025-08-26,3577
+T00164,P0169,D0042,Diabetes,Diagnostic Test,Orthopedics,2025-02-27,24601
+T00165,P0086,D0019,Gastritis,Surgery,ENT,2026-08-06,20571
+T00166,P0254,D0029,Heart Disease,Diagnostic Test,ENT,2025-04-04,22174
+T00167,P0025,D0042,Diabetes,Diagnostic Test,Orthopedics,2025-11-11,6007
+T00168,P0250,D0041,Gastritis,Regular Checkup,Oncology,2025-08-26,2834
+T00169,P0378,D0016,Arthritis,Follow-up Treatment,Cardiology,2025-05-26,18131
+T00170,P0452,D0004,Diabetes,Medication,Pediatrics,2025-02-03,17503
+T00171,P0309,D0042,Respiratory Infection,Medication,Orthopedics,2025-11-27,10264
+T00172,P0345,D0039,Asthma,Follow-up Treatment,Pediatrics,2025-11-20,12617
+T00173,P0274,D0010,Heart Disease,Medication,Cardiology,2025-10-17,5758
+T00174,P0177,D0030,Hypertension,Regular Checkup,Gynecology,2025-10-25,15876
+T00175,P0383,D0045,Hypertension,Medication,Orthopedics,2025-10-13,7465
+T00176,P0124,D0036,Gastritis,Surgery,Gynecology,2025-11-08,9806
+T00177,P0418,D0042,Diabetes,Lifestyle Management,Orthopedics,2025-04-03,11553
+T00178,P0301,D0033,Skin Allergy,Regular Checkup,Oncology,2025-11-21,6861
+T00179,P0340,D0027,Hypertension,Surgery,Cardiology,2025-06-10,24499
+T00180,P0236,D0002,Thyroid Disorder,Regular Checkup,General Medicine,2025-09-22,18016
+T00181,P0382,D0021,Migraine,Regular Checkup,Dermatology,2025-11-01,19831
+T00182,P0272,D0032,Hypertension,Diagnostic Test,ENT,2026-03-29,24417
+T00183,P0176,D0023,Back Pain,Lifestyle Management,ENT,2025-11-19,15276
+T00184,P0185,D0026,Hypertension,Follow-up Treatment,Pediatrics,2026-07-29,1042
+T00185,P0177,D0027,Skin Allergy,Regular Checkup,Cardiology,2025-09-14,1854
+T00186,P0486,D0013,Back Pain,Diagnostic Test,Cardiology,2025-03-15,23020
+T00187,P0223,D0018,Heart Disease,Surgery,Neurology,2025-11-09,4164
+T00188,P0171,D0015,Migraine,Regular Checkup,Neurology,2026-01-26,21623
+T00189,P0049,D0022,Diabetes,Diagnostic Test,Pediatrics,2025-02-07,22835
+T00190,P0042,D0002,Hypertension,Surgery,General Medicine,2026-07-26,9495
+T00191,P0183,D0031,Hypertension,Follow-up Treatment,Neurology,2026-04-23,4085
+T00192,P0381,D0038,Skin Allergy,Diagnostic Test,Neurology,2025-12-16,7386
+T00193,P0203,D0023,Diabetes,Follow-up Treatment,ENT,2025-05-16,13069
+T00194,P0006,D0015,Asthma,Diagnostic Test,Neurology,2025-05-05,4777
+T00195,P0284,D0038,Skin Allergy,Medication,Neurology,2025-02-06,11500
+T00196,P0342,D0012,Back Pain,Follow-up Treatment,Cardiology,2026-03-20,1011
+T00197,P0301,D0035,Arthritis,Physiotherapy,Pediatrics,2025-01-23,22995
+T00198,P0137,D0034,Hypertension,Surgery,General Medicine,2025-09-07,18033
+T00199,P0451,D0034,Heart Disease,Follow-up Treatment,General Medicine,2025-06-21,11101
+T00200,P0482,D0017,Skin Allergy,Surgery,Pediatrics,2025-08-31,1052
+T00201,P0469,D0035,Respiratory Infection,Lifestyle Management,Pediatrics,2026-02-16,20113
+T00202,P0270,D0027,Heart Disease,Regular Checkup,Cardiology,2025-06-06,13866
+T00203,P0137,D0001,Thyroid Disorder,Regular Checkup,Pediatrics,2025-12-01,18488
+T00204,P0236,D0010,Gastritis,Follow-up Treatment,Cardiology,2025-01-10,3144
+T00205,P0211,D0026,Hypertension,Medication,Pediatrics,2025-12-01,14443
+T00206,P0472,D0021,Migraine,Physiotherapy,Dermatology,2025-07-13,11248
+T00207,P0384,D0004,Thyroid Disorder,Surgery,Pediatrics,2026-07-23,9226
+T00208,P0174,D0041,Fever,Diagnostic Test,Oncology,2025-11-07,13960
+T00209,P0036,D0023,Migraine,Surgery,ENT,2025-08-24,11480
+T00210,P0389,D0004,Asthma,Physiotherapy,Pediatrics,2026-06-09,10152
+T00211,P0487,D0022,Thyroid Disorder,Medication,Pediatrics,2025-11-25,15643
+T00212,P0235,D0015,Hypertension,Follow-up Treatment,Neurology,2025-05-22,9440
+T00213,P0196,D0010,Fever,Regular Checkup,Cardiology,2026-01-13,21640
+T00214,P0350,D0043,Fever,Regular Checkup,Gastroenterology,2025-08-20,1531
+T00215,P0486,D0003,Fever,Follow-up Treatment,Pediatrics,2025-08-31,2983
+T00216,P0133,D0025,Diabetes,Follow-up Treatment,Cardiology,2026-06-12,18897
+T00217,P0391,D0013,Thyroid Disorder,Follow-up Treatment,Cardiology,2025-12-24,8679
+T00218,P0170,D0050,Arthritis,Diagnostic Test,Dermatology,2025-01-06,5139
+T00219,P0132,D0042,Migraine,Follow-up Treatment,Orthopedics,2025-02-02,3716
+T00220,P0017,D0021,Arthritis,Follow-up Treatment,Dermatology,2026-01-15,626
+T00221,P0345,D0003,Respiratory Infection,Lifestyle Management,Pediatrics,2026-01-25,7785
+T00222,P0163,D0004,Diabetes,Regular Checkup,Pediatrics,2025-03-24,21727
+T00223,P0452,D0002,Respiratory Infection,Physiotherapy,General Medicine,2026-01-03,2125
+T00224,P0339,D0048,Migraine,Regular Checkup,Orthopedics,2025-08-07,16005
+T00225,P0019,D0044,Fever,Lifestyle Management,Pediatrics,2026-07-25,1948
+T00226,P0261,D0041,Skin Allergy,Diagnostic Test,Oncology,2025-06-22,12246
+T00227,P0131,D0043,Arthritis,Diagnostic Test,Gastroenterology,2026-01-13,3078
+T00228,P0112,D0034,Arthritis,Lifestyle Management,General Medicine,2025-04-02,17631
+T00229,P0164,D0049,Gastritis,Regular Checkup,Neurology,2025-09-22,15082
+T00230,P0044,D0034,Respiratory Infection,Diagnostic Test,General Medicine,2026-08-08,8692
+T00231,P0322,D0045,Arthritis,Physiotherapy,Orthopedics,2025-05-21,4414
+T00232,P0301,D0017,Respiratory Infection,Diagnostic Test,Pediatrics,2026-01-30,20009
+T00233,P0146,D0013,Hypertension,Follow-up Treatment,Cardiology,2025-10-10,4096
+T00234,P0228,D0044,Hypertension,Lifestyle Management,Pediatrics,2025-03-22,16603
+T00235,P0493,D0033,Arthritis,Follow-up Treatment,Oncology,2025-03-29,19309
+T00236,P0060,D0037,Skin Allergy,Surgery,Pediatrics,2025-06-01,8099
+T00237,P0171,D0040,Hypertension,Regular Checkup,Gastroenterology,2025-01-24,21831
+T00238,P0203,D0006,Heart Disease,Physiotherapy,Cardiology,2026-07-13,1563
+T00239,P0031,D0023,Heart Disease,Lifestyle Management,ENT,2025-12-21,20348
+T00240,P0247,D0024,Heart Disease,Follow-up Treatment,Neurology,2025-03-11,23638
+T00241,P0345,D0008,Migraine,Regular Checkup,Pediatrics,2025-10-26,15047
+T00242,P0446,D0048,Diabetes,Lifestyle Management,Orthopedics,2026-02-15,22250
+T00243,P0215,D0028,Respiratory Infection,Follow-up Treatment,Cardiology,2025-11-26,12776
+T00244,P0092,D0019,Gastritis,Surgery,ENT,2025-08-10,13288
+T00245,P0269,D0042,Fever,Surgery,Orthopedics,2026-07-06,22576
+T00246,P0423,D0037,Migraine,Follow-up Treatment,Pediatrics,2025-10-06,16782
+T00247,P0143,D0007,Asthma,Physiotherapy,Gynecology,2025-07-07,9024
+T00248,P0284,D0041,Hypertension,Surgery,Oncology,2025-04-25,13547
+T00249,P0491,D0007,Migraine,Diagnostic Test,Gynecology,2025-05-21,23153
+T00250,P0272,D0009,Heart Disease,Diagnostic Test,Gynecology,2026-06-13,11348
+T00251,P0130,D0012,Gastritis,Medication,Cardiology,2026-04-25,4855
+T00252,P0198,D0007,Skin Allergy,Lifestyle Management,Gynecology,2025-09-26,24299
+T00253,P0007,D0031,Diabetes,Regular Checkup,Neurology,2025-04-05,18768
+T00254,P0316,D0049,Fever,Medication,Neurology,2025-08-02,3612
+T00255,P0469,D0049,Back Pain,Surgery,Neurology,2025-04-12,12974
+T00256,P0114,D0030,Arthritis,Lifestyle Management,Gynecology,2025-11-04,18151
+T00257,P0367,D0043,Back Pain,Regular Checkup,Gastroenterology,2026-05-05,11031
+T00258,P0473,D0046,Asthma,Regular Checkup,General Medicine,2025-09-09,9035
+T00259,P0081,D0034,Thyroid Disorder,Regular Checkup,General Medicine,2026-08-13,9462
+T00260,P0126,D0003,Gastritis,Diagnostic Test,Pediatrics,2026-02-03,6532
+T00261,P0130,D0043,Skin Allergy,Medication,Gastroenterology,2025-10-26,16259
+T00262,P0377,D0033,Respiratory Infection,Physiotherapy,Oncology,2026-01-12,4352
+T00263,P0273,D0021,Arthritis,Diagnostic Test,Dermatology,2026-03-31,22605
+T00264,P0139,D0020,Fever,Medication,Dermatology,2025-07-22,18342
+T00265,P0213,D0018,Gastritis,Physiotherapy,Neurology,2025-03-25,8911
+T00266,P0184,D0012,Back Pain,Lifestyle Management,Cardiology,2026-03-27,17950
+T00267,P0248,D0008,Migraine,Diagnostic Test,Pediatrics,2025-11-09,17180
+T00268,P0316,D0044,Hypertension,Physiotherapy,Pediatrics,2025-05-19,22920
+T00269,P0084,D0029,Skin Allergy,Surgery,ENT,2025-04-17,15866
+T00270,P0457,D0005,Diabetes,Physiotherapy,Cardiology,2025-05-08,8673
+T00271,P0123,D0034,Arthritis,Surgery,General Medicine,2025-02-07,7821
+T00272,P0058,D0025,Heart Disease,Lifestyle Management,Cardiology,2025-02-16,13710
+T00273,P0212,D0043,Thyroid Disorder,Lifestyle Management,Gastroenterology,2025-09-23,9983
+T00274,P0276,D0046,Asthma,Surgery,General Medicine,2025-05-27,8430
+T00275,P0282,D0023,Heart Disease,Diagnostic Test,ENT,2025-03-13,11714
+T00276,P0022,D0021,Migraine,Follow-up Treatment,Dermatology,2025-05-12,693
+T00277,P0245,D0036,Arthritis,Physiotherapy,Gynecology,2025-04-19,7113
+T00278,P0058,D0026,Fever,Lifestyle Management,Pediatrics,2026-01-08,22739
+T00279,P0458,D0001,Asthma,Regular Checkup,Pediatrics,2026-06-27,21880
+T00280,P0191,D0005,Heart Disease,Regular Checkup,Cardiology,2026-05-02,11863
+T00281,P0401,D0016,Diabetes,Physiotherapy,Cardiology,2026-07-22,17321
+T00282,P0318,D0045,Migraine,Diagnostic Test,Orthopedics,2025-05-06,15358
+T00283,P0133,D0009,Heart Disease,Physiotherapy,Gynecology,2026-07-23,1799
+T00284,P0395,D0040,Diabetes,Diagnostic Test,Gastroenterology,2026-02-09,11562
+T00285,P0450,D0019,Back Pain,Diagnostic Test,ENT,2025-12-11,18317
+T00286,P0131,D0042,Diabetes,Regular Checkup,Orthopedics,2026-03-13,4300
+T00287,P0055,D0022,Heart Disease,Medication,Pediatrics,2025-03-29,3201
+T00288,P0012,D0017,Fever,Medication,Pediatrics,2026-03-02,14617
+T00289,P0260,D0028,Asthma,Physiotherapy,Cardiology,2025-10-06,13020
+T00290,P0090,D0018,Skin Allergy,Physiotherapy,Neurology,2025-03-24,21110
+T00291,P0016,D0009,Respiratory Infection,Physiotherapy,Gynecology,2026-04-24,4144
+T00292,P0009,D0024,Back Pain,Lifestyle Management,Neurology,2025-09-17,1736
+T00293,P0005,D0016,Hypertension,Follow-up Treatment,Cardiology,2025-06-15,13098
+T00294,P0253,D0023,Skin Allergy,Regular Checkup,ENT,2026-02-19,9279
+T00295,P0265,D0043,Back Pain,Diagnostic Test,Gastroenterology,2026-03-18,6998
+T00296,P0015,D0013,Heart Disease,Physiotherapy,Cardiology,2026-07-14,7935
+T00297,P0253,D0024,Gastritis,Surgery,Neurology,2026-07-02,20568
+T00298,P0333,D0032,Migraine,Follow-up Treatment,ENT,2025-09-16,738
+T00299,P0430,D0019,Hypertension,Physiotherapy,ENT,2025-02-01,14854
+T00300,P0345,D0009,Heart Disease,Medication,Gynecology,2025-03-23,15706
+T00301,P0250,D0029,Thyroid Disorder,Medication,ENT,2025-03-04,5023
+T00302,P0345,D0035,Thyroid Disorder,Medication,Pediatrics,2026-08-19,11192
+T00303,P0416,D0050,Back Pain,Physiotherapy,Dermatology,2026-04-19,2488
+T00304,P0280,D0047,Migraine,Follow-up Treatment,Oncology,2025-01-29,10709
+T00305,P0098,D0040,Heart Disease,Physiotherapy,Gastroenterology,2025-07-04,8307
+T00306,P0313,D0021,Migraine,Surgery,Dermatology,2025-09-03,13949
+T00307,P0214,D0023,Migraine,Lifestyle Management,ENT,2025-08-20,21123
+T00308,P0409,D0023,Thyroid Disorder,Physiotherapy,ENT,2026-04-14,3284
+T00309,P0037,D0017,Migraine,Lifestyle Management,Pediatrics,2025-05-17,14052
+T00310,P0192,D0026,Migraine,Diagnostic Test,Pediatrics,2025-11-09,3222
+T00311,P0472,D0040,Back Pain,Surgery,Gastroenterology,2026-04-26,1873
+T00312,P0047,D0050,Gastritis,Follow-up Treatment,Dermatology,2025-08-30,18649
+T00313,P0297,D0035,Gastritis,Diagnostic Test,Pediatrics,2026-05-03,24611
+T00314,P0046,D0003,Hypertension,Surgery,Pediatrics,2025-01-26,13838
+T00315,P0436,D0023,Arthritis,Surgery,ENT,2026-06-12,5497
+T00316,P0081,D0013,Hypertension,Medication,Cardiology,2025-01-06,6681
+T00317,P0448,D0013,Skin Allergy,Regular Checkup,Cardiology,2026-01-18,8415
+T00318,P0143,D0047,Back Pain,Surgery,Oncology,2025-07-29,1289
+T00319,P0134,D0017,Respiratory Infection,Diagnostic Test,Pediatrics,2026-08-15,17297
+T00320,P0334,D0046,Arthritis,Surgery,General Medicine,2026-03-12,2379
+T00321,P0009,D0014,Skin Allergy,Follow-up Treatment,Gynecology,2026-07-24,1700
+T00322,P0096,D0028,Asthma,Surgery,Cardiology,2025-01-27,10228
+T00323,P0140,D0018,Diabetes,Surgery,Neurology,2026-05-29,6277
+T00324,P0014,D0044,Arthritis,Regular Checkup,Pediatrics,2025-12-22,14855
+T00325,P0402,D0018,Diabetes,Regular Checkup,Neurology,2025-08-22,22270
+T00326,P0419,D0025,Fever,Surgery,Cardiology,2026-06-07,20301
+T00327,P0001,D0017,Asthma,Regular Checkup,Pediatrics,2025-03-09,6177
+T00328,P0471,D0037,Thyroid Disorder,Lifestyle Management,Pediatrics,2025-10-18,6116
+T00329,P0127,D0016,Back Pain,Surgery,Cardiology,2026-04-15,10087
+T00330,P0325,D0014,Thyroid Disorder,Follow-up Treatment,Gynecology,2025-05-24,4509
+T00331,P0018,D0014,Skin Allergy,Diagnostic Test,Gynecology,2025-05-16,23728
+T00332,P0292,D0009,Asthma,Follow-up Treatment,Gynecology,2025-12-23,19947
+T00333,P0270,D0044,Thyroid Disorder,Diagnostic Test,Pediatrics,2026-04-04,24792
+T00334,P0275,D0023,Diabetes,Medication,ENT,2026-01-04,13199
+T00335,P0483,D0046,Respiratory Infection,Lifestyle Management,General Medicine,2025-06-21,10219
+T00336,P0349,D0042,Diabetes,Surgery,Orthopedics,2025-07-28,12196
+T00337,P0489,D0018,Fever,Follow-up Treatment,Neurology,2025-10-06,10536
+T00338,P0171,D0038,Migraine,Medication,Neurology,2025-01-08,17949
+T00339,P0043,D0013,Diabetes,Regular Checkup,Cardiology,2025-09-24,8217
+T00340,P0449,D0032,Diabetes,Diagnostic Test,ENT,2025-01-21,9343
+T00341,P0299,D0005,Asthma,Medication,Cardiology,2026-01-10,24404
+T00342,P0283,D0020,Asthma,Diagnostic Test,Dermatology,2026-03-03,19524
+T00343,P0048,D0025,Back Pain,Regular Checkup,Cardiology,2026-02-01,17367
+T00344,P0400,D0050,Migraine,Lifestyle Management,Dermatology,2025-10-27,9251
+T00345,P0333,D0025,Respiratory Infection,Diagnostic Test,Cardiology,2026-05-22,14464
+T00346,P0402,D0022,Back Pain,Regular Checkup,Pediatrics,2025-04-08,5421
+T00347,P0428,D0040,Arthritis,Lifestyle Management,Gastroenterology,2026-02-20,18196
+T00348,P0099,D0037,Asthma,Diagnostic Test,Pediatrics,2026-06-10,15975
+T00349,P0359,D0031,Fever,Medication,Neurology,2025-10-11,523
+T00350,P0353,D0004,Fever,Surgery,Pediatrics,2025-08-09,15711
+T00351,P0217,D0030,Migraine,Regular Checkup,Gynecology,2025-12-27,4921
+T00352,P0117,D0021,Hypertension,Lifestyle Management,Dermatology,2025-07-14,13379
+T00353,P0477,D0038,Heart Disease,Medication,Neurology,2026-01-19,24840
+T00354,P0335,D0050,Asthma,Physiotherapy,Dermatology,2025-08-23,22396
+T00355,P0278,D0021,Thyroid Disorder,Physiotherapy,Dermatology,2026-01-01,3760
+T00356,P0264,D0041,Diabetes,Surgery,Oncology,2026-01-22,15637
+T00357,P0349,D0028,Skin Allergy,Lifestyle Management,Cardiology,2026-01-08,6917
+T00358,P0362,D0041,Asthma,Follow-up Treatment,Oncology,2025-10-11,13960
+T00359,P0344,D0015,Back Pain,Lifestyle Management,Neurology,2026-03-12,23624
+T00360,P0170,D0023,Respiratory Infection,Follow-up Treatment,ENT,2026-03-06,707
+T00361,P0198,D0028,Gastritis,Lifestyle Management,Cardiology,2025-06-30,6441
+T00362,P0366,D0003,Back Pain,Follow-up Treatment,Pediatrics,2026-06-06,9965
+T00363,P0261,D0016,Arthritis,Surgery,Cardiology,2026-07-11,10250
+T00364,P0182,D0004,Asthma,Surgery,Pediatrics,2025-10-29,9546
+T00365,P0169,D0021,Fever,Diagnostic Test,Dermatology,2026-07-18,2883
+T00366,P0330,D0038,Respiratory Infection,Surgery,Neurology,2025-09-28,18596
+T00367,P0158,D0025,Arthritis,Diagnostic Test,Cardiology,2026-01-02,19726
+T00368,P0494,D0048,Asthma,Physiotherapy,Orthopedics,2026-01-06,9368
+T00369,P0019,D0046,Fever,Lifestyle Management,General Medicine,2026-01-01,15723
+T00370,P0104,D0039,Migraine,Surgery,Pediatrics,2026-02-28,1361
+T00371,P0394,D0037,Diabetes,Diagnostic Test,Pediatrics,2025-06-28,11719
+T00372,P0080,D0009,Hypertension,Regular Checkup,Gynecology,2025-03-21,10954
+T00373,P0334,D0019,Hypertension,Surgery,ENT,2025-04-14,11531
+T00374,P0447,D0014,Migraine,Follow-up Treatment,Gynecology,2026-05-17,5385
+T00375,P0376,D0014,Arthritis,Lifestyle Management,Gynecology,2026-04-24,2849
+T00376,P0157,D0047,Arthritis,Surgery,Oncology,2025-05-17,13189
+T00377,P0282,D0029,Arthritis,Regular Checkup,ENT,2026-03-16,14326
+T00378,P0230,D0030,Fever,Follow-up Treatment,Gynecology,2025-09-30,9872
+T00379,P0406,D0007,Fever,Diagnostic Test,Gynecology,2025-05-27,19999
+T00380,P0244,D0036,Arthritis,Regular Checkup,Gynecology,2025-10-28,14145
+T00381,P0313,D0035,Heart Disease,Surgery,Pediatrics,2025-02-02,12751
+T00382,P0182,D0027,Arthritis,Follow-up Treatment,Cardiology,2026-08-03,14547
+T00383,P0127,D0017,Fever,Medication,Pediatrics,2026-03-08,22674
+T00384,P0392,D0038,Respiratory Infection,Lifestyle Management,Neurology,2026-05-17,13201
+T00385,P0229,D0024,Heart Disease,Medication,Neurology,2025-11-17,15927
+T00386,P0111,D0004,Gastritis,Regular Checkup,Pediatrics,2025-02-13,4954
+T00387,P0319,D0030,Fever,Medication,Gynecology,2025-05-31,19820
+T00388,P0193,D0028,Fever,Diagnostic Test,Cardiology,2026-05-05,7077
+T00389,P0438,D0049,Asthma,Lifestyle Management,Neurology,2025-11-25,9411
+T00390,P0258,D0031,Gastritis,Lifestyle Management,Neurology,2026-05-11,23864
+T00391,P0124,D0017,Fever,Surgery,Pediatrics,2025-01-17,22662
+T00392,P0242,D0016,Arthritis,Diagnostic Test,Cardiology,2025-05-22,23222
+T00393,P0313,D0026,Migraine,Follow-up Treatment,Pediatrics,2025-12-19,23460
+T00394,P0119,D0031,Diabetes,Lifestyle Management,Neurology,2025-01-01,8287
+T00395,P0467,D0034,Heart Disease,Medication,General Medicine,2026-08-04,13264
+T00396,P0328,D0003,Respiratory Infection,Medication,Pediatrics,2026-04-02,4629
+T00397,P0232,D0044,Asthma,Physiotherapy,Pediatrics,2025-09-29,20193
+T00398,P0365,D0027,Arthritis,Medication,Cardiology,2025-11-16,12911
+T00399,P0499,D0002,Gastritis,Diagnostic Test,General Medicine,2025-09-16,5667
+T00400,P0241,D0008,Thyroid Disorder,Lifestyle Management,Pediatrics,2026-05-24,17183
+T00401,P0176,D0047,Heart Disease,Lifestyle Management,Oncology,2025-05-27,7619
+T00402,P0432,D0034,Asthma,Medication,General Medicine,2026-05-14,3408
+T00403,P0428,D0044,Migraine,Diagnostic Test,Pediatrics,2026-04-21,2554
+T00404,P0158,D0020,Gastritis,Physiotherapy,Dermatology,2025-10-23,16287
+T00405,P0204,D0033,Hypertension,Diagnostic Test,Oncology,2025-03-02,17888
+T00406,P0100,D0046,Diabetes,Follow-up Treatment,General Medicine,2025-05-12,17141
+T00407,P0010,D0020,Heart Disease,Follow-up Treatment,Dermatology,2025-09-20,15979
+T00408,P0330,D0044,Heart Disease,Lifestyle Management,Pediatrics,2025-05-14,17209
+T00409,P0417,D0015,Back Pain,Follow-up Treatment,Neurology,2025-03-29,13063
+T00410,P0496,D0018,Fever,Follow-up Treatment,Neurology,2025-04-30,5866
+T00411,P0177,D0026,Migraine,Medication,Pediatrics,2025-10-06,16556
+T00412,P0295,D0046,Back Pain,Lifestyle Management,General Medicine,2025-08-16,23642
+T00413,P0401,D0005,Asthma,Follow-up Treatment,Cardiology,2025-08-19,7373
+T00414,P0280,D0016,Back Pain,Lifestyle Management,Cardiology,2026-02-21,24012
+T00415,P0141,D0030,Back Pain,Medication,Gynecology,2026-07-02,17163
+T00416,P0138,D0002,Heart Disease,Medication,General Medicine,2025-07-01,760
+T00417,P0360,D0050,Respiratory Infection,Medication,Dermatology,2026-03-30,10802
+T00418,P0412,D0030,Migraine,Surgery,Gynecology,2025-01-08,11069
+T00419,P0139,D0024,Thyroid Disorder,Physiotherapy,Neurology,2025-07-19,11130
+T00420,P0027,D0028,Diabetes,Lifestyle Management,Cardiology,2025-01-17,2003
+T00421,P0383,D0026,Migraine,Physiotherapy,Pediatrics,2025-03-02,8262
+T00422,P0340,D0019,Fever,Follow-up Treatment,ENT,2026-08-03,17808
+T00423,P0209,D0031,Respiratory Infection,Diagnostic Test,Neurology,2026-07-04,3792
+T00424,P0151,D0022,Arthritis,Lifestyle Management,Pediatrics,2025-10-20,12888
+T00425,P0008,D0026,Gastritis,Regular Checkup,Pediatrics,2026-02-12,10442
+T00426,P0029,D0020,Back Pain,Lifestyle Management,Dermatology,2025-06-13,4205
+T00427,P0215,D0046,Migraine,Medication,General Medicine,2025-07-06,1012
+T00428,P0373,D0016,Gastritis,Diagnostic Test,Cardiology,2025-11-22,15400
+T00429,P0107,D0020,Hypertension,Medication,Dermatology,2025-08-18,2240
+T00430,P0043,D0023,Migraine,Diagnostic Test,ENT,2026-02-04,13270
+T00431,P0097,D0049,Thyroid Disorder,Follow-up Treatment,Neurology,2025-03-23,10522
+T00432,P0335,D0030,Skin Allergy,Surgery,Gynecology,2025-10-27,10471
+T00433,P0256,D0027,Heart Disease,Diagnostic Test,Cardiology,2025-06-04,3256
+T00434,P0025,D0039,Respiratory Infection,Regular Checkup,Pediatrics,2026-08-07,3318
+T00435,P0184,D0022,Skin Allergy,Regular Checkup,Pediatrics,2025-10-27,20955
+T00436,P0167,D0007,Arthritis,Surgery,Gynecology,2025-08-24,4442
+T00437,P0363,D0050,Migraine,Diagnostic Test,Dermatology,2026-07-18,4554
+T00438,P0043,D0035,Asthma,Follow-up Treatment,Pediatrics,2026-08-13,17063
+T00439,P0386,D0021,Heart Disease,Diagnostic Test,Dermatology,2025-04-08,24475
+T00440,P0012,D0015,Skin Allergy,Diagnostic Test,Neurology,2025-01-26,2338
+T00441,P0158,D0029,Migraine,Regular Checkup,ENT,2026-08-01,17104
+T00442,P0067,D0049,Thyroid Disorder,Medication,Neurology,2025-09-29,16498
+T00443,P0490,D0013,Diabetes,Physiotherapy,Cardiology,2025-03-31,19356
+T00444,P0002,D0027,Back Pain,Surgery,Cardiology,2025-06-30,13523
+T00445,P0480,D0028,Arthritis,Diagnostic Test,Cardiology,2026-04-11,23316
+T00446,P0013,D0013,Skin Allergy,Physiotherapy,Cardiology,2025-10-16,14065
+T00447,P0412,D0049,Gastritis,Physiotherapy,Neurology,2026-05-04,8308
+T00448,P0312,D0023,Arthritis,Follow-up Treatment,ENT,2026-07-18,11219
+T00449,P0077,D0031,Respiratory Infection,Diagnostic Test,Neurology,2026-05-05,11730
+T00450,P0471,D0044,Arthritis,Follow-up Treatment,Pediatrics,2025-09-25,15481
+T00451,P0452,D0032,Gastritis,Diagnostic Test,ENT,2025-07-14,21662
+T00452,P0170,D0033,Respiratory Infection,Physiotherapy,Oncology,2025-04-15,11985
+T00453,P0468,D0048,Skin Allergy,Surgery,Orthopedics,2026-02-26,2702
+T00454,P0478,D0050,Asthma,Lifestyle Management,Dermatology,2025-08-23,24588
+T00455,P0483,D0016,Fever,Regular Checkup,Cardiology,2025-10-09,5256
+T00456,P0278,D0038,Skin Allergy,Surgery,Neurology,2026-01-28,10592
+T00457,P0209,D0007,Heart Disease,Regular Checkup,Gynecology,2025-12-11,2713
+T00458,P0318,D0006,Diabetes,Physiotherapy,Cardiology,2026-05-25,17170
+T00459,P0073,D0011,Diabetes,Regular Checkup,Gynecology,2026-05-16,12277
+T00460,P0274,D0035,Diabetes,Regular Checkup,Pediatrics,2026-03-26,9743
+T00461,P0389,D0023,Arthritis,Regular Checkup,ENT,2025-11-27,17970
+T00462,P0197,D0048,Back Pain,Surgery,Orthopedics,2025-11-05,22806
+T00463,P0154,D0042,Migraine,Surgery,Orthopedics,2025-01-29,11542
+T00464,P0382,D0009,Migraine,Physiotherapy,Gynecology,2025-11-09,16764
+T00465,P0245,D0025,Arthritis,Physiotherapy,Cardiology,2025-04-18,21408
+T00466,P0192,D0011,Asthma,Physiotherapy,Gynecology,2025-10-03,10189
+T00467,P0204,D0038,Migraine,Follow-up Treatment,Neurology,2025-05-19,19433
+T00468,P0324,D0048,Asthma,Follow-up Treatment,Orthopedics,2026-01-11,11958
+T00469,P0274,D0021,Respiratory Infection,Lifestyle Management,Dermatology,2025-06-05,17995
+T00470,P0371,D0006,Arthritis,Diagnostic Test,Cardiology,2025-07-26,19939
+T00471,P0351,D0031,Diabetes,Diagnostic Test,Neurology,2025-11-17,10344
+T00472,P0423,D0010,Migraine,Diagnostic Test,Cardiology,2026-03-07,21279
+T00473,P0418,D0046,Diabetes,Regular Checkup,General Medicine,2026-01-23,11254
+T00474,P0234,D0029,Hypertension,Lifestyle Management,ENT,2026-06-20,4308
+T00475,P0336,D0023,Thyroid Disorder,Diagnostic Test,ENT,2025-02-07,13654
+T00476,P0004,D0017,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-05-27,2981
+T00477,P0204,D0042,Arthritis,Surgery,Orthopedics,2026-04-15,15412
+T00478,P0213,D0002,Asthma,Regular Checkup,General Medicine,2026-05-13,17606
+T00479,P0057,D0025,Asthma,Diagnostic Test,Cardiology,2025-04-08,8768
+T00480,P0259,D0047,Fever,Physiotherapy,Oncology,2025-03-27,19552
+T00481,P0067,D0043,Diabetes,Follow-up Treatment,Gastroenterology,2025-12-16,10804
+T00482,P0161,D0038,Skin Allergy,Diagnostic Test,Neurology,2026-07-20,15104
+T00483,P0366,D0048,Gastritis,Physiotherapy,Orthopedics,2026-08-13,1937
+T00484,P0238,D0031,Gastritis,Physiotherapy,Neurology,2025-08-17,16548
+T00485,P0047,D0005,Skin Allergy,Diagnostic Test,Cardiology,2026-07-10,17280
+T00486,P0039,D0032,Heart Disease,Regular Checkup,ENT,2025-11-22,4963
+T00487,P0023,D0046,Skin Allergy,Follow-up Treatment,General Medicine,2026-05-03,1786
+T00488,P0039,D0031,Respiratory Infection,Regular Checkup,Neurology,2026-06-25,8750
+T00489,P0237,D0031,Heart Disease,Medication,Neurology,2026-08-24,4294
+T00490,P0015,D0043,Heart Disease,Surgery,Gastroenterology,2026-04-10,7722
+T00491,P0208,D0014,Back Pain,Medication,Gynecology,2026-05-24,13244
+T00492,P0408,D0013,Heart Disease,Physiotherapy,Cardiology,2025-08-17,21730
+T00493,P0157,D0042,Gastritis,Surgery,Orthopedics,2025-11-24,5419
+T00494,P0221,D0050,Diabetes,Surgery,Dermatology,2025-01-17,10129
+T00495,P0422,D0030,Arthritis,Follow-up Treatment,Gynecology,2025-04-01,10280
+T00496,P0432,D0045,Heart Disease,Diagnostic Test,Orthopedics,2025-02-22,22195
+T00497,P0275,D0011,Skin Allergy,Physiotherapy,Gynecology,2026-05-11,18775
+T00498,P0273,D0015,Migraine,Follow-up Treatment,Neurology,2026-01-06,2093
+T00499,P0278,D0037,Diabetes,Lifestyle Management,Pediatrics,2026-01-09,24777
+T00500,P0200,D0046,Asthma,Diagnostic Test,General Medicine,2025-11-05,2403
+T00501,P0381,D0048,Back Pain,Physiotherapy,Orthopedics,2025-10-26,11124
+T00502,P0434,D0025,Migraine,Physiotherapy,Cardiology,2026-08-18,5584
+T00503,P0167,D0006,Heart Disease,Surgery,Cardiology,2026-01-17,10924
+T00504,P0054,D0043,Gastritis,Surgery,Gastroenterology,2026-05-15,23627
+T00505,P0139,D0014,Arthritis,Follow-up Treatment,Gynecology,2025-07-01,14699
+T00506,P0293,D0037,Fever,Regular Checkup,Pediatrics,2025-05-17,24023
+T00507,P0393,D0017,Hypertension,Regular Checkup,Pediatrics,2025-11-26,674
+T00508,P0345,D0011,Heart Disease,Regular Checkup,Gynecology,2025-07-05,12310
+T00509,P0289,D0039,Respiratory Infection,Diagnostic Test,Pediatrics,2025-09-30,18672
+T00510,P0449,D0014,Migraine,Surgery,Gynecology,2026-05-22,2932
+T00511,P0185,D0026,Skin Allergy,Medication,Pediatrics,2025-09-19,14022
+T00512,P0434,D0041,Gastritis,Regular Checkup,Oncology,2025-02-25,4481
+T00513,P0037,D0038,Gastritis,Physiotherapy,Neurology,2025-12-15,13672
+T00514,P0191,D0050,Respiratory Infection,Regular Checkup,Dermatology,2025-11-15,21529
+T00515,P0375,D0015,Gastritis,Medication,Neurology,2025-04-24,6438
+T00516,P0155,D0008,Asthma,Regular Checkup,Pediatrics,2025-03-02,15885
+T00517,P0257,D0031,Asthma,Surgery,Neurology,2026-06-07,18160
+T00518,P0400,D0041,Gastritis,Regular Checkup,Oncology,2025-03-09,21957
+T00519,P0050,D0003,Back Pain,Lifestyle Management,Pediatrics,2026-03-09,2439
+T00520,P0083,D0002,Diabetes,Physiotherapy,General Medicine,2025-08-03,5535
+T00521,P0131,D0038,Fever,Diagnostic Test,Neurology,2026-06-01,17535
+T00522,P0093,D0032,Gastritis,Regular Checkup,ENT,2026-01-27,4861
+T00523,P0292,D0038,Arthritis,Lifestyle Management,Neurology,2025-11-12,24090
+T00524,P0082,D0024,Hypertension,Surgery,Neurology,2026-06-16,4228
+T00525,P0162,D0035,Hypertension,Follow-up Treatment,Pediatrics,2026-06-21,5591
+T00526,P0252,D0039,Back Pain,Medication,Pediatrics,2026-07-27,14255
+T00527,P0159,D0049,Heart Disease,Lifestyle Management,Neurology,2026-04-22,16884
+T00528,P0443,D0028,Fever,Medication,Cardiology,2025-01-21,11649
+T00529,P0385,D0031,Arthritis,Surgery,Neurology,2025-08-11,18416
+T00530,P0347,D0039,Back Pain,Physiotherapy,Pediatrics,2025-04-08,15303
+T00531,P0345,D0033,Migraine,Regular Checkup,Oncology,2025-06-02,1695
+T00532,P0331,D0017,Thyroid Disorder,Diagnostic Test,Pediatrics,2026-03-13,8021
+T00533,P0132,D0016,Arthritis,Physiotherapy,Cardiology,2025-02-10,13254
+T00534,P0183,D0029,Fever,Follow-up Treatment,ENT,2026-04-29,18298
+T00535,P0285,D0038,Migraine,Physiotherapy,Neurology,2025-08-01,5345
+T00536,P0306,D0018,Back Pain,Medication,Neurology,2025-12-18,1931
+T00537,P0382,D0048,Arthritis,Regular Checkup,Orthopedics,2025-12-09,4323
+T00538,P0205,D0037,Hypertension,Regular Checkup,Pediatrics,2025-04-04,17746
+T00539,P0351,D0045,Hypertension,Follow-up Treatment,Orthopedics,2026-02-04,16403
+T00540,P0226,D0045,Thyroid Disorder,Follow-up Treatment,Orthopedics,2025-05-29,4343
+T00541,P0140,D0031,Fever,Surgery,Neurology,2025-04-27,8998
+T00542,P0086,D0033,Migraine,Medication,Oncology,2025-12-09,11148
+T00543,P0320,D0010,Asthma,Surgery,Cardiology,2025-06-30,10145
+T00544,P0281,D0017,Skin Allergy,Physiotherapy,Pediatrics,2025-08-03,18861
+T00545,P0445,D0049,Diabetes,Follow-up Treatment,Neurology,2025-01-30,7278
+T00546,P0199,D0035,Thyroid Disorder,Regular Checkup,Pediatrics,2026-05-19,1315
+T00547,P0443,D0035,Back Pain,Lifestyle Management,Pediatrics,2026-06-30,5444
+T00548,P0461,D0024,Gastritis,Follow-up Treatment,Neurology,2026-04-03,16685
+T00549,P0093,D0040,Heart Disease,Lifestyle Management,Gastroenterology,2025-06-24,12739
+T00550,P0101,D0017,Fever,Lifestyle Management,Pediatrics,2026-03-10,12007
+T00551,P0398,D0016,Diabetes,Surgery,Cardiology,2026-07-10,6199
+T00552,P0130,D0025,Fever,Surgery,Cardiology,2026-01-20,20177
+T00553,P0107,D0021,Migraine,Physiotherapy,Dermatology,2025-05-07,790
+T00554,P0178,D0029,Back Pain,Regular Checkup,ENT,2025-06-17,7736
+T00555,P0011,D0011,Heart Disease,Follow-up Treatment,Gynecology,2025-03-19,23992
+T00556,P0009,D0010,Heart Disease,Surgery,Cardiology,2025-11-06,9217
+T00557,P0140,D0013,Heart Disease,Lifestyle Management,Cardiology,2025-05-29,20125
+T00558,P0447,D0017,Thyroid Disorder,Medication,Pediatrics,2025-01-21,17079
+T00559,P0364,D0019,Skin Allergy,Medication,ENT,2026-03-10,22171
+T00560,P0251,D0011,Fever,Surgery,Gynecology,2026-06-01,5600
+T00561,P0443,D0029,Thyroid Disorder,Diagnostic Test,ENT,2026-05-20,7002
+T00562,P0273,D0007,Asthma,Medication,Gynecology,2025-10-21,11166
+T00563,P0263,D0038,Back Pain,Follow-up Treatment,Neurology,2026-04-07,501
+T00564,P0499,D0012,Heart Disease,Lifestyle Management,Cardiology,2025-11-03,14218
+T00565,P0012,D0049,Migraine,Regular Checkup,Neurology,2025-11-23,9414
+T00566,P0125,D0035,Migraine,Physiotherapy,Pediatrics,2025-10-26,8150
+T00567,P0073,D0031,Migraine,Follow-up Treatment,Neurology,2025-03-26,20451
+T00568,P0363,D0037,Respiratory Infection,Lifestyle Management,Pediatrics,2025-07-31,2716
+T00569,P0119,D0005,Diabetes,Follow-up Treatment,Cardiology,2025-12-27,23553
+T00570,P0279,D0034,Arthritis,Surgery,General Medicine,2025-07-26,18262
+T00571,P0401,D0024,Skin Allergy,Physiotherapy,Neurology,2025-06-28,22286
+T00572,P0344,D0022,Gastritis,Physiotherapy,Pediatrics,2026-05-01,4687
+T00573,P0410,D0011,Arthritis,Medication,Gynecology,2026-07-02,13217
+T00574,P0010,D0008,Skin Allergy,Follow-up Treatment,Pediatrics,2026-02-07,16754
+T00575,P0423,D0024,Arthritis,Lifestyle Management,Neurology,2025-11-14,1586
+T00576,P0002,D0002,Skin Allergy,Surgery,General Medicine,2025-05-18,4194
+T00577,P0303,D0034,Gastritis,Follow-up Treatment,General Medicine,2025-01-15,9955
+T00578,P0451,D0023,Back Pain,Diagnostic Test,ENT,2025-11-27,6039
+T00579,P0070,D0018,Skin Allergy,Surgery,Neurology,2026-06-20,9472
+T00580,P0380,D0003,Asthma,Regular Checkup,Pediatrics,2025-11-09,22065
+T00581,P0098,D0002,Thyroid Disorder,Surgery,General Medicine,2025-07-05,15345
+T00582,P0284,D0046,Diabetes,Medication,General Medicine,2026-06-09,13875
+T00583,P0209,D0014,Asthma,Regular Checkup,Gynecology,2025-08-17,12341
+T00584,P0075,D0044,Skin Allergy,Regular Checkup,Pediatrics,2025-05-27,20824
+T00585,P0405,D0002,Asthma,Medication,General Medicine,2026-05-08,12963
+T00586,P0263,D0041,Diabetes,Surgery,Oncology,2025-01-11,18557
+T00587,P0105,D0029,Diabetes,Lifestyle Management,ENT,2026-06-15,24879
+T00588,P0223,D0009,Gastritis,Lifestyle Management,Gynecology,2025-01-02,19710
+T00589,P0187,D0026,Asthma,Surgery,Pediatrics,2025-03-25,19091
+T00590,P0229,D0008,Heart Disease,Regular Checkup,Pediatrics,2026-04-09,12596
+T00591,P0085,D0047,Heart Disease,Medication,Oncology,2025-04-07,4566
+T00592,P0211,D0027,Respiratory Infection,Lifestyle Management,Cardiology,2025-06-12,13552
+T00593,P0425,D0014,Migraine,Physiotherapy,Gynecology,2025-11-17,13682
+T00594,P0113,D0003,Heart Disease,Regular Checkup,Pediatrics,2025-08-19,16824
+T00595,P0167,D0016,Asthma,Lifestyle Management,Cardiology,2026-02-09,4984
+T00596,P0182,D0021,Asthma,Follow-up Treatment,Dermatology,2025-09-25,19342
+T00597,P0068,D0025,Respiratory Infection,Medication,Cardiology,2026-05-19,14207
+T00598,P0222,D0007,Back Pain,Regular Checkup,Gynecology,2025-01-03,18762
+T00599,P0200,D0033,Migraine,Regular Checkup,Oncology,2025-04-03,15983
+T00600,P0373,D0020,Asthma,Diagnostic Test,Dermatology,2025-09-01,3383
+T00601,P0265,D0010,Back Pain,Physiotherapy,Cardiology,2025-11-24,4774
+T00602,P0409,D0035,Fever,Physiotherapy,Pediatrics,2025-10-26,10395
+T00603,P0407,D0045,Diabetes,Diagnostic Test,Orthopedics,2025-05-15,22939
+T00604,P0027,D0001,Heart Disease,Follow-up Treatment,Pediatrics,2025-09-26,24447
+T00605,P0034,D0045,Respiratory Infection,Surgery,Orthopedics,2025-02-24,18572
+T00606,P0493,D0027,Asthma,Regular Checkup,Cardiology,2026-04-05,20308
+T00607,P0427,D0009,Gastritis,Diagnostic Test,Gynecology,2026-02-14,18595
+T00608,P0126,D0049,Heart Disease,Surgery,Neurology,2026-04-11,18572
+T00609,P0247,D0045,Respiratory Infection,Diagnostic Test,Orthopedics,2025-07-23,2046
+T00610,P0289,D0004,Arthritis,Diagnostic Test,Pediatrics,2025-06-18,5043
+T00611,P0161,D0037,Skin Allergy,Medication,Pediatrics,2026-01-18,24240
+T00612,P0278,D0046,Fever,Regular Checkup,General Medicine,2025-08-27,23524
+T00613,P0064,D0047,Gastritis,Regular Checkup,Oncology,2026-05-23,20031
+T00614,P0331,D0009,Gastritis,Surgery,Gynecology,2026-02-06,13867
+T00615,P0476,D0019,Hypertension,Surgery,ENT,2025-10-25,8032
+T00616,P0151,D0036,Gastritis,Follow-up Treatment,Gynecology,2025-10-09,23268
+T00617,P0267,D0040,Fever,Regular Checkup,Gastroenterology,2025-01-08,11207
+T00618,P0484,D0011,Hypertension,Medication,Gynecology,2026-07-01,3897
+T00619,P0390,D0006,Heart Disease,Lifestyle Management,Cardiology,2025-03-15,18835
+T00620,P0014,D0017,Heart Disease,Lifestyle Management,Pediatrics,2025-06-13,10084
+T00621,P0005,D0016,Migraine,Physiotherapy,Cardiology,2026-04-17,21068
+T00622,P0109,D0042,Thyroid Disorder,Diagnostic Test,Orthopedics,2025-03-13,21185
+T00623,P0479,D0040,Migraine,Surgery,Gastroenterology,2026-03-25,18938
+T00624,P0306,D0043,Fever,Diagnostic Test,Gastroenterology,2025-07-22,24406
+T00625,P0430,D0017,Arthritis,Follow-up Treatment,Pediatrics,2025-07-26,14151
+T00626,P0107,D0018,Back Pain,Medication,Neurology,2025-07-12,22659
+T00627,P0389,D0028,Diabetes,Medication,Cardiology,2025-01-29,11053
+T00628,P0319,D0025,Gastritis,Follow-up Treatment,Cardiology,2026-06-20,12605
+T00629,P0201,D0026,Thyroid Disorder,Surgery,Pediatrics,2026-01-23,911
+T00630,P0164,D0027,Heart Disease,Follow-up Treatment,Cardiology,2025-01-05,6650
+T00631,P0177,D0021,Heart Disease,Diagnostic Test,Dermatology,2026-07-25,2848
+T00632,P0045,D0043,Respiratory Infection,Surgery,Gastroenterology,2026-06-29,14584
+T00633,P0058,D0014,Migraine,Diagnostic Test,Gynecology,2026-05-11,5202
+T00634,P0399,D0021,Heart Disease,Follow-up Treatment,Dermatology,2026-03-09,7841
+T00635,P0281,D0022,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-01-25,11443
+T00636,P0206,D0011,Respiratory Infection,Surgery,Gynecology,2026-02-22,14212
+T00637,P0089,D0010,Respiratory Infection,Regular Checkup,Cardiology,2025-07-14,12644
+T00638,P0103,D0009,Respiratory Infection,Lifestyle Management,Gynecology,2025-02-03,3476
+T00639,P0156,D0022,Migraine,Physiotherapy,Pediatrics,2025-11-23,7487
+T00640,P0457,D0023,Back Pain,Lifestyle Management,ENT,2026-06-08,24770
+T00641,P0434,D0024,Respiratory Infection,Diagnostic Test,Neurology,2026-03-13,14255
+T00642,P0422,D0012,Heart Disease,Lifestyle Management,Cardiology,2025-08-25,2103
+T00643,P0401,D0021,Skin Allergy,Diagnostic Test,Dermatology,2025-05-31,12345
+T00644,P0402,D0023,Heart Disease,Physiotherapy,ENT,2025-12-29,3625
+T00645,P0021,D0008,Back Pain,Physiotherapy,Pediatrics,2025-09-23,8087
+T00646,P0017,D0030,Hypertension,Regular Checkup,Gynecology,2025-05-10,10233
+T00647,P0475,D0022,Gastritis,Follow-up Treatment,Pediatrics,2026-04-22,4297
+T00648,P0191,D0001,Gastritis,Lifestyle Management,Pediatrics,2026-08-22,12671
+T00649,P0087,D0002,Fever,Follow-up Treatment,General Medicine,2026-01-09,18828
+T00650,P0411,D0037,Respiratory Infection,Follow-up Treatment,Pediatrics,2026-02-26,4622
+T00651,P0356,D0026,Skin Allergy,Surgery,Pediatrics,2025-05-05,10288
+T00652,P0018,D0009,Migraine,Surgery,Gynecology,2025-12-16,12610
+T00653,P0462,D0019,Arthritis,Surgery,ENT,2025-07-28,16134
+T00654,P0206,D0012,Skin Allergy,Medication,Cardiology,2026-06-09,12711
+T00655,P0372,D0047,Fever,Medication,Oncology,2025-08-28,24587
+T00656,P0281,D0037,Heart Disease,Diagnostic Test,Pediatrics,2025-10-21,15316
+T00657,P0489,D0019,Back Pain,Medication,ENT,2025-07-05,10980
+T00658,P0227,D0045,Hypertension,Regular Checkup,Orthopedics,2026-06-14,1428
+T00659,P0017,D0049,Diabetes,Physiotherapy,Neurology,2025-10-29,23967
+T00660,P0104,D0043,Respiratory Infection,Lifestyle Management,Gastroenterology,2026-01-05,18106
+T00661,P0394,D0031,Arthritis,Surgery,Neurology,2025-07-30,5958
+T00662,P0477,D0012,Asthma,Regular Checkup,Cardiology,2026-01-30,5161
+T00663,P0317,D0010,Asthma,Lifestyle Management,Cardiology,2026-01-03,4790
+T00664,P0059,D0018,Thyroid Disorder,Medication,Neurology,2026-08-20,18940
+T00665,P0401,D0038,Hypertension,Follow-up Treatment,Neurology,2026-07-16,10276
+T00666,P0011,D0029,Heart Disease,Lifestyle Management,ENT,2026-02-09,5926
+T00667,P0404,D0014,Asthma,Lifestyle Management,Gynecology,2026-04-01,10096
+T00668,P0303,D0042,Gastritis,Lifestyle Management,Orthopedics,2026-05-31,15133
+T00669,P0479,D0016,Skin Allergy,Regular Checkup,Cardiology,2025-04-19,8188
+T00670,P0322,D0032,Fever,Follow-up Treatment,ENT,2025-01-11,24578
+T00671,P0329,D0027,Skin Allergy,Lifestyle Management,Cardiology,2026-04-27,14825
+T00672,P0018,D0026,Heart Disease,Diagnostic Test,Pediatrics,2025-03-20,19726
+T00673,P0304,D0027,Arthritis,Regular Checkup,Cardiology,2025-07-08,6493
+T00674,P0341,D0012,Thyroid Disorder,Physiotherapy,Cardiology,2026-07-11,20061
+T00675,P0173,D0020,Heart Disease,Diagnostic Test,Dermatology,2025-03-08,18046
+T00676,P0164,D0022,Migraine,Diagnostic Test,Pediatrics,2025-06-10,9346
+T00677,P0202,D0026,Gastritis,Regular Checkup,Pediatrics,2026-06-29,21652
+T00678,P0240,D0023,Respiratory Infection,Physiotherapy,ENT,2026-06-04,17088
+T00679,P0221,D0036,Arthritis,Surgery,Gynecology,2026-08-03,24611
+T00680,P0125,D0031,Arthritis,Physiotherapy,Neurology,2025-09-14,18537
+T00681,P0184,D0014,Thyroid Disorder,Physiotherapy,Gynecology,2025-05-01,21129
+T00682,P0150,D0010,Respiratory Infection,Follow-up Treatment,Cardiology,2025-10-01,24536
+T00683,P0264,D0019,Heart Disease,Surgery,ENT,2025-11-26,8825
+T00684,P0423,D0015,Asthma,Surgery,Neurology,2025-12-06,24039
+T00685,P0006,D0011,Fever,Follow-up Treatment,Gynecology,2026-03-07,19818
+T00686,P0310,D0025,Thyroid Disorder,Surgery,Cardiology,2026-03-01,3417
+T00687,P0243,D0006,Fever,Surgery,Cardiology,2025-11-30,12068
+T00688,P0146,D0015,Asthma,Regular Checkup,Neurology,2026-01-29,9324
+T00689,P0358,D0039,Back Pain,Lifestyle Management,Pediatrics,2026-05-18,7409
+T00690,P0385,D0016,Thyroid Disorder,Diagnostic Test,Cardiology,2025-04-08,11773
+T00691,P0357,D0041,Skin Allergy,Lifestyle Management,Oncology,2025-09-07,3526
+T00692,P0399,D0028,Heart Disease,Lifestyle Management,Cardiology,2026-04-07,21693
+T00693,P0461,D0029,Fever,Regular Checkup,ENT,2025-01-29,4108
+T00694,P0314,D0007,Arthritis,Surgery,Gynecology,2025-06-12,10271
+T00695,P0073,D0028,Fever,Follow-up Treatment,Cardiology,2025-12-09,14614
+T00696,P0285,D0006,Arthritis,Surgery,Cardiology,2025-04-18,16477
+T00697,P0261,D0042,Fever,Regular Checkup,Orthopedics,2026-07-18,23935
+T00698,P0416,D0027,Fever,Lifestyle Management,Cardiology,2025-12-31,1607
+T00699,P0074,D0020,Hypertension,Medication,Dermatology,2025-07-05,12481
+T00700,P0173,D0041,Asthma,Physiotherapy,Oncology,2025-02-11,22116
+T00701,P0246,D0046,Gastritis,Diagnostic Test,General Medicine,2026-06-23,4136
+T00702,P0217,D0013,Fever,Diagnostic Test,Cardiology,2025-03-13,18736
+T00703,P0162,D0018,Gastritis,Follow-up Treatment,Neurology,2025-10-24,6707
+T00704,P0218,D0033,Migraine,Lifestyle Management,Oncology,2025-09-19,5817
+T00705,P0258,D0015,Skin Allergy,Surgery,Neurology,2025-11-20,19271
+T00706,P0037,D0039,Heart Disease,Follow-up Treatment,Pediatrics,2026-06-06,14441
+T00707,P0122,D0017,Migraine,Medication,Pediatrics,2025-07-11,23908
+T00708,P0288,D0019,Diabetes,Regular Checkup,ENT,2025-09-08,17181
+T00709,P0356,D0004,Diabetes,Follow-up Treatment,Pediatrics,2026-08-09,14034
+T00710,P0258,D0003,Respiratory Infection,Medication,Pediatrics,2025-02-13,19320
+T00711,P0270,D0048,Asthma,Medication,Orthopedics,2026-03-07,3205
+T00712,P0484,D0008,Thyroid Disorder,Medication,Pediatrics,2025-12-01,6137
+T00713,P0071,D0028,Migraine,Regular Checkup,Cardiology,2025-07-15,2744
+T00714,P0011,D0034,Fever,Follow-up Treatment,General Medicine,2025-09-09,22115
+T00715,P0264,D0031,Arthritis,Regular Checkup,Neurology,2025-01-28,14129
+T00716,P0248,D0015,Migraine,Medication,Neurology,2026-01-07,17409
+T00717,P0201,D0030,Skin Allergy,Follow-up Treatment,Gynecology,2025-01-19,17252
+T00718,P0260,D0036,Gastritis,Diagnostic Test,Gynecology,2025-01-03,18560
+T00719,P0079,D0038,Fever,Regular Checkup,Neurology,2026-07-19,8734
+T00720,P0153,D0038,Hypertension,Medication,Neurology,2026-04-29,13644
+T00721,P0202,D0036,Hypertension,Surgery,Gynecology,2025-09-28,3266
+T00722,P0280,D0041,Hypertension,Regular Checkup,Oncology,2025-11-09,10914
+T00723,P0450,D0034,Thyroid Disorder,Lifestyle Management,General Medicine,2026-01-31,22721
+T00724,P0162,D0024,Hypertension,Regular Checkup,Neurology,2025-07-06,6458
+T00725,P0214,D0049,Hypertension,Lifestyle Management,Neurology,2025-09-05,10619
+T00726,P0383,D0045,Hypertension,Regular Checkup,Orthopedics,2025-12-16,17813
+T00727,P0055,D0013,Migraine,Diagnostic Test,Cardiology,2026-06-05,9472
+T00728,P0391,D0028,Asthma,Follow-up Treatment,Cardiology,2026-02-05,5667
+T00729,P0273,D0045,Thyroid Disorder,Surgery,Orthopedics,2026-07-20,24354
+T00730,P0167,D0005,Diabetes,Follow-up Treatment,Cardiology,2026-06-06,23193
+T00731,P0059,D0020,Arthritis,Follow-up Treatment,Dermatology,2025-05-24,14733
+T00732,P0148,D0033,Respiratory Infection,Lifestyle Management,Oncology,2026-08-07,9927
+T00733,P0155,D0022,Diabetes,Physiotherapy,Pediatrics,2025-02-20,11975
+T00734,P0326,D0037,Migraine,Regular Checkup,Pediatrics,2025-03-01,23792
+T00735,P0017,D0042,Migraine,Lifestyle Management,Orthopedics,2026-06-02,24688
+T00736,P0209,D0007,Back Pain,Lifestyle Management,Gynecology,2026-05-27,18171
+T00737,P0075,D0021,Arthritis,Lifestyle Management,Dermatology,2026-07-08,10353
+T00738,P0231,D0011,Back Pain,Diagnostic Test,Gynecology,2025-03-06,11194
+T00739,P0459,D0034,Thyroid Disorder,Follow-up Treatment,General Medicine,2025-02-23,1265
+T00740,P0034,D0041,Skin Allergy,Surgery,Oncology,2025-10-13,14546
+T00741,P0314,D0007,Heart Disease,Diagnostic Test,Gynecology,2026-06-03,5570
+T00742,P0151,D0018,Heart Disease,Surgery,Neurology,2025-01-20,13801
+T00743,P0267,D0042,Hypertension,Medication,Orthopedics,2026-02-18,13504
+T00744,P0140,D0016,Gastritis,Diagnostic Test,Cardiology,2026-05-09,10830
+T00745,P0034,D0029,Diabetes,Medication,ENT,2025-12-04,9167
+T00746,P0036,D0023,Hypertension,Physiotherapy,ENT,2025-07-30,8961
+T00747,P0034,D0031,Fever,Medication,Neurology,2026-05-28,6835
+T00748,P0130,D0006,Respiratory Infection,Lifestyle Management,Cardiology,2025-12-01,4676
+T00749,P0032,D0016,Heart Disease,Follow-up Treatment,Cardiology,2025-08-23,3654
+T00750,P0194,D0012,Hypertension,Medication,Cardiology,2025-08-31,24150
+T00751,P0213,D0039,Back Pain,Diagnostic Test,Pediatrics,2025-02-21,7824
+T00752,P0313,D0028,Thyroid Disorder,Surgery,Cardiology,2025-08-18,7741
+T00753,P0050,D0018,Back Pain,Follow-up Treatment,Neurology,2026-01-05,24177
+T00754,P0205,D0025,Gastritis,Regular Checkup,Cardiology,2025-05-08,8265
+T00755,P0267,D0022,Hypertension,Physiotherapy,Pediatrics,2026-07-27,22052
+T00756,P0287,D0045,Respiratory Infection,Lifestyle Management,Orthopedics,2025-12-05,6527
+T00757,P0189,D0006,Diabetes,Medication,Cardiology,2026-01-15,14801
+T00758,P0125,D0008,Respiratory Infection,Regular Checkup,Pediatrics,2025-12-08,597
+T00759,P0083,D0015,Back Pain,Regular Checkup,Neurology,2026-04-24,23310
+T00760,P0022,D0021,Heart Disease,Lifestyle Management,Dermatology,2025-12-30,14617
+T00761,P0158,D0038,Diabetes,Diagnostic Test,Neurology,2026-08-01,15549
+T00762,P0009,D0016,Skin Allergy,Diagnostic Test,Cardiology,2025-08-26,18117
+T00763,P0008,D0007,Thyroid Disorder,Regular Checkup,Gynecology,2025-09-02,21209
+T00764,P0343,D0005,Asthma,Regular Checkup,Cardiology,2025-04-12,16551
+T00765,P0491,D0037,Diabetes,Diagnostic Test,Pediatrics,2026-07-13,16204
+T00766,P0441,D0039,Thyroid Disorder,Diagnostic Test,Pediatrics,2026-05-29,5418
+T00767,P0242,D0005,Gastritis,Regular Checkup,Cardiology,2025-03-15,13915
+T00768,P0021,D0049,Arthritis,Follow-up Treatment,Neurology,2026-01-11,15416
+T00769,P0483,D0040,Back Pain,Diagnostic Test,Gastroenterology,2025-12-22,8985
+T00770,P0230,D0018,Arthritis,Medication,Neurology,2025-03-16,13128
+T00771,P0270,D0039,Thyroid Disorder,Physiotherapy,Pediatrics,2025-11-19,4198
+T00772,P0437,D0025,Skin Allergy,Diagnostic Test,Cardiology,2025-11-30,17053
+T00773,P0472,D0018,Back Pain,Surgery,Neurology,2025-07-26,14688
+T00774,P0204,D0047,Arthritis,Follow-up Treatment,Oncology,2025-04-05,3296
+T00775,P0459,D0045,Arthritis,Follow-up Treatment,Orthopedics,2025-07-11,22128
+T00776,P0263,D0006,Arthritis,Diagnostic Test,Cardiology,2025-10-29,15481
+T00777,P0016,D0013,Gastritis,Lifestyle Management,Cardiology,2026-01-13,10520
+T00778,P0387,D0022,Gastritis,Diagnostic Test,Pediatrics,2025-01-06,6600
+T00779,P0023,D0011,Skin Allergy,Follow-up Treatment,Gynecology,2025-12-19,8721
+T00780,P0251,D0044,Skin Allergy,Lifestyle Management,Pediatrics,2026-03-03,18652
+T00781,P0296,D0043,Skin Allergy,Physiotherapy,Gastroenterology,2025-12-08,18316
+T00782,P0327,D0050,Respiratory Infection,Regular Checkup,Dermatology,2025-12-01,12891
+T00783,P0194,D0014,Arthritis,Physiotherapy,Gynecology,2026-06-03,10078
+T00784,P0124,D0025,Arthritis,Regular Checkup,Cardiology,2025-05-06,14571
+T00785,P0014,D0042,Migraine,Lifestyle Management,Orthopedics,2025-01-15,1547
+T00786,P0384,D0035,Skin Allergy,Medication,Pediatrics,2025-03-06,17647
+T00787,P0484,D0050,Hypertension,Regular Checkup,Dermatology,2026-01-14,9489
+T00788,P0270,D0001,Arthritis,Lifestyle Management,Pediatrics,2025-03-04,12347
+T00789,P0269,D0006,Respiratory Infection,Surgery,Cardiology,2026-04-01,7108
+T00790,P0081,D0046,Skin Allergy,Lifestyle Management,General Medicine,2026-03-27,23220
+T00791,P0202,D0003,Gastritis,Physiotherapy,Pediatrics,2025-03-16,15367
+T00792,P0210,D0011,Arthritis,Regular Checkup,Gynecology,2026-08-23,2506
+T00793,P0363,D0003,Fever,Surgery,Pediatrics,2025-06-28,16679
+T00794,P0088,D0036,Back Pain,Regular Checkup,Gynecology,2026-08-17,7654
+T00795,P0348,D0044,Hypertension,Physiotherapy,Pediatrics,2025-09-17,24482
+T00796,P0098,D0025,Fever,Medication,Cardiology,2026-06-04,8902
+T00797,P0406,D0031,Fever,Medication,Neurology,2026-04-23,24471
+T00798,P0094,D0029,Diabetes,Physiotherapy,ENT,2025-04-30,15380
+T00799,P0377,D0002,Hypertension,Medication,General Medicine,2025-08-23,10370
+T00800,P0316,D0029,Asthma,Medication,ENT,2025-07-17,11254
+T00801,P0379,D0041,Back Pain,Follow-up Treatment,Oncology,2026-06-12,14544
+T00802,P0275,D0024,Fever,Medication,Neurology,2026-06-12,22152
+T00803,P0287,D0050,Asthma,Surgery,Dermatology,2026-07-15,15577
+T00804,P0090,D0044,Fever,Lifestyle Management,Pediatrics,2026-02-19,14798
+T00805,P0049,D0001,Hypertension,Surgery,Pediatrics,2026-05-11,5433
+T00806,P0392,D0027,Skin Allergy,Diagnostic Test,Cardiology,2026-02-26,14974
+T00807,P0014,D0043,Thyroid Disorder,Medication,Gastroenterology,2026-07-25,18762
+T00808,P0415,D0035,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-08-30,10434
+T00809,P0327,D0013,Asthma,Follow-up Treatment,Cardiology,2025-05-04,12122
+T00810,P0334,D0043,Fever,Follow-up Treatment,Gastroenterology,2025-07-16,6296
+T00811,P0412,D0021,Gastritis,Regular Checkup,Dermatology,2026-06-12,1114
+T00812,P0182,D0006,Migraine,Lifestyle Management,Cardiology,2025-06-26,2602
+T00813,P0245,D0041,Gastritis,Follow-up Treatment,Oncology,2025-09-13,5983
+T00814,P0446,D0036,Fever,Regular Checkup,Gynecology,2025-09-23,14992
+T00815,P0117,D0036,Arthritis,Diagnostic Test,Gynecology,2026-02-22,21173
+T00816,P0311,D0050,Diabetes,Surgery,Dermatology,2025-05-12,1283
+T00817,P0132,D0033,Diabetes,Regular Checkup,Oncology,2025-05-31,13436
+T00818,P0211,D0042,Hypertension,Regular Checkup,Orthopedics,2026-04-11,4293
+T00819,P0311,D0027,Thyroid Disorder,Surgery,Cardiology,2026-07-30,11901
+T00820,P0217,D0037,Asthma,Surgery,Pediatrics,2025-01-22,10825
+T00821,P0386,D0036,Respiratory Infection,Surgery,Gynecology,2026-01-31,11549
+T00822,P0245,D0006,Gastritis,Medication,Cardiology,2025-10-08,14872
+T00823,P0306,D0028,Diabetes,Surgery,Cardiology,2025-11-13,9688
+T00824,P0012,D0041,Arthritis,Physiotherapy,Oncology,2026-04-21,18825
+T00825,P0128,D0018,Thyroid Disorder,Follow-up Treatment,Neurology,2026-01-31,6890
+T00826,P0158,D0043,Gastritis,Follow-up Treatment,Gastroenterology,2026-03-06,12781
+T00827,P0497,D0014,Arthritis,Lifestyle Management,Gynecology,2026-03-02,10979
+T00828,P0328,D0027,Respiratory Infection,Physiotherapy,Cardiology,2025-12-03,14166
+T00829,P0232,D0050,Arthritis,Lifestyle Management,Dermatology,2025-06-12,13519
+T00830,P0223,D0044,Skin Allergy,Medication,Pediatrics,2026-04-11,2910
+T00831,P0330,D0005,Diabetes,Medication,Cardiology,2025-03-22,24471
+T00832,P0318,D0049,Respiratory Infection,Physiotherapy,Neurology,2025-09-13,17856
+T00833,P0073,D0014,Gastritis,Diagnostic Test,Gynecology,2026-03-09,6966
+T00834,P0094,D0041,Fever,Regular Checkup,Oncology,2025-03-01,11640
+T00835,P0487,D0041,Back Pain,Diagnostic Test,Oncology,2026-06-29,20470
+T00836,P0379,D0011,Asthma,Physiotherapy,Gynecology,2025-12-06,3547
+T00837,P0386,D0017,Diabetes,Lifestyle Management,Pediatrics,2025-02-11,19386
+T00838,P0441,D0012,Arthritis,Lifestyle Management,Cardiology,2025-07-24,5174
+T00839,P0376,D0047,Respiratory Infection,Follow-up Treatment,Oncology,2025-11-24,13046
+T00840,P0313,D0050,Back Pain,Follow-up Treatment,Dermatology,2025-02-06,10257
+T00841,P0138,D0047,Thyroid Disorder,Diagnostic Test,Oncology,2026-06-28,16111
+T00842,P0278,D0007,Hypertension,Physiotherapy,Gynecology,2025-05-16,22069
+T00843,P0107,D0020,Asthma,Surgery,Dermatology,2026-06-06,7692
+T00844,P0086,D0040,Arthritis,Diagnostic Test,Gastroenterology,2025-02-13,21360
+T00845,P0342,D0011,Migraine,Medication,Gynecology,2026-03-28,16614
+T00846,P0030,D0049,Arthritis,Lifestyle Management,Neurology,2025-06-18,14759
+T00847,P0065,D0032,Thyroid Disorder,Follow-up Treatment,ENT,2026-08-23,824
+T00848,P0075,D0029,Asthma,Regular Checkup,ENT,2025-01-25,19625
+T00849,P0224,D0031,Thyroid Disorder,Physiotherapy,Neurology,2026-05-31,10835
+T00850,P0323,D0015,Thyroid Disorder,Lifestyle Management,Neurology,2025-03-14,4101
+T00851,P0444,D0039,Thyroid Disorder,Medication,Pediatrics,2025-08-05,2626
+T00852,P0229,D0030,Hypertension,Follow-up Treatment,Gynecology,2026-01-19,4631
+T00853,P0304,D0016,Fever,Regular Checkup,Cardiology,2025-04-06,17000
+T00854,P0457,D0044,Fever,Regular Checkup,Pediatrics,2025-04-09,18967
+T00855,P0246,D0016,Arthritis,Regular Checkup,Cardiology,2025-11-25,6974
+T00856,P0442,D0003,Skin Allergy,Diagnostic Test,Pediatrics,2025-12-21,21091
+T00857,P0359,D0024,Diabetes,Follow-up Treatment,Neurology,2025-03-13,8478
+T00858,P0192,D0043,Gastritis,Medication,Gastroenterology,2025-03-21,2455
+T00859,P0441,D0046,Diabetes,Surgery,General Medicine,2025-09-11,23124
+T00860,P0179,D0009,Asthma,Diagnostic Test,Gynecology,2025-04-28,24260
+T00861,P0345,D0025,Heart Disease,Diagnostic Test,Cardiology,2025-03-15,8625
+T00862,P0375,D0040,Skin Allergy,Follow-up Treatment,Gastroenterology,2025-12-10,5210
+T00863,P0427,D0045,Arthritis,Follow-up Treatment,Orthopedics,2025-08-18,12147
+T00864,P0078,D0011,Asthma,Lifestyle Management,Gynecology,2025-12-29,18484
+T00865,P0448,D0031,Arthritis,Lifestyle Management,Neurology,2025-03-16,14176
+T00866,P0077,D0004,Skin Allergy,Lifestyle Management,Pediatrics,2026-03-10,23924
+T00867,P0211,D0023,Diabetes,Surgery,ENT,2025-02-08,1562
+T00868,P0334,D0018,Skin Allergy,Lifestyle Management,Neurology,2025-06-30,1756
+T00869,P0072,D0050,Diabetes,Diagnostic Test,Dermatology,2025-11-01,7000
+T00870,P0012,D0023,Thyroid Disorder,Medication,ENT,2025-10-22,19941
+T00871,P0061,D0004,Hypertension,Lifestyle Management,Pediatrics,2025-01-21,18620
+T00872,P0461,D0010,Arthritis,Surgery,Cardiology,2025-08-26,9887
+T00873,P0130,D0002,Migraine,Regular Checkup,General Medicine,2025-07-04,23361
+T00874,P0322,D0033,Asthma,Medication,Oncology,2025-07-22,5976
+T00875,P0179,D0026,Diabetes,Diagnostic Test,Pediatrics,2026-03-26,18109
+T00876,P0217,D0018,Migraine,Medication,Neurology,2026-02-20,7458
+T00877,P0095,D0038,Asthma,Physiotherapy,Neurology,2025-10-17,24712
+T00878,P0160,D0003,Gastritis,Follow-up Treatment,Pediatrics,2025-03-17,12518
+T00879,P0006,D0004,Diabetes,Lifestyle Management,Pediatrics,2025-09-29,11430
+T00880,P0444,D0046,Asthma,Lifestyle Management,General Medicine,2025-05-09,13129
+T00881,P0115,D0048,Fever,Diagnostic Test,Orthopedics,2025-12-03,19615
+T00882,P0009,D0030,Asthma,Diagnostic Test,Gynecology,2026-03-26,853
+T00883,P0485,D0040,Respiratory Infection,Medication,Gastroenterology,2025-11-27,2247
+T00884,P0177,D0020,Diabetes,Surgery,Dermatology,2025-10-06,10387
+T00885,P0226,D0024,Migraine,Physiotherapy,Neurology,2025-06-30,16099
+T00886,P0010,D0047,Heart Disease,Diagnostic Test,Oncology,2026-08-06,22193
+T00887,P0395,D0043,Asthma,Lifestyle Management,Gastroenterology,2025-05-04,17688
+T00888,P0413,D0006,Heart Disease,Regular Checkup,Cardiology,2026-06-02,10547
+T00889,P0380,D0018,Gastritis,Regular Checkup,Neurology,2026-08-23,20862
+T00890,P0202,D0039,Fever,Surgery,Pediatrics,2025-07-29,21130
+T00891,P0294,D0025,Diabetes,Regular Checkup,Cardiology,2025-01-30,2654
+T00892,P0080,D0019,Migraine,Regular Checkup,ENT,2025-01-08,7584
+T00893,P0443,D0047,Gastritis,Regular Checkup,Oncology,2025-01-18,5877
+T00894,P0261,D0019,Arthritis,Physiotherapy,ENT,2026-01-19,24339
+T00895,P0177,D0025,Respiratory Infection,Follow-up Treatment,Cardiology,2025-09-26,5780
+T00896,P0294,D0029,Thyroid Disorder,Follow-up Treatment,ENT,2026-01-27,18687
+T00897,P0296,D0035,Back Pain,Physiotherapy,Pediatrics,2026-04-16,14090
+T00898,P0031,D0003,Respiratory Infection,Medication,Pediatrics,2025-06-02,2710
+T00899,P0293,D0004,Back Pain,Lifestyle Management,Pediatrics,2026-03-12,3341
+T00900,P0232,D0045,Thyroid Disorder,Medication,Orthopedics,2025-06-16,17886
+T00901,P0314,D0039,Skin Allergy,Lifestyle Management,Pediatrics,2025-06-02,11552
+T00902,P0003,D0012,Fever,Surgery,Cardiology,2025-10-16,9798
+T00903,P0074,D0044,Diabetes,Lifestyle Management,Pediatrics,2026-03-22,19086
+T00904,P0193,D0041,Hypertension,Diagnostic Test,Oncology,2026-03-20,17970
+T00905,P0228,D0003,Diabetes,Surgery,Pediatrics,2025-11-22,11787
+T00906,P0083,D0016,Asthma,Physiotherapy,Cardiology,2025-08-11,13537
+T00907,P0343,D0031,Heart Disease,Lifestyle Management,Neurology,2025-07-30,22867
+T00908,P0496,D0032,Back Pain,Lifestyle Management,ENT,2025-11-20,10671
+T00909,P0234,D0014,Skin Allergy,Physiotherapy,Gynecology,2025-08-21,6452
+T00910,P0219,D0050,Thyroid Disorder,Follow-up Treatment,Dermatology,2025-04-17,22282
+T00911,P0077,D0044,Diabetes,Diagnostic Test,Pediatrics,2025-05-07,24798
+T00912,P0094,D0022,Asthma,Follow-up Treatment,Pediatrics,2025-04-15,18195
+T00913,P0217,D0013,Asthma,Physiotherapy,Cardiology,2026-06-24,22942
+T00914,P0036,D0029,Skin Allergy,Follow-up Treatment,ENT,2026-02-26,8718
+T00915,P0312,D0013,Respiratory Infection,Physiotherapy,Cardiology,2026-03-01,24920
+T00916,P0474,D0007,Migraine,Lifestyle Management,Gynecology,2026-01-30,2094
+T00917,P0484,D0003,Diabetes,Medication,Pediatrics,2026-01-31,19227
+T00918,P0086,D0004,Skin Allergy,Physiotherapy,Pediatrics,2026-01-10,4805
+T00919,P0287,D0044,Arthritis,Diagnostic Test,Pediatrics,2025-01-23,16556
+T00920,P0369,D0018,Gastritis,Follow-up Treatment,Neurology,2026-02-01,22755
+T00921,P0150,D0021,Fever,Lifestyle Management,Dermatology,2026-07-27,13973
+T00922,P0075,D0015,Back Pain,Medication,Neurology,2025-03-28,16152
+T00923,P0044,D0039,Back Pain,Lifestyle Management,Pediatrics,2026-02-19,24160
+T00924,P0052,D0011,Back Pain,Medication,Gynecology,2026-08-11,9522
+T00925,P0499,D0042,Diabetes,Lifestyle Management,Orthopedics,2025-02-13,20802
+T00926,P0431,D0031,Thyroid Disorder,Lifestyle Management,Neurology,2025-06-26,3085
+T00927,P0445,D0037,Heart Disease,Diagnostic Test,Pediatrics,2026-07-20,8743
+T00928,P0198,D0008,Arthritis,Surgery,Pediatrics,2025-12-23,7107
+T00929,P0356,D0033,Respiratory Infection,Lifestyle Management,Oncology,2026-01-03,9954
+T00930,P0169,D0047,Migraine,Diagnostic Test,Oncology,2025-06-27,9622
+T00931,P0348,D0002,Diabetes,Lifestyle Management,General Medicine,2025-07-17,4629
+T00932,P0489,D0005,Arthritis,Follow-up Treatment,Cardiology,2025-10-25,16308
+T00933,P0121,D0037,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-06-13,9528
+T00934,P0183,D0004,Hypertension,Physiotherapy,Pediatrics,2026-02-08,15874
+T00935,P0372,D0047,Back Pain,Follow-up Treatment,Oncology,2025-11-07,6945
+T00936,P0224,D0047,Gastritis,Diagnostic Test,Oncology,2026-01-22,5647
+T00937,P0124,D0005,Hypertension,Lifestyle Management,Cardiology,2025-05-08,5377
+T00938,P0309,D0013,Heart Disease,Lifestyle Management,Cardiology,2025-07-22,14876
+T00939,P0474,D0006,Heart Disease,Surgery,Cardiology,2026-07-25,4041
+T00940,P0292,D0039,Fever,Surgery,Pediatrics,2026-02-22,2562
+T00941,P0358,D0029,Migraine,Follow-up Treatment,ENT,2025-08-31,24565
+T00942,P0095,D0020,Back Pain,Follow-up Treatment,Dermatology,2026-07-06,16562
+T00943,P0274,D0031,Arthritis,Regular Checkup,Neurology,2025-04-22,16891
+T00944,P0300,D0035,Thyroid Disorder,Diagnostic Test,Pediatrics,2026-02-03,1384
+T00945,P0493,D0012,Fever,Medication,Cardiology,2026-02-26,18163
+T00946,P0114,D0029,Migraine,Follow-up Treatment,ENT,2026-01-08,19343
+T00947,P0397,D0046,Migraine,Physiotherapy,General Medicine,2026-04-15,19470
+T00948,P0187,D0035,Hypertension,Diagnostic Test,Pediatrics,2025-07-26,21114
+T00949,P0434,D0049,Diabetes,Regular Checkup,Neurology,2026-02-13,10152
+T00950,P0086,D0023,Hypertension,Follow-up Treatment,ENT,2026-04-02,16035
+T00951,P0037,D0007,Heart Disease,Surgery,Gynecology,2025-11-29,13701
+T00952,P0483,D0028,Thyroid Disorder,Diagnostic Test,Cardiology,2025-02-25,17490
+T00953,P0096,D0034,Asthma,Surgery,General Medicine,2026-02-13,24059
+T00954,P0349,D0010,Skin Allergy,Follow-up Treatment,Cardiology,2025-04-08,6676
+T00955,P0206,D0001,Back Pain,Surgery,Pediatrics,2026-04-27,9768
+T00956,P0107,D0043,Heart Disease,Surgery,Gastroenterology,2025-11-16,6487
+T00957,P0307,D0036,Respiratory Infection,Regular Checkup,Gynecology,2026-04-23,20633
+T00958,P0472,D0016,Skin Allergy,Diagnostic Test,Cardiology,2025-10-23,12873
+T00959,P0357,D0030,Arthritis,Regular Checkup,Gynecology,2025-05-27,12012
+T00960,P0052,D0020,Skin Allergy,Surgery,Dermatology,2025-10-14,19606
+T00961,P0180,D0010,Skin Allergy,Diagnostic Test,Cardiology,2025-07-15,11765
+T00962,P0156,D0031,Heart Disease,Diagnostic Test,Neurology,2025-12-26,8003
+T00963,P0157,D0020,Back Pain,Follow-up Treatment,Dermatology,2025-07-01,17311
+T00964,P0307,D0044,Heart Disease,Regular Checkup,Pediatrics,2025-06-13,4591
+T00965,P0021,D0034,Hypertension,Follow-up Treatment,General Medicine,2025-06-22,14937
+T00966,P0046,D0042,Asthma,Medication,Orthopedics,2025-09-03,4499
+T00967,P0343,D0031,Arthritis,Regular Checkup,Neurology,2025-09-05,13285
+T00968,P0415,D0017,Heart Disease,Surgery,Pediatrics,2025-01-05,3877
+T00969,P0191,D0027,Skin Allergy,Lifestyle Management,Cardiology,2025-05-17,16433
+T00970,P0160,D0037,Arthritis,Physiotherapy,Pediatrics,2025-07-09,19959
+T00971,P0249,D0045,Migraine,Physiotherapy,Orthopedics,2025-09-25,552
+T00972,P0308,D0025,Thyroid Disorder,Surgery,Cardiology,2025-08-09,12417
+T00973,P0108,D0049,Respiratory Infection,Regular Checkup,Neurology,2026-01-07,1603
+T00974,P0345,D0034,Fever,Physiotherapy,General Medicine,2026-02-23,20417
+T00975,P0235,D0038,Gastritis,Diagnostic Test,Neurology,2025-12-26,6504
+T00976,P0342,D0013,Hypertension,Medication,Cardiology,2026-04-28,5023
+T00977,P0199,D0014,Asthma,Medication,Gynecology,2025-08-02,11297
+T00978,P0015,D0042,Migraine,Lifestyle Management,Orthopedics,2026-08-01,11363
+T00979,P0277,D0048,Migraine,Physiotherapy,Orthopedics,2025-01-09,4235
+T00980,P0160,D0035,Diabetes,Diagnostic Test,Pediatrics,2026-05-13,23151
+T00981,P0162,D0010,Thyroid Disorder,Diagnostic Test,Cardiology,2026-04-28,19642
+T00982,P0215,D0046,Skin Allergy,Physiotherapy,General Medicine,2025-07-28,19457
+T00983,P0488,D0047,Respiratory Infection,Diagnostic Test,Oncology,2026-01-19,5295
+T00984,P0427,D0037,Back Pain,Medication,Pediatrics,2026-01-02,17448
+T00985,P0329,D0015,Asthma,Diagnostic Test,Neurology,2025-05-31,9210
+T00986,P0268,D0005,Gastritis,Medication,Cardiology,2025-01-01,15509
+T00987,P0287,D0031,Back Pain,Surgery,Neurology,2026-08-16,908
+T00988,P0248,D0046,Fever,Surgery,General Medicine,2025-08-03,12613
+T00989,P0408,D0038,Hypertension,Lifestyle Management,Neurology,2025-01-26,6991
+T00990,P0117,D0005,Arthritis,Surgery,Cardiology,2025-04-27,4879
+T00991,P0381,D0005,Arthritis,Regular Checkup,Cardiology,2025-09-07,7562
+T00992,P0282,D0007,Asthma,Medication,Gynecology,2025-09-08,22157
+T00993,P0292,D0020,Arthritis,Surgery,Dermatology,2025-06-27,16748
+T00994,P0311,D0019,Fever,Lifestyle Management,ENT,2026-01-20,14132
+T00995,P0056,D0017,Skin Allergy,Follow-up Treatment,Pediatrics,2025-07-08,24864
+T00996,P0275,D0021,Respiratory Infection,Physiotherapy,Dermatology,2025-04-20,9394
+T00997,P0328,D0044,Skin Allergy,Regular Checkup,Pediatrics,2026-03-03,12947
+T00998,P0276,D0017,Diabetes,Regular Checkup,Pediatrics,2026-01-22,22180
+T00999,P0120,D0022,Fever,Surgery,Pediatrics,2025-10-23,24051
+T01000,P0209,D0017,Gastritis,Medication,Pediatrics,2025-07-28,16396
+T01001,P0252,D0016,Gastritis,Lifestyle Management,Cardiology,2025-05-15,5256
+T01002,P0193,D0002,Migraine,Regular Checkup,General Medicine,2026-06-04,19404
+T01003,P0445,D0004,Fever,Physiotherapy,Pediatrics,2025-05-24,6602
+T01004,P0387,D0044,Thyroid Disorder,Follow-up Treatment,Pediatrics,2025-11-20,4650
+T01005,P0349,D0043,Heart Disease,Regular Checkup,Gastroenterology,2026-03-21,24000
+T01006,P0321,D0048,Arthritis,Medication,Orthopedics,2026-03-02,3917
+T01007,P0246,D0031,Arthritis,Follow-up Treatment,Neurology,2025-11-14,16483
+T01008,P0162,D0012,Migraine,Diagnostic Test,Cardiology,2025-07-30,24750
+T01009,P0400,D0013,Gastritis,Physiotherapy,Cardiology,2025-09-02,3273
+T01010,P0074,D0025,Gastritis,Follow-up Treatment,Cardiology,2025-11-20,23108
+T01011,P0443,D0024,Respiratory Infection,Physiotherapy,Neurology,2025-04-24,18630
+T01012,P0371,D0047,Diabetes,Follow-up Treatment,Oncology,2026-08-20,10200
+T01013,P0258,D0044,Arthritis,Lifestyle Management,Pediatrics,2025-02-24,20474
+T01014,P0111,D0046,Back Pain,Medication,General Medicine,2026-02-23,5893
+T01015,P0443,D0005,Gastritis,Diagnostic Test,Cardiology,2025-05-19,5382
+T01016,P0399,D0027,Arthritis,Diagnostic Test,Cardiology,2025-05-18,24720
+T01017,P0173,D0020,Arthritis,Follow-up Treatment,Dermatology,2026-02-24,10291
+T01018,P0106,D0013,Asthma,Lifestyle Management,Cardiology,2025-05-30,21261
+T01019,P0323,D0019,Respiratory Infection,Regular Checkup,ENT,2025-05-28,19328
+T01020,P0114,D0036,Migraine,Follow-up Treatment,Gynecology,2025-07-30,18481
+T01021,P0039,D0001,Asthma,Regular Checkup,Pediatrics,2025-03-20,7830
+T01022,P0047,D0006,Diabetes,Regular Checkup,Cardiology,2025-10-20,23069
+T01023,P0069,D0006,Heart Disease,Surgery,Cardiology,2026-05-23,23242
+T01024,P0144,D0018,Arthritis,Physiotherapy,Neurology,2026-05-09,7503
+T01025,P0056,D0009,Asthma,Medication,Gynecology,2025-11-01,806
+T01026,P0352,D0048,Arthritis,Physiotherapy,Orthopedics,2026-06-22,20453
+T01027,P0242,D0045,Diabetes,Follow-up Treatment,Orthopedics,2025-08-06,839
+T01028,P0074,D0001,Gastritis,Medication,Pediatrics,2026-05-13,21829
+T01029,P0431,D0046,Back Pain,Medication,General Medicine,2025-11-21,21786
+T01030,P0002,D0049,Migraine,Surgery,Neurology,2025-10-13,12675
+T01031,P0479,D0016,Fever,Lifestyle Management,Cardiology,2025-03-25,17591
+T01032,P0148,D0043,Thyroid Disorder,Surgery,Gastroenterology,2025-06-11,9153
+T01033,P0401,D0042,Migraine,Physiotherapy,Orthopedics,2025-08-15,12353
+T01034,P0093,D0050,Hypertension,Surgery,Dermatology,2025-11-30,11691
+T01035,P0284,D0042,Thyroid Disorder,Regular Checkup,Orthopedics,2026-03-31,5834
+T01036,P0131,D0035,Migraine,Physiotherapy,Pediatrics,2025-02-22,3242
+T01037,P0179,D0030,Heart Disease,Surgery,Gynecology,2026-06-24,1021
+T01038,P0353,D0005,Heart Disease,Physiotherapy,Cardiology,2025-06-07,13667
+T01039,P0207,D0048,Asthma,Medication,Orthopedics,2026-01-21,2553
+T01040,P0182,D0031,Respiratory Infection,Physiotherapy,Neurology,2026-07-28,7623
+T01041,P0369,D0050,Asthma,Surgery,Dermatology,2025-07-08,10264
+T01042,P0158,D0007,Asthma,Regular Checkup,Gynecology,2025-01-02,14192
+T01043,P0032,D0006,Thyroid Disorder,Lifestyle Management,Cardiology,2026-06-19,1021
+T01044,P0045,D0009,Migraine,Physiotherapy,Gynecology,2025-04-05,24520
+T01045,P0189,D0032,Thyroid Disorder,Follow-up Treatment,ENT,2026-01-06,7615
+T01046,P0305,D0009,Hypertension,Medication,Gynecology,2025-04-21,17785
+T01047,P0174,D0032,Asthma,Regular Checkup,ENT,2026-03-27,8837
+T01048,P0438,D0019,Migraine,Physiotherapy,ENT,2026-02-11,24714
+T01049,P0418,D0017,Heart Disease,Medication,Pediatrics,2025-07-13,4691
+T01050,P0374,D0022,Heart Disease,Regular Checkup,Pediatrics,2025-01-20,22639
+T01051,P0087,D0029,Diabetes,Diagnostic Test,ENT,2025-12-01,6259
+T01052,P0200,D0016,Back Pain,Regular Checkup,Cardiology,2025-12-26,13197
+T01053,P0061,D0004,Gastritis,Surgery,Pediatrics,2025-01-15,12797
+T01054,P0288,D0017,Hypertension,Follow-up Treatment,Pediatrics,2025-06-18,4765
+T01055,P0150,D0033,Diabetes,Follow-up Treatment,Oncology,2025-11-20,15147
+T01056,P0498,D0046,Migraine,Physiotherapy,General Medicine,2025-04-02,12926
+T01057,P0476,D0023,Arthritis,Physiotherapy,ENT,2025-03-10,22897
+T01058,P0061,D0038,Skin Allergy,Surgery,Neurology,2026-02-26,2954
+T01059,P0464,D0042,Respiratory Infection,Lifestyle Management,Orthopedics,2025-06-28,23986
+T01060,P0135,D0039,Gastritis,Follow-up Treatment,Pediatrics,2025-04-03,9462
+T01061,P0247,D0018,Diabetes,Physiotherapy,Neurology,2025-01-13,20856
+T01062,P0349,D0015,Arthritis,Physiotherapy,Neurology,2026-06-28,9220
+T01063,P0106,D0040,Back Pain,Regular Checkup,Gastroenterology,2025-09-25,7340
+T01064,P0471,D0023,Diabetes,Physiotherapy,ENT,2025-06-04,17830
+T01065,P0186,D0021,Asthma,Lifestyle Management,Dermatology,2025-08-29,11920
+T01066,P0420,D0050,Asthma,Medication,Dermatology,2025-01-18,8383
+T01067,P0162,D0014,Diabetes,Follow-up Treatment,Gynecology,2026-01-16,2245
+T01068,P0432,D0032,Respiratory Infection,Diagnostic Test,ENT,2026-05-17,12033
+T01069,P0104,D0041,Heart Disease,Physiotherapy,Oncology,2026-01-02,9515
+T01070,P0079,D0007,Back Pain,Lifestyle Management,Gynecology,2025-01-01,4364
+T01071,P0050,D0030,Back Pain,Medication,Gynecology,2025-08-22,22172
+T01072,P0474,D0025,Hypertension,Surgery,Cardiology,2026-01-27,22364
+T01073,P0045,D0032,Fever,Diagnostic Test,ENT,2025-01-19,10570
+T01074,P0014,D0028,Thyroid Disorder,Regular Checkup,Cardiology,2026-08-13,17446
+T01075,P0271,D0024,Skin Allergy,Diagnostic Test,Neurology,2025-01-23,7554
+T01076,P0251,D0026,Gastritis,Diagnostic Test,Pediatrics,2025-09-29,21209
+T01077,P0199,D0039,Respiratory Infection,Regular Checkup,Pediatrics,2025-01-08,14648
+T01078,P0033,D0040,Skin Allergy,Lifestyle Management,Gastroenterology,2025-04-07,5402
+T01079,P0398,D0023,Gastritis,Physiotherapy,ENT,2025-01-23,10434
+T01080,P0158,D0033,Fever,Medication,Oncology,2026-04-12,18063
+T01081,P0495,D0005,Diabetes,Diagnostic Test,Cardiology,2026-03-14,1014
+T01082,P0135,D0026,Skin Allergy,Surgery,Pediatrics,2026-05-24,10315
+T01083,P0034,D0001,Skin Allergy,Follow-up Treatment,Pediatrics,2025-01-04,23134
+T01084,P0288,D0040,Fever,Surgery,Gastroenterology,2026-05-23,4621
+T01085,P0098,D0048,Hypertension,Diagnostic Test,Orthopedics,2025-07-22,19448
+T01086,P0087,D0024,Migraine,Lifestyle Management,Neurology,2026-03-13,1833
+T01087,P0321,D0035,Asthma,Diagnostic Test,Pediatrics,2025-12-22,2322
+T01088,P0016,D0024,Migraine,Physiotherapy,Neurology,2026-05-07,22420
+T01089,P0438,D0036,Gastritis,Physiotherapy,Gynecology,2025-08-11,5992
+T01090,P0463,D0036,Thyroid Disorder,Surgery,Gynecology,2026-01-29,12426
+T01091,P0145,D0029,Gastritis,Lifestyle Management,ENT,2025-08-06,10519
+T01092,P0322,D0025,Migraine,Medication,Cardiology,2026-03-05,23017
+T01093,P0023,D0019,Migraine,Regular Checkup,ENT,2026-04-03,2044
+T01094,P0010,D0022,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-06-06,11185
+T01095,P0122,D0023,Diabetes,Physiotherapy,ENT,2025-11-08,18907
+T01096,P0149,D0037,Diabetes,Follow-up Treatment,Pediatrics,2026-04-06,24105
+T01097,P0168,D0019,Migraine,Medication,ENT,2025-02-01,4526
+T01098,P0070,D0028,Arthritis,Regular Checkup,Cardiology,2026-07-15,17352
+T01099,P0250,D0024,Thyroid Disorder,Medication,Neurology,2025-10-23,16054
+T01100,P0046,D0016,Hypertension,Diagnostic Test,Cardiology,2026-08-03,16210
+T01101,P0032,D0030,Migraine,Lifestyle Management,Gynecology,2025-08-30,15204
+T01102,P0187,D0005,Skin Allergy,Physiotherapy,Cardiology,2025-06-24,6105
+T01103,P0384,D0040,Asthma,Surgery,Gastroenterology,2026-02-24,5881
+T01104,P0274,D0025,Heart Disease,Lifestyle Management,Cardiology,2025-06-20,24094
+T01105,P0380,D0023,Fever,Diagnostic Test,ENT,2026-04-15,4261
+T01106,P0041,D0037,Diabetes,Diagnostic Test,Pediatrics,2025-09-14,10695
+T01107,P0243,D0028,Asthma,Surgery,Cardiology,2026-05-01,18417
+T01108,P0062,D0017,Arthritis,Medication,Pediatrics,2025-10-22,17210
+T01109,P0230,D0004,Respiratory Infection,Diagnostic Test,Pediatrics,2025-10-19,24516
+T01110,P0114,D0050,Asthma,Medication,Dermatology,2025-05-01,10324
+T01111,P0498,D0018,Skin Allergy,Diagnostic Test,Neurology,2026-04-01,7383
+T01112,P0059,D0016,Respiratory Infection,Physiotherapy,Cardiology,2026-03-03,8263
+T01113,P0159,D0003,Gastritis,Follow-up Treatment,Pediatrics,2026-05-24,15265
+T01114,P0257,D0020,Fever,Medication,Dermatology,2026-03-21,13893
+T01115,P0114,D0046,Migraine,Diagnostic Test,General Medicine,2025-08-24,8373
+T01116,P0400,D0005,Arthritis,Follow-up Treatment,Cardiology,2025-10-07,22942
+T01117,P0428,D0042,Diabetes,Lifestyle Management,Orthopedics,2025-01-08,9018
+T01118,P0441,D0013,Back Pain,Follow-up Treatment,Cardiology,2025-06-23,19722
+T01119,P0422,D0019,Respiratory Infection,Surgery,ENT,2026-03-23,19049
+T01120,P0321,D0017,Arthritis,Follow-up Treatment,Pediatrics,2025-11-13,18831
+T01121,P0329,D0017,Hypertension,Surgery,Pediatrics,2026-02-19,7114
+T01122,P0399,D0033,Back Pain,Diagnostic Test,Oncology,2026-01-31,17892
+T01123,P0133,D0038,Arthritis,Medication,Neurology,2026-02-13,21336
+T01124,P0048,D0002,Thyroid Disorder,Physiotherapy,General Medicine,2025-12-22,13467
+T01125,P0121,D0001,Skin Allergy,Medication,Pediatrics,2025-04-04,8948
+T01126,P0272,D0006,Migraine,Lifestyle Management,Cardiology,2026-05-11,10801
+T01127,P0072,D0018,Hypertension,Physiotherapy,Neurology,2025-12-05,11161
+T01128,P0423,D0021,Skin Allergy,Follow-up Treatment,Dermatology,2025-07-25,18750
+T01129,P0305,D0004,Migraine,Medication,Pediatrics,2025-10-11,15895
+T01130,P0490,D0034,Migraine,Regular Checkup,General Medicine,2025-05-27,8528
+T01131,P0008,D0040,Back Pain,Medication,Gastroenterology,2026-04-03,10289
+T01132,P0052,D0037,Thyroid Disorder,Follow-up Treatment,Pediatrics,2025-12-26,19487
+T01133,P0377,D0049,Asthma,Lifestyle Management,Neurology,2025-01-25,1323
+T01134,P0361,D0048,Arthritis,Regular Checkup,Orthopedics,2026-08-22,24012
+T01135,P0121,D0028,Skin Allergy,Regular Checkup,Cardiology,2026-01-11,16564
+T01136,P0158,D0015,Diabetes,Lifestyle Management,Neurology,2025-06-18,24470
+T01137,P0403,D0009,Arthritis,Physiotherapy,Gynecology,2025-11-24,4642
+T01138,P0487,D0008,Gastritis,Medication,Pediatrics,2025-02-13,4041
+T01139,P0372,D0048,Arthritis,Regular Checkup,Orthopedics,2025-07-13,17545
+T01140,P0185,D0020,Gastritis,Lifestyle Management,Dermatology,2025-03-07,24577
+T01141,P0171,D0017,Thyroid Disorder,Medication,Pediatrics,2026-01-27,22463
+T01142,P0071,D0047,Hypertension,Follow-up Treatment,Oncology,2025-11-03,10403
+T01143,P0147,D0043,Asthma,Surgery,Gastroenterology,2025-06-18,4486
+T01144,P0446,D0022,Heart Disease,Lifestyle Management,Pediatrics,2025-01-31,11773
+T01145,P0295,D0025,Diabetes,Regular Checkup,Cardiology,2025-07-28,3899
+T01146,P0070,D0018,Thyroid Disorder,Diagnostic Test,Neurology,2025-07-20,13354
+T01147,P0149,D0046,Gastritis,Lifestyle Management,General Medicine,2025-05-18,10525
+T01148,P0425,D0022,Skin Allergy,Surgery,Pediatrics,2026-05-14,22508
+T01149,P0073,D0034,Respiratory Infection,Medication,General Medicine,2026-05-14,824
+T01150,P0158,D0044,Skin Allergy,Medication,Pediatrics,2025-10-12,1024
+T01151,P0033,D0045,Fever,Regular Checkup,Orthopedics,2025-12-24,19036
+T01152,P0314,D0019,Diabetes,Regular Checkup,ENT,2025-07-30,6134
+T01153,P0084,D0047,Migraine,Follow-up Treatment,Oncology,2025-05-28,23005
+T01154,P0367,D0024,Diabetes,Medication,Neurology,2026-08-14,5865
+T01155,P0271,D0007,Hypertension,Regular Checkup,Gynecology,2025-11-24,8692
+T01156,P0342,D0029,Arthritis,Regular Checkup,ENT,2026-03-28,4649
+T01157,P0126,D0003,Gastritis,Regular Checkup,Pediatrics,2026-03-10,4302
+T01158,P0059,D0029,Diabetes,Diagnostic Test,ENT,2026-03-26,4782
+T01159,P0176,D0037,Fever,Medication,Pediatrics,2026-02-16,7829
+T01160,P0019,D0040,Hypertension,Physiotherapy,Gastroenterology,2026-02-01,4601
+T01161,P0198,D0046,Hypertension,Medication,General Medicine,2025-09-08,14569
+T01162,P0406,D0046,Thyroid Disorder,Follow-up Treatment,General Medicine,2025-08-12,14833
+T01163,P0181,D0043,Heart Disease,Diagnostic Test,Gastroenterology,2025-03-09,8655
+T01164,P0284,D0010,Respiratory Infection,Follow-up Treatment,Cardiology,2025-01-24,19681
+T01165,P0327,D0025,Migraine,Surgery,Cardiology,2025-05-23,5482
+T01166,P0161,D0008,Migraine,Diagnostic Test,Pediatrics,2025-07-28,13177
+T01167,P0368,D0030,Fever,Physiotherapy,Gynecology,2025-04-14,9437
+T01168,P0095,D0001,Hypertension,Regular Checkup,Pediatrics,2025-04-22,15720
+T01169,P0086,D0031,Diabetes,Follow-up Treatment,Neurology,2026-03-14,4373
+T01170,P0415,D0009,Skin Allergy,Diagnostic Test,Gynecology,2025-03-27,10644
+T01171,P0031,D0017,Back Pain,Diagnostic Test,Pediatrics,2025-06-17,2412
+T01172,P0204,D0031,Skin Allergy,Regular Checkup,Neurology,2025-07-23,17178
+T01173,P0087,D0008,Migraine,Regular Checkup,Pediatrics,2025-02-20,4842
+T01174,P0084,D0042,Respiratory Infection,Medication,Orthopedics,2026-06-22,8243
+T01175,P0154,D0049,Diabetes,Medication,Neurology,2025-04-01,16760
+T01176,P0391,D0011,Heart Disease,Surgery,Gynecology,2025-03-20,7543
+T01177,P0009,D0036,Thyroid Disorder,Lifestyle Management,Gynecology,2026-03-10,9574
+T01178,P0318,D0047,Asthma,Medication,Oncology,2026-04-28,10783
+T01179,P0386,D0016,Arthritis,Regular Checkup,Cardiology,2026-03-07,20529
+T01180,P0459,D0033,Skin Allergy,Physiotherapy,Oncology,2026-07-12,17675
+T01181,P0022,D0038,Heart Disease,Medication,Neurology,2026-03-01,8239
+T01182,P0411,D0044,Back Pain,Diagnostic Test,Pediatrics,2026-08-14,9127
+T01183,P0034,D0042,Migraine,Medication,Orthopedics,2026-08-01,6758
+T01184,P0154,D0049,Hypertension,Medication,Neurology,2025-02-12,10518
+T01185,P0314,D0002,Fever,Medication,General Medicine,2025-05-06,18058
+T01186,P0341,D0045,Hypertension,Regular Checkup,Orthopedics,2026-07-01,10957
+T01187,P0017,D0006,Diabetes,Diagnostic Test,Cardiology,2025-01-02,10930
+T01188,P0116,D0029,Respiratory Infection,Lifestyle Management,ENT,2025-04-24,17193
+T01189,P0162,D0002,Back Pain,Surgery,General Medicine,2025-10-21,17391
+T01190,P0482,D0005,Back Pain,Follow-up Treatment,Cardiology,2025-03-06,17211
+T01191,P0307,D0036,Skin Allergy,Diagnostic Test,Gynecology,2026-05-27,17991
+T01192,P0063,D0005,Diabetes,Lifestyle Management,Cardiology,2026-07-29,7995
+T01193,P0484,D0035,Heart Disease,Surgery,Pediatrics,2025-08-18,11073
+T01194,P0406,D0002,Arthritis,Medication,General Medicine,2025-07-28,17950
+T01195,P0439,D0009,Gastritis,Lifestyle Management,Gynecology,2026-06-09,8001
+T01196,P0232,D0015,Diabetes,Lifestyle Management,Neurology,2025-08-11,11771
+T01197,P0380,D0013,Diabetes,Diagnostic Test,Cardiology,2026-04-14,8903
+T01198,P0398,D0021,Fever,Regular Checkup,Dermatology,2025-08-31,1542
+T01199,P0454,D0012,Migraine,Follow-up Treatment,Cardiology,2025-12-03,7314
+T01200,P0209,D0032,Gastritis,Medication,ENT,2025-05-31,16108
+T01201,P0068,D0030,Back Pain,Regular Checkup,Gynecology,2025-11-03,24853
+T01202,P0074,D0044,Hypertension,Lifestyle Management,Pediatrics,2025-08-14,15555
+T01203,P0100,D0019,Skin Allergy,Diagnostic Test,ENT,2026-02-10,12385
+T01204,P0293,D0037,Gastritis,Diagnostic Test,Pediatrics,2026-01-03,14225
+T01205,P0036,D0050,Skin Allergy,Physiotherapy,Dermatology,2025-07-07,22938
+T01206,P0016,D0022,Diabetes,Follow-up Treatment,Pediatrics,2025-06-06,10578
+T01207,P0233,D0009,Heart Disease,Medication,Gynecology,2026-03-21,14372
+T01208,P0190,D0027,Skin Allergy,Follow-up Treatment,Cardiology,2026-02-19,8794
+T01209,P0139,D0030,Fever,Surgery,Gynecology,2026-01-02,16601
+T01210,P0294,D0016,Diabetes,Physiotherapy,Cardiology,2026-08-17,6470
+T01211,P0368,D0018,Arthritis,Physiotherapy,Neurology,2025-09-14,14469
+T01212,P0463,D0036,Hypertension,Medication,Gynecology,2025-03-04,10765
+T01213,P0496,D0003,Migraine,Diagnostic Test,Pediatrics,2025-03-08,3578
+T01214,P0380,D0013,Gastritis,Regular Checkup,Cardiology,2025-08-04,4549
+T01215,P0143,D0047,Fever,Medication,Oncology,2026-08-06,12841
+T01216,P0161,D0042,Diabetes,Surgery,Orthopedics,2025-11-02,14564
+T01217,P0270,D0018,Respiratory Infection,Physiotherapy,Neurology,2026-03-22,17907
+T01218,P0052,D0026,Migraine,Diagnostic Test,Pediatrics,2025-02-18,19394
+T01219,P0094,D0026,Thyroid Disorder,Regular Checkup,Pediatrics,2025-12-17,24214
+T01220,P0153,D0040,Thyroid Disorder,Follow-up Treatment,Gastroenterology,2025-05-14,23468
+T01221,P0381,D0035,Hypertension,Follow-up Treatment,Pediatrics,2026-01-16,15082
+T01222,P0378,D0016,Asthma,Regular Checkup,Cardiology,2025-01-08,19261
+T01223,P0251,D0040,Thyroid Disorder,Regular Checkup,Gastroenterology,2025-01-10,546
+T01224,P0381,D0008,Fever,Diagnostic Test,Pediatrics,2025-01-03,3288
+T01225,P0072,D0047,Gastritis,Medication,Oncology,2025-09-08,24220
+T01226,P0082,D0042,Hypertension,Physiotherapy,Orthopedics,2026-01-04,1824
+T01227,P0163,D0040,Heart Disease,Diagnostic Test,Gastroenterology,2026-01-02,10421
+T01228,P0409,D0014,Skin Allergy,Surgery,Gynecology,2026-07-01,9371
+T01229,P0032,D0034,Hypertension,Medication,General Medicine,2026-04-10,12545
+T01230,P0080,D0048,Respiratory Infection,Surgery,Orthopedics,2025-11-02,14780
+T01231,P0160,D0041,Diabetes,Follow-up Treatment,Oncology,2026-07-21,11195
+T01232,P0390,D0047,Fever,Lifestyle Management,Oncology,2026-03-14,5967
+T01233,P0144,D0028,Skin Allergy,Surgery,Cardiology,2026-04-25,8643
+T01234,P0495,D0045,Arthritis,Lifestyle Management,Orthopedics,2025-06-16,1467
+T01235,P0372,D0014,Gastritis,Regular Checkup,Gynecology,2025-05-05,5552
+T01236,P0226,D0021,Gastritis,Medication,Dermatology,2025-10-06,9016
+T01237,P0365,D0031,Hypertension,Medication,Neurology,2025-12-14,19044
+T01238,P0139,D0032,Heart Disease,Surgery,ENT,2025-09-22,1172
+T01239,P0011,D0002,Diabetes,Physiotherapy,General Medicine,2025-01-07,670
+T01240,P0088,D0023,Migraine,Lifestyle Management,ENT,2026-06-17,17615
+T01241,P0113,D0022,Hypertension,Lifestyle Management,Pediatrics,2025-08-10,6345
+T01242,P0192,D0047,Gastritis,Physiotherapy,Oncology,2025-06-18,10804
+T01243,P0157,D0026,Skin Allergy,Diagnostic Test,Pediatrics,2025-05-12,24443
+T01244,P0236,D0050,Arthritis,Regular Checkup,Dermatology,2026-05-19,20804
+T01245,P0409,D0015,Gastritis,Regular Checkup,Neurology,2025-09-24,5494
+T01246,P0278,D0049,Respiratory Infection,Surgery,Neurology,2025-08-30,23875
+T01247,P0080,D0013,Heart Disease,Follow-up Treatment,Cardiology,2025-09-13,7503
+T01248,P0438,D0043,Skin Allergy,Lifestyle Management,Gastroenterology,2025-09-29,2016
+T01249,P0333,D0024,Thyroid Disorder,Diagnostic Test,Neurology,2025-11-08,9421
+T01250,P0432,D0027,Heart Disease,Medication,Cardiology,2025-09-23,18008
+T01251,P0020,D0035,Thyroid Disorder,Regular Checkup,Pediatrics,2025-03-25,23868
+T01252,P0407,D0040,Skin Allergy,Regular Checkup,Gastroenterology,2026-08-22,18738
+T01253,P0225,D0021,Skin Allergy,Follow-up Treatment,Dermatology,2025-08-25,24425
+T01254,P0003,D0014,Gastritis,Lifestyle Management,Gynecology,2025-12-18,1402
+T01255,P0150,D0027,Diabetes,Diagnostic Test,Cardiology,2025-03-04,22705
+T01256,P0251,D0033,Asthma,Lifestyle Management,Oncology,2025-08-07,22249
+T01257,P0471,D0041,Migraine,Diagnostic Test,Oncology,2025-07-08,11217
+T01258,P0489,D0034,Gastritis,Follow-up Treatment,General Medicine,2026-03-20,21861
+T01259,P0388,D0008,Thyroid Disorder,Follow-up Treatment,Pediatrics,2025-02-10,4126
+T01260,P0014,D0030,Fever,Lifestyle Management,Gynecology,2025-05-10,21486
+T01261,P0161,D0033,Skin Allergy,Physiotherapy,Oncology,2026-06-21,10863
+T01262,P0160,D0015,Thyroid Disorder,Medication,Neurology,2026-07-16,11707
+T01263,P0427,D0013,Gastritis,Regular Checkup,Cardiology,2025-12-24,22485
+T01264,P0115,D0035,Skin Allergy,Follow-up Treatment,Pediatrics,2025-09-07,5295
+T01265,P0073,D0029,Hypertension,Lifestyle Management,ENT,2025-09-13,12487
+T01266,P0291,D0047,Gastritis,Regular Checkup,Oncology,2025-10-26,13702
+T01267,P0441,D0022,Arthritis,Diagnostic Test,Pediatrics,2025-11-08,22111
+T01268,P0013,D0039,Asthma,Medication,Pediatrics,2025-01-06,2928
+T01269,P0026,D0042,Respiratory Infection,Lifestyle Management,Orthopedics,2025-10-10,15716
+T01270,P0452,D0040,Respiratory Infection,Diagnostic Test,Gastroenterology,2025-03-20,14599
+T01271,P0365,D0017,Diabetes,Surgery,Pediatrics,2025-07-09,8286
+T01272,P0239,D0040,Arthritis,Physiotherapy,Gastroenterology,2025-02-04,9509
+T01273,P0319,D0007,Arthritis,Regular Checkup,Gynecology,2025-08-16,4885
+T01274,P0417,D0002,Gastritis,Follow-up Treatment,General Medicine,2025-06-29,15983
+T01275,P0486,D0042,Thyroid Disorder,Surgery,Orthopedics,2025-10-17,14036
+T01276,P0194,D0050,Hypertension,Physiotherapy,Dermatology,2025-12-05,17931
+T01277,P0149,D0021,Fever,Physiotherapy,Dermatology,2026-07-12,5700
+T01278,P0079,D0041,Skin Allergy,Diagnostic Test,Oncology,2026-01-03,18943
+T01279,P0428,D0014,Heart Disease,Lifestyle Management,Gynecology,2026-06-05,7490
+T01280,P0308,D0026,Gastritis,Regular Checkup,Pediatrics,2025-03-22,6850
+T01281,P0017,D0005,Migraine,Diagnostic Test,Cardiology,2025-06-23,18964
+T01282,P0348,D0030,Diabetes,Follow-up Treatment,Gynecology,2025-10-26,15409
+T01283,P0324,D0003,Diabetes,Physiotherapy,Pediatrics,2025-03-18,8574
+T01284,P0458,D0041,Arthritis,Medication,Oncology,2026-02-16,2042
+T01285,P0200,D0029,Fever,Diagnostic Test,ENT,2025-01-20,2937
+T01286,P0198,D0024,Respiratory Infection,Surgery,Neurology,2026-02-27,12928
+T01287,P0295,D0021,Thyroid Disorder,Lifestyle Management,Dermatology,2026-03-07,2095
+T01288,P0270,D0024,Hypertension,Surgery,Neurology,2026-01-26,24949
+T01289,P0429,D0036,Thyroid Disorder,Diagnostic Test,Gynecology,2026-02-04,22525
+T01290,P0016,D0024,Thyroid Disorder,Lifestyle Management,Neurology,2025-11-22,19272
+T01291,P0391,D0029,Migraine,Regular Checkup,ENT,2025-11-06,22962
+T01292,P0009,D0006,Gastritis,Follow-up Treatment,Cardiology,2026-06-01,18850
+T01293,P0249,D0001,Fever,Lifestyle Management,Pediatrics,2025-02-25,6069
+T01294,P0276,D0049,Gastritis,Physiotherapy,Neurology,2025-09-27,1485
+T01295,P0361,D0024,Back Pain,Diagnostic Test,Neurology,2025-04-24,8658
+T01296,P0328,D0014,Migraine,Medication,Gynecology,2026-03-07,16867
+T01297,P0134,D0002,Respiratory Infection,Physiotherapy,General Medicine,2025-07-31,5323
+T01298,P0372,D0045,Skin Allergy,Regular Checkup,Orthopedics,2025-02-27,17312
+T01299,P0124,D0012,Diabetes,Physiotherapy,Cardiology,2025-09-09,9046
+T01300,P0152,D0009,Heart Disease,Medication,Gynecology,2025-08-17,7907
+T01301,P0001,D0046,Respiratory Infection,Lifestyle Management,General Medicine,2025-08-31,24213
+T01302,P0468,D0042,Thyroid Disorder,Surgery,Orthopedics,2025-01-27,22538
+T01303,P0486,D0007,Back Pain,Surgery,Gynecology,2025-03-15,18202
+T01304,P0475,D0035,Diabetes,Surgery,Pediatrics,2025-09-26,3984
+T01305,P0428,D0047,Migraine,Diagnostic Test,Oncology,2026-05-20,14798
+T01306,P0427,D0031,Skin Allergy,Follow-up Treatment,Neurology,2025-04-04,8776
+T01307,P0301,D0004,Asthma,Lifestyle Management,Pediatrics,2025-10-27,11212
+T01308,P0030,D0008,Heart Disease,Physiotherapy,Pediatrics,2026-07-02,21274
+T01309,P0193,D0029,Hypertension,Diagnostic Test,ENT,2026-06-23,22446
+T01310,P0074,D0026,Arthritis,Follow-up Treatment,Pediatrics,2025-06-04,7131
+T01311,P0268,D0024,Gastritis,Follow-up Treatment,Neurology,2025-08-20,23730
+T01312,P0131,D0019,Back Pain,Lifestyle Management,ENT,2026-07-20,10004
+T01313,P0105,D0030,Diabetes,Surgery,Gynecology,2025-12-09,1521
+T01314,P0055,D0009,Migraine,Physiotherapy,Gynecology,2025-10-18,3909
+T01315,P0417,D0008,Migraine,Physiotherapy,Pediatrics,2026-05-10,24560
+T01316,P0359,D0027,Heart Disease,Surgery,Cardiology,2025-05-25,23769
+T01317,P0352,D0037,Migraine,Follow-up Treatment,Pediatrics,2025-06-02,21805
+T01318,P0147,D0036,Gastritis,Regular Checkup,Gynecology,2026-02-11,17350
+T01319,P0371,D0010,Hypertension,Medication,Cardiology,2025-10-17,13866
+T01320,P0309,D0004,Fever,Diagnostic Test,Pediatrics,2026-05-24,9191
+T01321,P0106,D0007,Respiratory Infection,Surgery,Gynecology,2025-01-27,21037
+T01322,P0463,D0045,Respiratory Infection,Surgery,Orthopedics,2025-01-14,11204
+T01323,P0185,D0025,Skin Allergy,Regular Checkup,Cardiology,2026-03-27,22876
+T01324,P0008,D0003,Respiratory Infection,Physiotherapy,Pediatrics,2025-05-30,19087
+T01325,P0083,D0008,Skin Allergy,Lifestyle Management,Pediatrics,2026-03-13,15947
+T01326,P0343,D0007,Back Pain,Surgery,Gynecology,2026-03-13,12693
+T01327,P0343,D0039,Migraine,Lifestyle Management,Pediatrics,2025-09-03,16753
+T01328,P0136,D0041,Fever,Follow-up Treatment,Oncology,2025-01-19,13268
+T01329,P0205,D0030,Respiratory Infection,Physiotherapy,Gynecology,2026-03-16,11710
+T01330,P0070,D0017,Migraine,Diagnostic Test,Pediatrics,2025-04-03,4480
+T01331,P0020,D0039,Fever,Surgery,Pediatrics,2025-08-28,19309
+T01332,P0038,D0024,Skin Allergy,Medication,Neurology,2026-03-21,9723
+T01333,P0246,D0039,Heart Disease,Medication,Pediatrics,2025-12-21,7607
+T01334,P0350,D0013,Skin Allergy,Surgery,Cardiology,2026-03-01,7613
+T01335,P0328,D0044,Gastritis,Follow-up Treatment,Pediatrics,2026-04-12,8485
+T01336,P0155,D0022,Back Pain,Lifestyle Management,Pediatrics,2026-02-08,16636
+T01337,P0168,D0030,Back Pain,Physiotherapy,Gynecology,2026-05-21,4327
+T01338,P0154,D0048,Respiratory Infection,Follow-up Treatment,Orthopedics,2025-10-03,17154
+T01339,P0316,D0001,Heart Disease,Medication,Pediatrics,2026-06-02,19079
+T01340,P0043,D0014,Migraine,Surgery,Gynecology,2026-06-18,13986
+T01341,P0301,D0048,Skin Allergy,Medication,Orthopedics,2025-08-29,8406
+T01342,P0485,D0022,Diabetes,Follow-up Treatment,Pediatrics,2025-02-28,10454
+T01343,P0085,D0033,Skin Allergy,Regular Checkup,Oncology,2025-08-04,17462
+T01344,P0351,D0021,Migraine,Lifestyle Management,Dermatology,2025-09-19,1534
+T01345,P0224,D0017,Gastritis,Lifestyle Management,Pediatrics,2025-01-02,21932
+T01346,P0332,D0014,Heart Disease,Physiotherapy,Gynecology,2025-02-07,15873
+T01347,P0447,D0048,Skin Allergy,Lifestyle Management,Orthopedics,2025-10-13,19043
+T01348,P0301,D0017,Hypertension,Follow-up Treatment,Pediatrics,2025-07-16,11373
+T01349,P0253,D0026,Arthritis,Regular Checkup,Pediatrics,2025-08-13,13950
+T01350,P0100,D0031,Diabetes,Surgery,Neurology,2025-03-03,21013
+T01351,P0315,D0003,Diabetes,Regular Checkup,Pediatrics,2026-01-01,24475
+T01352,P0470,D0035,Arthritis,Regular Checkup,Pediatrics,2025-10-29,22970
+T01353,P0495,D0004,Skin Allergy,Diagnostic Test,Pediatrics,2026-06-21,21312
+T01354,P0087,D0043,Gastritis,Follow-up Treatment,Gastroenterology,2025-02-19,9142
+T01355,P0444,D0047,Hypertension,Surgery,Oncology,2026-03-03,23685
+T01356,P0200,D0049,Diabetes,Surgery,Neurology,2026-08-22,1553
+T01357,P0211,D0034,Fever,Regular Checkup,General Medicine,2025-05-24,22164
+T01358,P0342,D0036,Thyroid Disorder,Diagnostic Test,Gynecology,2025-05-16,23027
+T01359,P0008,D0007,Migraine,Surgery,Gynecology,2026-08-12,3657
+T01360,P0164,D0015,Arthritis,Diagnostic Test,Neurology,2025-11-07,16464
+T01361,P0015,D0020,Gastritis,Surgery,Dermatology,2025-12-27,20952
+T01362,P0266,D0023,Back Pain,Medication,ENT,2026-03-19,10259
+T01363,P0256,D0035,Skin Allergy,Lifestyle Management,Pediatrics,2025-03-26,3100
+T01364,P0332,D0033,Thyroid Disorder,Follow-up Treatment,Oncology,2026-06-05,14162
+T01365,P0319,D0005,Hypertension,Regular Checkup,Cardiology,2026-01-01,10263
+T01366,P0204,D0036,Gastritis,Surgery,Gynecology,2026-07-21,5570
+T01367,P0278,D0027,Thyroid Disorder,Surgery,Cardiology,2025-03-29,24665
+T01368,P0006,D0032,Fever,Follow-up Treatment,ENT,2025-01-15,24594
+T01369,P0200,D0004,Skin Allergy,Medication,Pediatrics,2026-07-22,20264
+T01370,P0049,D0031,Heart Disease,Regular Checkup,Neurology,2026-05-18,15385
+T01371,P0257,D0045,Migraine,Physiotherapy,Orthopedics,2025-12-15,17305
+T01372,P0039,D0013,Back Pain,Surgery,Cardiology,2025-09-10,12975
+T01373,P0407,D0044,Diabetes,Physiotherapy,Pediatrics,2025-07-25,15876
+T01374,P0395,D0023,Arthritis,Regular Checkup,ENT,2026-06-20,10642
+T01375,P0216,D0031,Thyroid Disorder,Medication,Neurology,2025-02-02,20690
+T01376,P0206,D0028,Fever,Physiotherapy,Cardiology,2026-07-20,22156
+T01377,P0244,D0045,Back Pain,Follow-up Treatment,Orthopedics,2026-08-08,12033
+T01378,P0163,D0042,Fever,Physiotherapy,Orthopedics,2026-05-21,7628
+T01379,P0436,D0004,Thyroid Disorder,Regular Checkup,Pediatrics,2025-07-15,1784
+T01380,P0198,D0003,Back Pain,Surgery,Pediatrics,2025-07-01,16001
+T01381,P0301,D0013,Arthritis,Surgery,Cardiology,2025-08-13,15103
+T01382,P0351,D0034,Gastritis,Lifestyle Management,General Medicine,2025-10-17,8384
+T01383,P0185,D0026,Hypertension,Lifestyle Management,Pediatrics,2025-03-05,19059
+T01384,P0460,D0005,Skin Allergy,Diagnostic Test,Cardiology,2025-08-11,11797
+T01385,P0382,D0018,Back Pain,Surgery,Neurology,2025-07-18,22324
+T01386,P0429,D0008,Hypertension,Lifestyle Management,Pediatrics,2025-12-26,1643
+T01387,P0074,D0012,Heart Disease,Physiotherapy,Cardiology,2025-12-24,11108
+T01388,P0164,D0021,Asthma,Regular Checkup,Dermatology,2025-09-08,20159
+T01389,P0427,D0013,Respiratory Infection,Physiotherapy,Cardiology,2026-05-04,21374
+T01390,P0303,D0040,Thyroid Disorder,Surgery,Gastroenterology,2026-06-05,22458
+T01391,P0300,D0035,Back Pain,Physiotherapy,Pediatrics,2025-08-06,8719
+T01392,P0028,D0022,Heart Disease,Lifestyle Management,Pediatrics,2025-03-26,8140
+T01393,P0063,D0044,Thyroid Disorder,Surgery,Pediatrics,2026-04-24,13075
+T01394,P0147,D0016,Gastritis,Lifestyle Management,Cardiology,2026-04-12,15411
+T01395,P0303,D0012,Migraine,Follow-up Treatment,Cardiology,2025-04-18,17030
+T01396,P0456,D0035,Heart Disease,Follow-up Treatment,Pediatrics,2025-11-11,520
+T01397,P0285,D0017,Diabetes,Lifestyle Management,Pediatrics,2025-07-03,21428
+T01398,P0244,D0034,Migraine,Diagnostic Test,General Medicine,2025-11-15,23568
+T01399,P0162,D0031,Back Pain,Regular Checkup,Neurology,2025-02-23,24501
+T01400,P0044,D0037,Heart Disease,Follow-up Treatment,Pediatrics,2026-01-11,10706
+T01401,P0416,D0015,Gastritis,Surgery,Neurology,2025-05-12,3134
+T01402,P0440,D0004,Heart Disease,Follow-up Treatment,Pediatrics,2026-03-29,6389
+T01403,P0370,D0030,Back Pain,Physiotherapy,Gynecology,2025-02-17,7260
+T01404,P0133,D0024,Gastritis,Regular Checkup,Neurology,2026-07-20,12120
+T01405,P0216,D0050,Arthritis,Lifestyle Management,Dermatology,2026-03-26,20663
+T01406,P0250,D0011,Migraine,Medication,Gynecology,2026-04-16,21309
+T01407,P0030,D0029,Arthritis,Physiotherapy,ENT,2026-01-01,22492
+T01408,P0354,D0045,Heart Disease,Regular Checkup,Orthopedics,2025-04-01,13089
+T01409,P0495,D0005,Thyroid Disorder,Lifestyle Management,Cardiology,2025-11-30,14014
+T01410,P0200,D0019,Gastritis,Regular Checkup,ENT,2026-01-29,2987
+T01411,P0492,D0018,Fever,Medication,Neurology,2025-02-02,14029
+T01412,P0012,D0038,Diabetes,Diagnostic Test,Neurology,2025-07-27,521
+T01413,P0120,D0031,Fever,Regular Checkup,Neurology,2026-04-09,12349
+T01414,P0014,D0022,Respiratory Infection,Regular Checkup,Pediatrics,2025-04-08,18879
+T01415,P0231,D0039,Heart Disease,Diagnostic Test,Pediatrics,2025-11-09,17468
+T01416,P0429,D0043,Hypertension,Follow-up Treatment,Gastroenterology,2025-09-20,2257
+T01417,P0447,D0043,Heart Disease,Regular Checkup,Gastroenterology,2025-03-12,5067
+T01418,P0476,D0005,Thyroid Disorder,Physiotherapy,Cardiology,2025-09-27,24231
+T01419,P0242,D0008,Arthritis,Physiotherapy,Pediatrics,2026-07-09,19926
+T01420,P0011,D0029,Arthritis,Diagnostic Test,ENT,2026-03-07,16841
+T01421,P0107,D0022,Respiratory Infection,Diagnostic Test,Pediatrics,2026-03-10,8701
+T01422,P0087,D0049,Respiratory Infection,Surgery,Neurology,2026-05-10,22679
+T01423,P0115,D0048,Respiratory Infection,Surgery,Orthopedics,2025-09-15,10053
+T01424,P0265,D0021,Migraine,Follow-up Treatment,Dermatology,2025-06-27,15539
+T01425,P0111,D0009,Asthma,Physiotherapy,Gynecology,2025-04-10,17909
+T01426,P0063,D0045,Asthma,Medication,Orthopedics,2025-05-18,14799
+T01427,P0301,D0027,Gastritis,Lifestyle Management,Cardiology,2025-12-23,24741
+T01428,P0450,D0022,Heart Disease,Lifestyle Management,Pediatrics,2026-01-06,19868
+T01429,P0278,D0021,Heart Disease,Lifestyle Management,Dermatology,2025-09-22,21097
+T01430,P0431,D0048,Fever,Surgery,Orthopedics,2025-06-30,3826
+T01431,P0153,D0028,Fever,Physiotherapy,Cardiology,2026-07-22,21985
+T01432,P0283,D0028,Asthma,Surgery,Cardiology,2025-02-20,11057
+T01433,P0092,D0018,Respiratory Infection,Physiotherapy,Neurology,2026-07-05,2445
+T01434,P0215,D0050,Respiratory Infection,Surgery,Dermatology,2025-05-12,9879
+T01435,P0453,D0036,Gastritis,Follow-up Treatment,Gynecology,2026-04-03,21118
+T01436,P0431,D0001,Asthma,Surgery,Pediatrics,2026-04-18,7202
+T01437,P0226,D0049,Fever,Diagnostic Test,Neurology,2025-12-21,3569
+T01438,P0280,D0001,Skin Allergy,Medication,Pediatrics,2025-04-11,21256
+T01439,P0297,D0026,Respiratory Infection,Lifestyle Management,Pediatrics,2026-07-26,13136
+T01440,P0222,D0020,Hypertension,Medication,Dermatology,2026-03-25,15470
+T01441,P0392,D0044,Heart Disease,Physiotherapy,Pediatrics,2026-04-15,5003
+T01442,P0378,D0019,Asthma,Follow-up Treatment,ENT,2025-01-15,21691
+T01443,P0203,D0037,Skin Allergy,Follow-up Treatment,Pediatrics,2025-05-09,8503
+T01444,P0063,D0031,Back Pain,Physiotherapy,Neurology,2025-08-13,8825
+T01445,P0216,D0021,Gastritis,Lifestyle Management,Dermatology,2026-01-01,8858
+T01446,P0256,D0012,Gastritis,Diagnostic Test,Cardiology,2026-01-22,8410
+T01447,P0182,D0002,Fever,Lifestyle Management,General Medicine,2025-06-07,22245
+T01448,P0256,D0018,Heart Disease,Surgery,Neurology,2026-04-21,4347
+T01449,P0290,D0024,Gastritis,Follow-up Treatment,Neurology,2025-05-20,9152
+T01450,P0421,D0001,Skin Allergy,Surgery,Pediatrics,2025-11-21,24690
+T01451,P0010,D0024,Back Pain,Surgery,Neurology,2025-12-01,13495
+T01452,P0202,D0021,Skin Allergy,Physiotherapy,Dermatology,2026-01-08,1667
+T01453,P0311,D0044,Arthritis,Medication,Pediatrics,2026-05-22,6200
+T01454,P0316,D0004,Heart Disease,Lifestyle Management,Pediatrics,2025-09-23,2492
+T01455,P0175,D0038,Thyroid Disorder,Medication,Neurology,2025-09-05,18264
+T01456,P0213,D0010,Fever,Regular Checkup,Cardiology,2025-11-02,20268
+T01457,P0411,D0039,Gastritis,Diagnostic Test,Pediatrics,2026-07-05,14437
+T01458,P0376,D0042,Gastritis,Diagnostic Test,Orthopedics,2026-01-26,20006
+T01459,P0276,D0012,Diabetes,Lifestyle Management,Cardiology,2025-12-13,6938
+T01460,P0263,D0028,Heart Disease,Medication,Cardiology,2025-11-16,15097
+T01461,P0208,D0021,Back Pain,Diagnostic Test,Dermatology,2025-10-16,22848
+T01462,P0404,D0016,Heart Disease,Diagnostic Test,Cardiology,2025-04-27,7491
+T01463,P0138,D0036,Gastritis,Surgery,Gynecology,2026-02-21,22966
+T01464,P0399,D0001,Heart Disease,Regular Checkup,Pediatrics,2026-03-09,18894
+T01465,P0344,D0047,Respiratory Infection,Surgery,Oncology,2025-04-30,11372
+T01466,P0307,D0043,Hypertension,Medication,Gastroenterology,2026-04-03,17678
+T01467,P0055,D0019,Thyroid Disorder,Regular Checkup,ENT,2026-02-24,13503
+T01468,P0263,D0014,Skin Allergy,Surgery,Gynecology,2026-01-28,3162
+T01469,P0399,D0023,Respiratory Infection,Follow-up Treatment,ENT,2025-06-19,1334
+T01470,P0111,D0023,Skin Allergy,Follow-up Treatment,ENT,2026-02-07,12754
+T01471,P0086,D0018,Diabetes,Follow-up Treatment,Neurology,2025-09-12,4622
+T01472,P0237,D0012,Asthma,Physiotherapy,Cardiology,2026-08-23,1765
+T01473,P0379,D0044,Diabetes,Regular Checkup,Pediatrics,2026-05-31,19536
+T01474,P0004,D0024,Thyroid Disorder,Physiotherapy,Neurology,2026-05-16,7610
+T01475,P0349,D0003,Back Pain,Medication,Pediatrics,2025-09-13,8874
+T01476,P0407,D0025,Back Pain,Medication,Cardiology,2025-07-01,15305
+T01477,P0156,D0006,Gastritis,Medication,Cardiology,2026-08-21,10451
+T01478,P0481,D0047,Thyroid Disorder,Physiotherapy,Oncology,2026-03-07,17418
+T01479,P0005,D0010,Arthritis,Lifestyle Management,Cardiology,2025-04-26,6366
+T01480,P0169,D0006,Heart Disease,Surgery,Cardiology,2026-01-28,7703
+T01481,P0116,D0041,Hypertension,Physiotherapy,Oncology,2026-02-15,17686
+T01482,P0005,D0040,Skin Allergy,Physiotherapy,Gastroenterology,2026-07-31,7204
+T01483,P0052,D0043,Back Pain,Regular Checkup,Gastroenterology,2026-04-05,10028
+T01484,P0388,D0032,Back Pain,Follow-up Treatment,ENT,2025-11-04,15767
+T01485,P0322,D0038,Heart Disease,Surgery,Neurology,2025-03-08,12920
+T01486,P0314,D0025,Thyroid Disorder,Medication,Cardiology,2026-03-22,11542
+T01487,P0480,D0009,Gastritis,Regular Checkup,Gynecology,2026-07-04,8215
+T01488,P0188,D0009,Asthma,Medication,Gynecology,2025-04-22,1608
+T01489,P0346,D0044,Arthritis,Surgery,Pediatrics,2026-06-22,9182
+T01490,P0255,D0009,Asthma,Regular Checkup,Gynecology,2025-09-12,2193
+T01491,P0207,D0003,Skin Allergy,Lifestyle Management,Pediatrics,2025-06-01,8851
+T01492,P0480,D0003,Skin Allergy,Regular Checkup,Pediatrics,2026-05-22,19667
+T01493,P0329,D0027,Respiratory Infection,Physiotherapy,Cardiology,2025-05-16,6561
+T01494,P0113,D0032,Hypertension,Physiotherapy,ENT,2026-06-22,19723
+T01495,P0359,D0046,Thyroid Disorder,Diagnostic Test,General Medicine,2025-04-18,9343
+T01496,P0218,D0009,Thyroid Disorder,Diagnostic Test,Gynecology,2026-07-19,15405
+T01497,P0197,D0040,Gastritis,Surgery,Gastroenterology,2026-06-29,9787
+T01498,P0439,D0030,Heart Disease,Diagnostic Test,Gynecology,2025-01-16,3407
+T01499,P0335,D0007,Arthritis,Physiotherapy,Gynecology,2025-01-30,19505
+T01500,P0258,D0005,Asthma,Diagnostic Test,Cardiology,2026-05-05,17380
+T01501,P0124,D0043,Respiratory Infection,Physiotherapy,Gastroenterology,2026-08-02,6641
+T01502,P0233,D0014,Respiratory Infection,Lifestyle Management,Gynecology,2026-06-07,13116
+T01503,P0328,D0018,Hypertension,Regular Checkup,Neurology,2026-04-15,18108
+T01504,P0452,D0002,Gastritis,Surgery,General Medicine,2026-05-25,15951
+T01505,P0099,D0041,Asthma,Medication,Oncology,2025-06-19,7864
+T01506,P0130,D0033,Respiratory Infection,Diagnostic Test,Oncology,2025-01-01,9661
+T01507,P0375,D0018,Hypertension,Follow-up Treatment,Neurology,2025-10-01,12578
+T01508,P0124,D0005,Respiratory Infection,Regular Checkup,Cardiology,2025-10-17,15115
+T01509,P0200,D0028,Migraine,Regular Checkup,Cardiology,2025-08-07,8312
+T01510,P0196,D0007,Fever,Surgery,Gynecology,2026-04-08,18624
+T01511,P0076,D0002,Fever,Surgery,General Medicine,2025-09-08,8167
+T01512,P0427,D0040,Respiratory Infection,Follow-up Treatment,Gastroenterology,2025-01-17,10827
+T01513,P0341,D0004,Hypertension,Regular Checkup,Pediatrics,2025-09-01,21411
+T01514,P0222,D0034,Hypertension,Medication,General Medicine,2026-04-25,5684
+T01515,P0160,D0045,Thyroid Disorder,Medication,Orthopedics,2025-07-20,7591
+T01516,P0343,D0045,Migraine,Medication,Orthopedics,2025-01-27,3521
+T01517,P0028,D0026,Arthritis,Follow-up Treatment,Pediatrics,2025-04-07,10422
+T01518,P0280,D0028,Asthma,Regular Checkup,Cardiology,2025-09-23,8596
+T01519,P0277,D0025,Fever,Surgery,Cardiology,2025-07-02,16383
+T01520,P0240,D0016,Hypertension,Physiotherapy,Cardiology,2026-04-13,6393
+T01521,P0178,D0011,Diabetes,Surgery,Gynecology,2026-03-06,14444
+T01522,P0222,D0030,Diabetes,Medication,Gynecology,2025-10-13,2178
+T01523,P0414,D0002,Hypertension,Medication,General Medicine,2025-05-23,8222
+T01524,P0414,D0050,Asthma,Medication,Dermatology,2026-02-03,15985
+T01525,P0340,D0037,Heart Disease,Follow-up Treatment,Pediatrics,2025-02-14,4758
+T01526,P0156,D0003,Hypertension,Follow-up Treatment,Pediatrics,2025-09-21,8366
+T01527,P0363,D0048,Hypertension,Lifestyle Management,Orthopedics,2025-06-02,7553
+T01528,P0410,D0026,Skin Allergy,Follow-up Treatment,Pediatrics,2026-05-19,12252
+T01529,P0233,D0009,Arthritis,Medication,Gynecology,2026-07-07,20117
+T01530,P0181,D0007,Gastritis,Lifestyle Management,Gynecology,2025-09-25,24039
+T01531,P0140,D0012,Migraine,Diagnostic Test,Cardiology,2026-01-30,14159
+T01532,P0060,D0015,Diabetes,Regular Checkup,Neurology,2025-09-19,10960
+T01533,P0219,D0049,Thyroid Disorder,Lifestyle Management,Neurology,2025-11-23,16389
+T01534,P0482,D0034,Asthma,Regular Checkup,General Medicine,2025-05-10,1893
+T01535,P0040,D0014,Asthma,Diagnostic Test,Gynecology,2025-06-14,2878
+T01536,P0444,D0044,Hypertension,Follow-up Treatment,Pediatrics,2026-03-07,5223
+T01537,P0158,D0003,Arthritis,Lifestyle Management,Pediatrics,2025-08-04,14559
+T01538,P0164,D0043,Diabetes,Follow-up Treatment,Gastroenterology,2026-03-11,7565
+T01539,P0230,D0018,Respiratory Infection,Follow-up Treatment,Neurology,2025-01-23,19806
+T01540,P0472,D0037,Asthma,Regular Checkup,Pediatrics,2026-05-29,18768
+T01541,P0165,D0040,Respiratory Infection,Lifestyle Management,Gastroenterology,2025-10-10,19602
+T01542,P0365,D0017,Arthritis,Lifestyle Management,Pediatrics,2026-02-11,13704
+T01543,P0405,D0005,Diabetes,Lifestyle Management,Cardiology,2026-02-20,16636
+T01544,P0407,D0008,Asthma,Diagnostic Test,Pediatrics,2025-06-03,7842
+T01545,P0086,D0044,Back Pain,Lifestyle Management,Pediatrics,2025-01-23,7561
+T01546,P0347,D0015,Arthritis,Follow-up Treatment,Neurology,2025-04-05,6224
+T01547,P0439,D0022,Asthma,Follow-up Treatment,Pediatrics,2025-01-31,16772
+T01548,P0407,D0008,Thyroid Disorder,Medication,Pediatrics,2026-04-16,15156
+T01549,P0474,D0035,Heart Disease,Follow-up Treatment,Pediatrics,2025-12-01,7030
+T01550,P0331,D0007,Skin Allergy,Diagnostic Test,Gynecology,2026-06-09,22114
+T01551,P0135,D0003,Thyroid Disorder,Follow-up Treatment,Pediatrics,2025-06-29,11734
+T01552,P0033,D0037,Gastritis,Lifestyle Management,Pediatrics,2026-03-24,14446
+T01553,P0268,D0015,Asthma,Diagnostic Test,Neurology,2025-08-19,19792
+T01554,P0356,D0044,Diabetes,Follow-up Treatment,Pediatrics,2025-01-29,16941
+T01555,P0242,D0043,Arthritis,Medication,Gastroenterology,2025-11-17,10813
+T01556,P0427,D0045,Asthma,Lifestyle Management,Orthopedics,2025-08-10,12125
+T01557,P0125,D0012,Fever,Physiotherapy,Cardiology,2026-05-23,18528
+T01558,P0340,D0005,Back Pain,Medication,Cardiology,2026-01-03,24829
+T01559,P0361,D0040,Diabetes,Surgery,Gastroenterology,2025-04-26,9881
+T01560,P0119,D0034,Heart Disease,Medication,General Medicine,2026-05-08,14278
+T01561,P0389,D0016,Arthritis,Physiotherapy,Cardiology,2025-02-17,10290
+T01562,P0067,D0012,Hypertension,Regular Checkup,Cardiology,2026-08-20,20764
+T01563,P0295,D0037,Asthma,Lifestyle Management,Pediatrics,2026-06-21,17523
+T01564,P0483,D0036,Arthritis,Regular Checkup,Gynecology,2026-03-31,12373
+T01565,P0291,D0001,Gastritis,Follow-up Treatment,Pediatrics,2026-03-30,16471
+T01566,P0292,D0014,Heart Disease,Lifestyle Management,Gynecology,2025-04-05,5223
+T01567,P0050,D0018,Hypertension,Lifestyle Management,Neurology,2025-01-09,10954
+T01568,P0088,D0015,Skin Allergy,Diagnostic Test,Neurology,2025-05-09,14225
+T01569,P0435,D0046,Back Pain,Follow-up Treatment,General Medicine,2025-10-30,2363
+T01570,P0429,D0038,Heart Disease,Medication,Neurology,2025-02-04,8062
+T01571,P0454,D0039,Respiratory Infection,Follow-up Treatment,Pediatrics,2025-07-18,16722
+T01572,P0082,D0011,Back Pain,Lifestyle Management,Gynecology,2025-01-08,23653
+T01573,P0155,D0019,Back Pain,Lifestyle Management,ENT,2026-08-03,18445
+T01574,P0467,D0024,Heart Disease,Diagnostic Test,Neurology,2025-02-04,610
+T01575,P0436,D0039,Diabetes,Medication,Pediatrics,2025-03-30,15260
+T01576,P0202,D0015,Skin Allergy,Regular Checkup,Neurology,2026-02-09,21320
+T01577,P0299,D0030,Skin Allergy,Follow-up Treatment,Gynecology,2026-04-07,12614
+T01578,P0141,D0034,Arthritis,Surgery,General Medicine,2026-06-24,8383
+T01579,P0386,D0024,Respiratory Infection,Surgery,Neurology,2026-03-12,18005
+T01580,P0156,D0046,Heart Disease,Lifestyle Management,General Medicine,2026-08-03,10583
+T01581,P0273,D0011,Diabetes,Regular Checkup,Gynecology,2025-08-05,3906
+T01582,P0275,D0005,Thyroid Disorder,Regular Checkup,Cardiology,2025-11-17,14720
+T01583,P0442,D0038,Back Pain,Regular Checkup,Neurology,2025-04-22,18074
+T01584,P0214,D0017,Skin Allergy,Lifestyle Management,Pediatrics,2025-08-29,19814
+T01585,P0461,D0022,Respiratory Infection,Regular Checkup,Pediatrics,2026-02-01,1051
+T01586,P0304,D0003,Hypertension,Medication,Pediatrics,2026-04-14,13765
+T01587,P0158,D0013,Migraine,Medication,Cardiology,2026-06-11,13266
+T01588,P0096,D0037,Respiratory Infection,Diagnostic Test,Pediatrics,2026-07-14,16619
+T01589,P0092,D0036,Back Pain,Follow-up Treatment,Gynecology,2025-02-09,7131
+T01590,P0391,D0010,Asthma,Lifestyle Management,Cardiology,2026-02-09,6459
+T01591,P0356,D0048,Heart Disease,Physiotherapy,Orthopedics,2026-02-04,1452
+T01592,P0019,D0011,Thyroid Disorder,Physiotherapy,Gynecology,2025-03-30,1451
+T01593,P0119,D0009,Back Pain,Lifestyle Management,Gynecology,2026-04-28,15571
+T01594,P0136,D0007,Hypertension,Diagnostic Test,Gynecology,2026-08-01,18466
+T01595,P0304,D0020,Thyroid Disorder,Regular Checkup,Dermatology,2026-03-15,17231
+T01596,P0340,D0015,Back Pain,Regular Checkup,Neurology,2026-01-01,3840
+T01597,P0184,D0014,Migraine,Follow-up Treatment,Gynecology,2025-03-04,8646
+T01598,P0103,D0035,Hypertension,Physiotherapy,Pediatrics,2026-05-16,9154
+T01599,P0347,D0020,Respiratory Infection,Medication,Dermatology,2025-01-21,16121
+T01600,P0388,D0003,Asthma,Follow-up Treatment,Pediatrics,2026-05-05,9668
+T01601,P0160,D0049,Migraine,Surgery,Neurology,2026-05-11,16406
+T01602,P0024,D0002,Respiratory Infection,Regular Checkup,General Medicine,2026-01-14,6711
+T01603,P0260,D0050,Arthritis,Follow-up Treatment,Dermatology,2025-06-17,20086
+T01604,P0389,D0026,Thyroid Disorder,Diagnostic Test,Pediatrics,2025-05-08,9934
+T01605,P0410,D0004,Asthma,Follow-up Treatment,Pediatrics,2025-03-20,22638
+T01606,P0059,D0029,Skin Allergy,Medication,ENT,2025-02-22,19295
+T01607,P0432,D0032,Arthritis,Physiotherapy,ENT,2026-05-11,13597
+T01608,P0313,D0038,Arthritis,Diagnostic Test,Neurology,2025-08-06,15779
+T01609,P0191,D0035,Heart Disease,Surgery,Pediatrics,2025-05-14,13072
+T01610,P0235,D0019,Diabetes,Regular Checkup,ENT,2025-10-14,8821
+T01611,P0081,D0006,Asthma,Lifestyle Management,Cardiology,2025-11-19,9344
+T01612,P0351,D0008,Hypertension,Surgery,Pediatrics,2025-05-30,11129
+T01613,P0236,D0016,Diabetes,Follow-up Treatment,Cardiology,2025-02-26,7053
+T01614,P0482,D0044,Fever,Diagnostic Test,Pediatrics,2025-03-26,17988
+T01615,P0210,D0012,Skin Allergy,Diagnostic Test,Cardiology,2025-10-18,7790
+T01616,P0368,D0020,Migraine,Medication,Dermatology,2025-05-04,9681
+T01617,P0235,D0045,Asthma,Surgery,Orthopedics,2025-03-15,1392
+T01618,P0113,D0049,Back Pain,Surgery,Neurology,2025-09-04,10598
+T01619,P0439,D0038,Gastritis,Diagnostic Test,Neurology,2025-10-23,9788
+T01620,P0005,D0021,Respiratory Infection,Surgery,Dermatology,2026-06-22,10285
+T01621,P0388,D0016,Arthritis,Lifestyle Management,Cardiology,2026-06-16,3837
+T01622,P0181,D0040,Heart Disease,Lifestyle Management,Gastroenterology,2026-04-08,18557
+T01623,P0378,D0015,Asthma,Regular Checkup,Neurology,2026-02-24,6039
+T01624,P0016,D0022,Diabetes,Regular Checkup,Pediatrics,2025-06-06,24145
+T01625,P0189,D0028,Back Pain,Surgery,Cardiology,2025-12-28,3183
+T01626,P0034,D0008,Respiratory Infection,Surgery,Pediatrics,2025-03-31,14652
+T01627,P0221,D0007,Respiratory Infection,Physiotherapy,Gynecology,2026-05-23,18116
+T01628,P0080,D0022,Heart Disease,Diagnostic Test,Pediatrics,2026-08-08,1710
+T01629,P0005,D0037,Heart Disease,Medication,Pediatrics,2025-09-24,7422
+T01630,P0017,D0049,Diabetes,Physiotherapy,Neurology,2025-02-01,2535
+T01631,P0320,D0004,Migraine,Diagnostic Test,Pediatrics,2025-03-23,18646
+T01632,P0419,D0031,Gastritis,Medication,Neurology,2025-12-06,10896
+T01633,P0283,D0014,Respiratory Infection,Medication,Gynecology,2025-12-14,4010
+T01634,P0283,D0032,Respiratory Infection,Medication,ENT,2025-11-28,22658
+T01635,P0101,D0005,Skin Allergy,Surgery,Cardiology,2025-08-24,16230
+T01636,P0203,D0033,Asthma,Follow-up Treatment,Oncology,2025-11-13,9444
+T01637,P0059,D0042,Heart Disease,Physiotherapy,Orthopedics,2025-12-31,22444
+T01638,P0457,D0015,Heart Disease,Surgery,Neurology,2026-08-16,14847
+T01639,P0094,D0013,Heart Disease,Physiotherapy,Cardiology,2026-05-11,9686
+T01640,P0233,D0030,Thyroid Disorder,Diagnostic Test,Gynecology,2025-02-20,14898
+T01641,P0467,D0020,Arthritis,Physiotherapy,Dermatology,2026-05-06,14274
+T01642,P0449,D0015,Asthma,Medication,Neurology,2026-03-26,13635
+T01643,P0056,D0009,Arthritis,Regular Checkup,Gynecology,2025-05-07,1477
+T01644,P0022,D0028,Thyroid Disorder,Lifestyle Management,Cardiology,2026-04-20,22119
+T01645,P0171,D0036,Diabetes,Medication,Gynecology,2025-10-12,15934
+T01646,P0339,D0019,Migraine,Regular Checkup,ENT,2025-02-14,14836
+T01647,P0039,D0047,Skin Allergy,Physiotherapy,Oncology,2025-06-10,17513
+T01648,P0386,D0035,Fever,Physiotherapy,Pediatrics,2026-03-26,10109
+T01649,P0438,D0038,Back Pain,Regular Checkup,Neurology,2025-12-14,5959
+T01650,P0029,D0012,Migraine,Lifestyle Management,Cardiology,2025-06-21,12623
+T01651,P0396,D0008,Hypertension,Surgery,Pediatrics,2025-02-28,16264
+T01652,P0292,D0042,Arthritis,Lifestyle Management,Orthopedics,2026-07-06,20406
+T01653,P0173,D0039,Asthma,Lifestyle Management,Pediatrics,2025-09-08,5377
+T01654,P0026,D0016,Back Pain,Medication,Cardiology,2025-01-25,15101
+T01655,P0349,D0043,Diabetes,Diagnostic Test,Gastroenterology,2025-06-06,12229
+T01656,P0116,D0038,Back Pain,Follow-up Treatment,Neurology,2025-07-11,4534
+T01657,P0471,D0003,Hypertension,Lifestyle Management,Pediatrics,2025-10-06,1988
+T01658,P0093,D0027,Diabetes,Surgery,Cardiology,2025-05-02,19333
+T01659,P0115,D0048,Fever,Lifestyle Management,Orthopedics,2026-03-18,11269
+T01660,P0002,D0016,Hypertension,Medication,Cardiology,2026-07-03,24255
+T01661,P0088,D0022,Thyroid Disorder,Surgery,Pediatrics,2026-05-31,11632
+T01662,P0183,D0047,Respiratory Infection,Regular Checkup,Oncology,2026-08-10,3795
+T01663,P0223,D0002,Skin Allergy,Physiotherapy,General Medicine,2025-03-09,11508
+T01664,P0447,D0006,Asthma,Surgery,Cardiology,2025-07-25,21499
+T01665,P0180,D0004,Hypertension,Medication,Pediatrics,2025-01-02,23677
+T01666,P0395,D0030,Skin Allergy,Surgery,Gynecology,2025-05-31,14409
+T01667,P0356,D0020,Arthritis,Medication,Dermatology,2025-11-01,7531
+T01668,P0316,D0016,Asthma,Lifestyle Management,Cardiology,2026-07-14,13805
+T01669,P0198,D0004,Asthma,Regular Checkup,Pediatrics,2026-05-30,22886
+T01670,P0308,D0038,Heart Disease,Lifestyle Management,Neurology,2025-08-25,2823
+T01671,P0037,D0018,Hypertension,Follow-up Treatment,Neurology,2026-06-06,5728
+T01672,P0356,D0011,Respiratory Infection,Follow-up Treatment,Gynecology,2025-06-25,23051
+T01673,P0274,D0022,Diabetes,Physiotherapy,Pediatrics,2025-04-25,9180
+T01674,P0021,D0037,Respiratory Infection,Lifestyle Management,Pediatrics,2026-04-27,6846
+T01675,P0058,D0026,Fever,Follow-up Treatment,Pediatrics,2025-09-05,2380
+T01676,P0079,D0004,Fever,Medication,Pediatrics,2026-05-13,12989
+T01677,P0322,D0044,Arthritis,Lifestyle Management,Pediatrics,2025-02-09,12532
+T01678,P0262,D0002,Asthma,Diagnostic Test,General Medicine,2025-07-31,17688
+T01679,P0153,D0032,Hypertension,Lifestyle Management,ENT,2025-06-17,22367
+T01680,P0464,D0031,Migraine,Surgery,Neurology,2026-02-09,4424
+T01681,P0302,D0006,Skin Allergy,Lifestyle Management,Cardiology,2025-09-17,15942
+T01682,P0062,D0002,Migraine,Lifestyle Management,General Medicine,2025-08-01,7711
+T01683,P0446,D0001,Hypertension,Lifestyle Management,Pediatrics,2025-12-21,16637
+T01684,P0116,D0029,Asthma,Diagnostic Test,ENT,2025-10-26,2516
+T01685,P0429,D0019,Asthma,Medication,ENT,2025-03-02,8448
+T01686,P0327,D0028,Heart Disease,Diagnostic Test,Cardiology,2026-05-19,18849
+T01687,P0181,D0027,Hypertension,Lifestyle Management,Cardiology,2025-06-22,13498
+T01688,P0374,D0028,Arthritis,Follow-up Treatment,Cardiology,2025-08-27,6375
+T01689,P0257,D0030,Diabetes,Diagnostic Test,Gynecology,2025-03-09,11804
+T01690,P0488,D0015,Heart Disease,Surgery,Neurology,2025-06-22,5314
+T01691,P0248,D0031,Thyroid Disorder,Follow-up Treatment,Neurology,2025-02-11,15482
+T01692,P0030,D0050,Thyroid Disorder,Follow-up Treatment,Dermatology,2026-07-17,4617
+T01693,P0155,D0047,Respiratory Infection,Surgery,Oncology,2025-11-01,7724
+T01694,P0118,D0044,Back Pain,Lifestyle Management,Pediatrics,2025-01-31,23469
+T01695,P0126,D0024,Migraine,Physiotherapy,Neurology,2025-03-27,14968
+T01696,P0056,D0034,Heart Disease,Lifestyle Management,General Medicine,2025-11-02,20518
+T01697,P0448,D0007,Asthma,Medication,Gynecology,2026-07-10,4577
+T01698,P0383,D0049,Arthritis,Physiotherapy,Neurology,2026-08-01,11571
+T01699,P0308,D0044,Respiratory Infection,Physiotherapy,Pediatrics,2025-05-16,22963
+T01700,P0433,D0014,Gastritis,Lifestyle Management,Gynecology,2025-10-05,1332
+T01701,P0346,D0024,Respiratory Infection,Regular Checkup,Neurology,2026-01-01,1222
+T01702,P0364,D0035,Heart Disease,Lifestyle Management,Pediatrics,2026-03-31,13901
+T01703,P0167,D0007,Asthma,Physiotherapy,Gynecology,2026-08-08,21969
+T01704,P0282,D0041,Heart Disease,Medication,Oncology,2025-07-20,22105
+T01705,P0106,D0003,Thyroid Disorder,Follow-up Treatment,Pediatrics,2025-06-16,24402
+T01706,P0233,D0040,Heart Disease,Lifestyle Management,Gastroenterology,2025-05-08,19011
+T01707,P0011,D0032,Thyroid Disorder,Lifestyle Management,ENT,2025-06-06,4127
+T01708,P0414,D0020,Skin Allergy,Diagnostic Test,Dermatology,2025-07-15,13688
+T01709,P0049,D0022,Respiratory Infection,Diagnostic Test,Pediatrics,2025-04-19,13189
+T01710,P0480,D0024,Asthma,Physiotherapy,Neurology,2026-03-05,24452
+T01711,P0368,D0012,Heart Disease,Lifestyle Management,Cardiology,2025-04-19,8637
+T01712,P0365,D0020,Hypertension,Medication,Dermatology,2026-07-07,2081
+T01713,P0170,D0040,Migraine,Lifestyle Management,Gastroenterology,2026-07-28,17674
+T01714,P0486,D0008,Hypertension,Lifestyle Management,Pediatrics,2025-03-22,14501
+T01715,P0471,D0013,Migraine,Surgery,Cardiology,2025-11-19,24051
+T01716,P0469,D0018,Migraine,Diagnostic Test,Neurology,2025-08-26,4286
+T01717,P0123,D0023,Hypertension,Diagnostic Test,ENT,2025-05-05,16038
+T01718,P0137,D0006,Migraine,Physiotherapy,Cardiology,2026-01-22,18312
+T01719,P0247,D0005,Hypertension,Medication,Cardiology,2026-08-11,11510
+T01720,P0308,D0013,Thyroid Disorder,Diagnostic Test,Cardiology,2025-12-06,2511
+T01721,P0197,D0005,Heart Disease,Lifestyle Management,Cardiology,2025-08-13,13045
+T01722,P0064,D0049,Fever,Diagnostic Test,Neurology,2025-07-09,14566
+T01723,P0007,D0017,Hypertension,Diagnostic Test,Pediatrics,2025-10-25,4901
+T01724,P0408,D0027,Respiratory Infection,Lifestyle Management,Cardiology,2025-09-09,6551
+T01725,P0399,D0027,Skin Allergy,Diagnostic Test,Cardiology,2026-06-19,17877
+T01726,P0434,D0047,Asthma,Diagnostic Test,Oncology,2025-06-30,7396
+T01727,P0353,D0009,Gastritis,Physiotherapy,Gynecology,2025-03-26,7724
+T01728,P0050,D0025,Fever,Medication,Cardiology,2025-05-19,21002
+T01729,P0360,D0034,Arthritis,Follow-up Treatment,General Medicine,2026-07-06,12339
+T01730,P0069,D0032,Diabetes,Diagnostic Test,ENT,2026-02-15,11406
+T01731,P0066,D0030,Hypertension,Physiotherapy,Gynecology,2025-02-24,2094
+T01732,P0225,D0012,Hypertension,Medication,Cardiology,2026-05-18,5270
+T01733,P0154,D0041,Hypertension,Physiotherapy,Oncology,2025-10-09,24492
+T01734,P0395,D0035,Diabetes,Regular Checkup,Pediatrics,2025-04-25,16056
+T01735,P0301,D0024,Arthritis,Surgery,Neurology,2025-08-26,19144
+T01736,P0242,D0007,Skin Allergy,Diagnostic Test,Gynecology,2026-03-17,11898
+T01737,P0159,D0034,Respiratory Infection,Medication,General Medicine,2026-08-17,8936
+T01738,P0041,D0007,Heart Disease,Follow-up Treatment,Gynecology,2026-01-15,8935
+T01739,P0255,D0005,Thyroid Disorder,Regular Checkup,Cardiology,2025-02-14,22979
+T01740,P0326,D0023,Back Pain,Diagnostic Test,ENT,2025-05-08,3743
+T01741,P0281,D0012,Heart Disease,Medication,Cardiology,2025-04-26,6149
+T01742,P0075,D0022,Skin Allergy,Follow-up Treatment,Pediatrics,2025-05-21,20135
+T01743,P0191,D0005,Fever,Physiotherapy,Cardiology,2025-08-22,9501
+T01744,P0462,D0030,Diabetes,Lifestyle Management,Gynecology,2025-01-30,9117
+T01745,P0100,D0014,Back Pain,Physiotherapy,Gynecology,2026-04-29,2755
+T01746,P0466,D0005,Gastritis,Medication,Cardiology,2025-06-28,8867
+T01747,P0068,D0046,Respiratory Infection,Surgery,General Medicine,2026-08-01,14538
+T01748,P0351,D0003,Arthritis,Physiotherapy,Pediatrics,2026-06-15,22195
+T01749,P0093,D0024,Diabetes,Surgery,Neurology,2026-02-08,6471
+T01750,P0452,D0045,Back Pain,Regular Checkup,Orthopedics,2025-12-26,14925
+T01751,P0498,D0033,Migraine,Regular Checkup,Oncology,2026-06-19,12337
+T01752,P0474,D0002,Hypertension,Medication,General Medicine,2025-11-27,12861
+T01753,P0477,D0029,Skin Allergy,Physiotherapy,ENT,2026-07-07,19920
+T01754,P0223,D0025,Hypertension,Regular Checkup,Cardiology,2026-05-17,1983
+T01755,P0282,D0033,Hypertension,Diagnostic Test,Oncology,2025-03-28,1683
+T01756,P0205,D0008,Arthritis,Follow-up Treatment,Pediatrics,2026-03-09,16425
+T01757,P0183,D0016,Hypertension,Follow-up Treatment,Cardiology,2025-08-14,1730
+T01758,P0237,D0020,Fever,Medication,Dermatology,2026-06-27,11431
+T01759,P0157,D0027,Migraine,Surgery,Cardiology,2025-09-10,8633
+T01760,P0004,D0024,Skin Allergy,Follow-up Treatment,Neurology,2025-09-10,24468
+T01761,P0253,D0047,Respiratory Infection,Regular Checkup,Oncology,2025-09-30,7680
+T01762,P0243,D0010,Fever,Diagnostic Test,Cardiology,2025-10-29,6808
+T01763,P0425,D0003,Gastritis,Diagnostic Test,Pediatrics,2025-02-27,8029
+T01764,P0498,D0028,Diabetes,Lifestyle Management,Cardiology,2025-07-31,18597
+T01765,P0294,D0040,Back Pain,Physiotherapy,Gastroenterology,2025-01-06,10079
+T01766,P0394,D0031,Skin Allergy,Diagnostic Test,Neurology,2026-02-06,13428
+T01767,P0338,D0007,Diabetes,Follow-up Treatment,Gynecology,2025-05-08,2466
+T01768,P0033,D0002,Fever,Surgery,General Medicine,2025-12-21,14831
+T01769,P0169,D0015,Thyroid Disorder,Diagnostic Test,Neurology,2025-08-07,23824
+T01770,P0190,D0018,Gastritis,Lifestyle Management,Neurology,2026-01-06,12778
+T01771,P0435,D0007,Heart Disease,Follow-up Treatment,Gynecology,2025-12-08,909
+T01772,P0281,D0003,Diabetes,Regular Checkup,Pediatrics,2025-01-09,19648
+T01773,P0375,D0032,Diabetes,Physiotherapy,ENT,2025-08-16,21083
+T01774,P0074,D0023,Respiratory Infection,Diagnostic Test,ENT,2026-01-10,4402
+T01775,P0426,D0036,Hypertension,Surgery,Gynecology,2026-06-13,8983
+T01776,P0225,D0034,Respiratory Infection,Diagnostic Test,General Medicine,2026-04-16,19633
+T01777,P0335,D0006,Skin Allergy,Regular Checkup,Cardiology,2025-03-06,17680
+T01778,P0266,D0037,Heart Disease,Physiotherapy,Pediatrics,2025-06-20,10966
+T01779,P0113,D0007,Fever,Physiotherapy,Gynecology,2025-09-17,20702
+T01780,P0483,D0041,Back Pain,Surgery,Oncology,2025-02-08,23792
+T01781,P0120,D0037,Fever,Medication,Pediatrics,2025-02-07,16704
+T01782,P0243,D0028,Migraine,Lifestyle Management,Cardiology,2025-12-25,2551
+T01783,P0325,D0018,Migraine,Lifestyle Management,Neurology,2025-07-05,13400
+T01784,P0291,D0035,Thyroid Disorder,Diagnostic Test,Pediatrics,2026-04-12,15622
+T01785,P0390,D0023,Thyroid Disorder,Follow-up Treatment,ENT,2025-06-15,6840
+T01786,P0340,D0024,Heart Disease,Regular Checkup,Neurology,2026-07-25,19489
+T01787,P0011,D0048,Asthma,Medication,Orthopedics,2025-04-03,22236
+T01788,P0414,D0046,Gastritis,Follow-up Treatment,General Medicine,2025-08-27,12297
+T01789,P0487,D0041,Hypertension,Regular Checkup,Oncology,2025-03-10,10256
+T01790,P0118,D0022,Diabetes,Lifestyle Management,Pediatrics,2025-07-29,4689
+T01791,P0476,D0024,Gastritis,Follow-up Treatment,Neurology,2025-04-26,20100
+T01792,P0411,D0023,Arthritis,Physiotherapy,ENT,2025-06-04,22954
+T01793,P0216,D0019,Thyroid Disorder,Lifestyle Management,ENT,2025-02-27,4286
+T01794,P0410,D0030,Migraine,Regular Checkup,Gynecology,2026-05-22,19266
+T01795,P0489,D0016,Back Pain,Surgery,Cardiology,2026-07-31,16114
+T01796,P0162,D0005,Fever,Lifestyle Management,Cardiology,2025-02-27,23756
+T01797,P0358,D0047,Asthma,Diagnostic Test,Oncology,2025-10-14,17741
+T01798,P0144,D0009,Skin Allergy,Diagnostic Test,Gynecology,2026-07-20,21294
+T01799,P0400,D0020,Heart Disease,Lifestyle Management,Dermatology,2025-08-24,20569
+T01800,P0264,D0048,Asthma,Surgery,Orthopedics,2026-05-06,9789
+T01801,P0358,D0043,Back Pain,Regular Checkup,Gastroenterology,2026-06-05,8214
+T01802,P0356,D0006,Arthritis,Follow-up Treatment,Cardiology,2026-01-16,12661
+T01803,P0417,D0019,Thyroid Disorder,Lifestyle Management,ENT,2025-02-08,24199
+T01804,P0083,D0010,Fever,Medication,Cardiology,2026-04-28,4432
+T01805,P0345,D0042,Migraine,Follow-up Treatment,Orthopedics,2026-07-25,1301
+T01806,P0469,D0012,Migraine,Medication,Cardiology,2026-03-12,20286
+T01807,P0370,D0036,Gastritis,Surgery,Gynecology,2025-11-26,7640
+T01808,P0230,D0002,Thyroid Disorder,Lifestyle Management,General Medicine,2026-02-07,15682
+T01809,P0130,D0026,Hypertension,Physiotherapy,Pediatrics,2025-12-28,21716
+T01810,P0335,D0042,Fever,Lifestyle Management,Orthopedics,2026-03-05,5164
+T01811,P0287,D0009,Heart Disease,Diagnostic Test,Gynecology,2026-08-09,3564
+T01812,P0252,D0043,Back Pain,Lifestyle Management,Gastroenterology,2025-09-20,19831
+T01813,P0286,D0030,Migraine,Lifestyle Management,Gynecology,2025-09-27,531
+T01814,P0467,D0047,Asthma,Lifestyle Management,Oncology,2025-10-01,10750
+T01815,P0491,D0003,Asthma,Regular Checkup,Pediatrics,2025-01-13,8423
+T01816,P0436,D0042,Skin Allergy,Medication,Orthopedics,2025-08-22,20535
+T01817,P0152,D0003,Hypertension,Follow-up Treatment,Pediatrics,2025-11-09,16480
+T01818,P0020,D0009,Asthma,Medication,Gynecology,2025-01-10,4637
+T01819,P0367,D0020,Asthma,Follow-up Treatment,Dermatology,2026-05-27,23029
+T01820,P0017,D0014,Migraine,Follow-up Treatment,Gynecology,2026-01-01,15827
+T01821,P0397,D0026,Fever,Follow-up Treatment,Pediatrics,2026-04-27,23602
+T01822,P0419,D0027,Diabetes,Follow-up Treatment,Cardiology,2025-03-10,15923
+T01823,P0019,D0002,Migraine,Follow-up Treatment,General Medicine,2026-02-13,23405
+T01824,P0030,D0012,Heart Disease,Regular Checkup,Cardiology,2025-02-24,22420
+T01825,P0241,D0016,Gastritis,Diagnostic Test,Cardiology,2026-02-04,11734
+T01826,P0169,D0029,Thyroid Disorder,Surgery,ENT,2026-08-18,9780
+T01827,P0281,D0016,Back Pain,Medication,Cardiology,2025-09-03,23248
+T01828,P0169,D0037,Fever,Follow-up Treatment,Pediatrics,2025-12-18,6487
+T01829,P0500,D0029,Heart Disease,Lifestyle Management,ENT,2026-08-15,16325
+T01830,P0163,D0039,Hypertension,Lifestyle Management,Pediatrics,2026-02-05,12635
+T01831,P0319,D0049,Asthma,Diagnostic Test,Neurology,2026-06-25,10226
+T01832,P0216,D0028,Migraine,Regular Checkup,Cardiology,2025-11-30,15026
+T01833,P0053,D0050,Arthritis,Physiotherapy,Dermatology,2025-10-26,19996
+T01834,P0370,D0016,Heart Disease,Surgery,Cardiology,2025-07-19,7188
+T01835,P0069,D0019,Migraine,Lifestyle Management,ENT,2026-08-13,17816
+T01836,P0478,D0008,Fever,Medication,Pediatrics,2025-11-06,10000
+T01837,P0101,D0040,Asthma,Physiotherapy,Gastroenterology,2025-03-07,22636
+T01838,P0120,D0009,Fever,Physiotherapy,Gynecology,2025-08-09,16203
+T01839,P0279,D0024,Gastritis,Diagnostic Test,Neurology,2025-12-05,9508
+T01840,P0218,D0019,Migraine,Physiotherapy,ENT,2026-04-01,7000
+T01841,P0017,D0034,Fever,Regular Checkup,General Medicine,2026-03-27,19043
+T01842,P0182,D0046,Diabetes,Lifestyle Management,General Medicine,2026-06-11,14810
+T01843,P0095,D0049,Respiratory Infection,Follow-up Treatment,Neurology,2026-05-02,20390
+T01844,P0212,D0012,Fever,Medication,Cardiology,2026-07-09,14549
+T01845,P0185,D0013,Hypertension,Surgery,Cardiology,2025-12-04,5273
+T01846,P0085,D0001,Gastritis,Surgery,Pediatrics,2026-05-06,10180
+T01847,P0241,D0024,Asthma,Lifestyle Management,Neurology,2025-11-29,2503
+T01848,P0393,D0036,Gastritis,Regular Checkup,Gynecology,2025-12-21,16630
+T01849,P0199,D0041,Migraine,Surgery,Oncology,2025-02-09,7718
+T01850,P0167,D0041,Thyroid Disorder,Follow-up Treatment,Oncology,2025-07-26,19177
+T01851,P0063,D0036,Hypertension,Surgery,Gynecology,2026-01-06,6520
+T01852,P0004,D0031,Asthma,Regular Checkup,Neurology,2026-01-04,19867
+T01853,P0179,D0016,Diabetes,Surgery,Cardiology,2025-01-26,1949
+T01854,P0159,D0026,Gastritis,Regular Checkup,Pediatrics,2026-06-15,6036
+T01855,P0181,D0032,Hypertension,Medication,ENT,2025-01-16,13555
+T01856,P0408,D0045,Heart Disease,Surgery,Orthopedics,2025-03-28,11180
+T01857,P0252,D0016,Arthritis,Lifestyle Management,Cardiology,2025-06-09,841
+T01858,P0117,D0025,Fever,Follow-up Treatment,Cardiology,2026-03-14,16733
+T01859,P0321,D0044,Respiratory Infection,Diagnostic Test,Pediatrics,2026-01-30,13649
+T01860,P0090,D0007,Thyroid Disorder,Regular Checkup,Gynecology,2025-01-08,23982
+T01861,P0476,D0022,Migraine,Diagnostic Test,Pediatrics,2025-07-24,23656
+T01862,P0460,D0042,Thyroid Disorder,Follow-up Treatment,Orthopedics,2026-05-27,22684
+T01863,P0473,D0026,Asthma,Follow-up Treatment,Pediatrics,2025-01-26,17919
+T01864,P0107,D0047,Migraine,Physiotherapy,Oncology,2026-05-07,7839
+T01865,P0044,D0015,Fever,Follow-up Treatment,Neurology,2025-09-07,15587
+T01866,P0140,D0039,Arthritis,Surgery,Pediatrics,2025-11-15,10952
+T01867,P0037,D0004,Hypertension,Medication,Pediatrics,2026-06-20,12428
+T01868,P0179,D0022,Diabetes,Regular Checkup,Pediatrics,2026-02-15,4070
+T01869,P0281,D0035,Back Pain,Physiotherapy,Pediatrics,2025-03-21,9327
+T01870,P0493,D0032,Respiratory Infection,Medication,ENT,2025-11-03,4561
+T01871,P0166,D0015,Migraine,Regular Checkup,Neurology,2025-05-08,15762
+T01872,P0061,D0018,Respiratory Infection,Lifestyle Management,Neurology,2025-07-24,21323
+T01873,P0332,D0021,Asthma,Regular Checkup,Dermatology,2025-06-13,12436
+T01874,P0170,D0042,Heart Disease,Surgery,Orthopedics,2025-08-02,16542
+T01875,P0085,D0029,Skin Allergy,Lifestyle Management,ENT,2026-05-15,1469
+T01876,P0292,D0017,Gastritis,Lifestyle Management,Pediatrics,2026-07-25,18327
+T01877,P0439,D0013,Asthma,Regular Checkup,Cardiology,2026-01-23,17592
+T01878,P0443,D0010,Skin Allergy,Diagnostic Test,Cardiology,2026-08-16,8353
+T01879,P0013,D0018,Gastritis,Medication,Neurology,2025-10-27,16618
+T01880,P0209,D0038,Migraine,Surgery,Neurology,2025-04-05,1732
+T01881,P0004,D0016,Back Pain,Surgery,Cardiology,2025-07-03,5893
+T01882,P0038,D0033,Asthma,Follow-up Treatment,Oncology,2026-01-03,21938
+T01883,P0497,D0042,Gastritis,Surgery,Orthopedics,2025-11-19,14773
+T01884,P0337,D0005,Arthritis,Follow-up Treatment,Cardiology,2025-10-26,19527
+T01885,P0266,D0042,Heart Disease,Surgery,Orthopedics,2025-03-07,19663
+T01886,P0247,D0025,Hypertension,Surgery,Cardiology,2026-02-27,2502
+T01887,P0260,D0001,Arthritis,Physiotherapy,Pediatrics,2026-07-30,21209
+T01888,P0266,D0046,Skin Allergy,Diagnostic Test,General Medicine,2025-08-25,17526
+T01889,P0296,D0040,Heart Disease,Diagnostic Test,Gastroenterology,2025-12-01,7132
+T01890,P0146,D0010,Back Pain,Surgery,Cardiology,2026-05-08,6088
+T01891,P0330,D0047,Fever,Follow-up Treatment,Oncology,2025-10-29,14518
+T01892,P0397,D0041,Gastritis,Surgery,Oncology,2025-12-08,5150
+T01893,P0105,D0020,Skin Allergy,Follow-up Treatment,Dermatology,2025-02-03,20888
+T01894,P0206,D0003,Fever,Follow-up Treatment,Pediatrics,2026-02-09,21434
+T01895,P0258,D0036,Skin Allergy,Medication,Gynecology,2026-03-21,1029
+T01896,P0404,D0002,Arthritis,Medication,General Medicine,2025-08-29,7542
+T01897,P0411,D0037,Asthma,Diagnostic Test,Pediatrics,2025-09-26,21587
+T01898,P0481,D0014,Migraine,Follow-up Treatment,Gynecology,2025-04-09,14871
+T01899,P0185,D0041,Skin Allergy,Surgery,Oncology,2025-03-23,15902
+T01900,P0265,D0016,Asthma,Surgery,Cardiology,2026-04-19,6040
+T01901,P0317,D0035,Diabetes,Physiotherapy,Pediatrics,2026-01-12,18032
+T01902,P0467,D0009,Hypertension,Lifestyle Management,Gynecology,2026-08-08,8958
+T01903,P0496,D0007,Arthritis,Follow-up Treatment,Gynecology,2025-06-21,14430
+T01904,P0077,D0009,Asthma,Lifestyle Management,Gynecology,2025-02-04,12536
+T01905,P0436,D0024,Skin Allergy,Diagnostic Test,Neurology,2025-08-21,19386
+T01906,P0333,D0005,Back Pain,Surgery,Cardiology,2025-03-28,2686
+T01907,P0285,D0017,Migraine,Medication,Pediatrics,2025-07-17,2215
+T01908,P0082,D0018,Arthritis,Diagnostic Test,Neurology,2025-02-28,15221
+T01909,P0161,D0016,Respiratory Infection,Follow-up Treatment,Cardiology,2026-04-17,1822
+T01910,P0355,D0003,Migraine,Lifestyle Management,Pediatrics,2026-06-12,21642
+T01911,P0037,D0043,Arthritis,Physiotherapy,Gastroenterology,2026-03-10,20540
+T01912,P0435,D0036,Fever,Follow-up Treatment,Gynecology,2025-01-20,11943
+T01913,P0469,D0009,Migraine,Surgery,Gynecology,2026-05-07,4819
+T01914,P0370,D0006,Asthma,Regular Checkup,Cardiology,2025-11-28,23422
+T01915,P0397,D0002,Respiratory Infection,Follow-up Treatment,General Medicine,2026-04-05,16403
+T01916,P0460,D0047,Heart Disease,Medication,Oncology,2025-08-02,11616
+T01917,P0332,D0049,Migraine,Follow-up Treatment,Neurology,2025-11-26,13349
+T01918,P0110,D0027,Skin Allergy,Follow-up Treatment,Cardiology,2026-03-26,16068
+T01919,P0287,D0041,Fever,Regular Checkup,Oncology,2026-07-23,7827
+T01920,P0337,D0020,Back Pain,Follow-up Treatment,Dermatology,2025-04-01,21788
+T01921,P0236,D0003,Migraine,Surgery,Pediatrics,2026-07-02,13240
+T01922,P0163,D0043,Fever,Surgery,Gastroenterology,2025-11-24,11504
+T01923,P0484,D0025,Respiratory Infection,Lifestyle Management,Cardiology,2026-02-01,16117
+T01924,P0416,D0038,Asthma,Surgery,Neurology,2025-03-04,11982
+T01925,P0069,D0036,Diabetes,Lifestyle Management,Gynecology,2026-07-27,15183
+T01926,P0144,D0042,Asthma,Physiotherapy,Orthopedics,2026-07-30,23783
+T01927,P0205,D0015,Respiratory Infection,Diagnostic Test,Neurology,2025-12-04,8829
+T01928,P0385,D0001,Respiratory Infection,Physiotherapy,Pediatrics,2025-10-07,24750
+T01929,P0117,D0030,Back Pain,Follow-up Treatment,Gynecology,2026-04-13,500
+T01930,P0310,D0005,Asthma,Surgery,Cardiology,2025-07-19,1084
+T01931,P0468,D0038,Skin Allergy,Surgery,Neurology,2026-07-01,1841
+T01932,P0252,D0019,Respiratory Infection,Physiotherapy,ENT,2025-11-27,24774
+T01933,P0432,D0026,Fever,Physiotherapy,Pediatrics,2025-01-22,9894
+T01934,P0343,D0041,Back Pain,Follow-up Treatment,Oncology,2025-11-28,21112
+T01935,P0404,D0024,Hypertension,Surgery,Neurology,2026-07-13,20440
+T01936,P0483,D0046,Hypertension,Lifestyle Management,General Medicine,2025-05-30,6801
+T01937,P0498,D0016,Back Pain,Follow-up Treatment,Cardiology,2026-06-01,610
+T01938,P0332,D0032,Skin Allergy,Follow-up Treatment,ENT,2025-12-09,23888
+T01939,P0313,D0049,Hypertension,Diagnostic Test,Neurology,2026-03-16,6152
+T01940,P0327,D0036,Back Pain,Physiotherapy,Gynecology,2026-01-22,23140
+T01941,P0438,D0013,Gastritis,Follow-up Treatment,Cardiology,2026-07-11,22229
+T01942,P0161,D0017,Back Pain,Surgery,Pediatrics,2025-10-01,10036
+T01943,P0026,D0041,Heart Disease,Diagnostic Test,Oncology,2025-11-19,5764
+T01944,P0175,D0021,Asthma,Diagnostic Test,Dermatology,2025-04-01,10037
+T01945,P0434,D0037,Gastritis,Medication,Pediatrics,2026-04-13,23985
+T01946,P0417,D0022,Diabetes,Lifestyle Management,Pediatrics,2025-12-01,21771
+T01947,P0335,D0018,Arthritis,Surgery,Neurology,2025-09-12,17185
+T01948,P0313,D0047,Fever,Diagnostic Test,Oncology,2025-03-03,1031
+T01949,P0451,D0006,Respiratory Infection,Surgery,Cardiology,2025-01-22,12211
+T01950,P0132,D0038,Gastritis,Medication,Neurology,2025-03-20,13278
+T01951,P0193,D0018,Fever,Follow-up Treatment,Neurology,2025-12-12,3299
+T01952,P0063,D0049,Migraine,Surgery,Neurology,2026-02-19,10471
+T01953,P0077,D0042,Arthritis,Surgery,Orthopedics,2025-10-24,4193
+T01954,P0219,D0038,Heart Disease,Regular Checkup,Neurology,2026-03-08,8440
+T01955,P0397,D0012,Respiratory Infection,Diagnostic Test,Cardiology,2026-01-09,11769
+T01956,P0203,D0012,Arthritis,Regular Checkup,Cardiology,2026-04-22,22191
+T01957,P0354,D0008,Hypertension,Physiotherapy,Pediatrics,2026-08-18,22665
+T01958,P0096,D0041,Asthma,Follow-up Treatment,Oncology,2026-05-29,19844
+T01959,P0302,D0036,Diabetes,Medication,Gynecology,2025-04-19,14152
+T01960,P0154,D0010,Gastritis,Follow-up Treatment,Cardiology,2025-12-07,18789
+T01961,P0222,D0005,Migraine,Medication,Cardiology,2025-11-06,9814
+T01962,P0204,D0021,Migraine,Diagnostic Test,Dermatology,2026-07-20,11483
+T01963,P0382,D0029,Arthritis,Follow-up Treatment,ENT,2025-11-28,24440
+T01964,P0269,D0049,Asthma,Diagnostic Test,Neurology,2025-11-10,3830
+T01965,P0467,D0006,Hypertension,Surgery,Cardiology,2025-01-09,13274
+T01966,P0151,D0043,Arthritis,Diagnostic Test,Gastroenterology,2026-06-17,8299
+T01967,P0395,D0030,Respiratory Infection,Regular Checkup,Gynecology,2025-10-13,5966
+T01968,P0094,D0034,Diabetes,Lifestyle Management,General Medicine,2025-05-16,12575
+T01969,P0368,D0017,Migraine,Diagnostic Test,Pediatrics,2026-08-07,18559
+T01970,P0401,D0049,Diabetes,Surgery,Neurology,2025-05-28,9252
+T01971,P0085,D0031,Heart Disease,Surgery,Neurology,2026-03-23,18340
+T01972,P0316,D0050,Thyroid Disorder,Surgery,Dermatology,2025-04-21,19612
+T01973,P0147,D0034,Arthritis,Lifestyle Management,General Medicine,2025-07-10,22955
+T01974,P0489,D0031,Diabetes,Physiotherapy,Neurology,2026-08-10,14118
+T01975,P0298,D0002,Asthma,Medication,General Medicine,2026-01-05,16752
+T01976,P0218,D0014,Arthritis,Regular Checkup,Gynecology,2025-08-23,14500
+T01977,P0349,D0019,Gastritis,Regular Checkup,ENT,2026-07-08,22136
+T01978,P0135,D0010,Back Pain,Diagnostic Test,Cardiology,2025-05-20,10745
+T01979,P0489,D0045,Skin Allergy,Regular Checkup,Orthopedics,2025-05-31,6784
+T01980,P0004,D0003,Migraine,Surgery,Pediatrics,2026-07-04,2166
+T01981,P0085,D0033,Migraine,Regular Checkup,Oncology,2026-03-09,9580
+T01982,P0092,D0007,Diabetes,Diagnostic Test,Gynecology,2025-05-21,9449
+T01983,P0353,D0046,Back Pain,Diagnostic Test,General Medicine,2026-03-31,15169
+T01984,P0220,D0027,Thyroid Disorder,Regular Checkup,Cardiology,2025-05-24,15829
+T01985,P0255,D0018,Gastritis,Physiotherapy,Neurology,2025-01-15,10093
+T01986,P0192,D0033,Gastritis,Physiotherapy,Oncology,2025-08-26,1052
+T01987,P0084,D0018,Migraine,Follow-up Treatment,Neurology,2026-06-14,23432
+T01988,P0199,D0005,Back Pain,Surgery,Cardiology,2026-08-09,3615
+T01989,P0173,D0006,Hypertension,Medication,Cardiology,2025-05-05,11319
+T01990,P0031,D0027,Diabetes,Lifestyle Management,Cardiology,2025-01-15,17038
+T01991,P0479,D0020,Back Pain,Follow-up Treatment,Dermatology,2025-10-17,10729
+T01992,P0399,D0015,Hypertension,Diagnostic Test,Neurology,2025-02-24,22985
+T01993,P0005,D0016,Thyroid Disorder,Surgery,Cardiology,2025-04-09,19415
+T01994,P0319,D0016,Hypertension,Physiotherapy,Cardiology,2025-01-10,14944
+T01995,P0166,D0050,Skin Allergy,Physiotherapy,Dermatology,2026-07-24,17316
+T01996,P0384,D0046,Migraine,Lifestyle Management,General Medicine,2025-02-19,13768
+T01997,P0211,D0002,Thyroid Disorder,Lifestyle Management,General Medicine,2026-03-13,14343
+T01998,P0160,D0016,Respiratory Infection,Surgery,Cardiology,2025-01-11,14875
+T01999,P0421,D0024,Back Pain,Physiotherapy,Neurology,2025-08-02,22378
+T02000,P0308,D0022,Hypertension,Diagnostic Test,Pediatrics,2025-06-26,10019

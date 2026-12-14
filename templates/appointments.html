@@ -1,0 +1,567 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Appointments | Hospital Analytics</title>
+
+
+    <style>
+
+        /* =====================================================
+           GLOBAL
+        ===================================================== */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at top left,
+                    #2A0B10 0%,
+                    #080808 40%
+                ),
+                #080808;
+
+            color: #F5F1E8;
+
+            min-height: 100vh;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        header {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #24070A,
+                    #080808
+                );
+
+            color: #F5F1E8;
+
+            padding: 25px 40px;
+
+            border-bottom: 2px solid #7A1F2B;
+
+            box-shadow:
+                0 5px 25px rgba(122, 31, 43, 0.35);
+
+            transition: 0.4s ease;
+        }
+
+
+        header:hover {
+
+            box-shadow:
+                0 8px 35px rgba(165, 42, 58, 0.40);
+        }
+
+
+        header h1 {
+
+            font-size: 28px;
+
+            margin-bottom: 6px;
+
+            transition: 0.3s ease;
+        }
+
+
+        header h1:hover {
+
+            transform: translateX(5px);
+        }
+
+
+        header p {
+
+            font-size: 15px;
+
+            color: #B8B1A5;
+
+            margin-top: 5px;
+        }
+
+
+        /* =====================================================
+           MAIN CONTAINER
+        ===================================================== */
+
+        .container {
+
+            width: 90%;
+
+            max-width: 1400px;
+
+            margin: 35px auto;
+        }
+
+
+        /* =====================================================
+           BACK BUTTON
+        ===================================================== */
+
+        .back {
+
+            display: inline-block;
+
+            margin-bottom: 22px;
+
+            padding: 10px 18px;
+
+            text-decoration: none;
+
+            color: #F5F1E8;
+
+            background: #121212;
+
+            border: 1px solid #32151A;
+
+            border-radius: 8px;
+
+            transition:
+                0.3s ease;
+
+            box-shadow:
+                0 3px 10px rgba(122, 31, 43, 0.15);
+        }
+
+
+        .back:hover {
+
+            color: #C9A227;
+
+            border-color: #7A1F2B;
+
+            transform: translateX(-4px);
+
+            box-shadow:
+                0 6px 18px rgba(122, 31, 43, 0.30);
+        }
+
+
+        /* =====================================================
+           TABLE CARD
+        ===================================================== */
+
+        .table-card {
+
+            background: #121212;
+
+            border-radius: 14px;
+
+            padding: 20px;
+
+            border: 1px solid #32151A;
+
+            box-shadow:
+                0 5px 20px rgba(122, 31, 43, 0.20);
+
+            overflow-x: auto;
+
+            transition: 0.3s ease;
+        }
+
+
+        .table-card:hover {
+
+            border-color: #7A1F2B;
+
+            box-shadow:
+                0 10px 30px rgba(122, 31, 43, 0.28);
+        }
+
+
+        /* =====================================================
+           TABLE
+        ===================================================== */
+
+        table {
+
+            width: 100%;
+
+            border-collapse: collapse;
+
+            min-width: 850px;
+        }
+
+
+        /* =====================================================
+           TABLE HEADER
+        ===================================================== */
+
+        th {
+
+            padding: 15px;
+
+            text-align: left;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #4A0E16,
+                    #2A0B10
+                );
+
+            color: #F5F1E8;
+
+            font-size: 14px;
+
+            letter-spacing: 0.3px;
+
+            border-bottom:
+                2px solid #7A1F2B;
+        }
+
+
+        /* =====================================================
+           TABLE CELLS
+        ===================================================== */
+
+        td {
+
+            padding: 14px 15px;
+
+            color: #D8D3CB;
+
+            border-bottom:
+                1px solid #292020;
+
+            font-size: 14px;
+
+            transition: 0.25s ease;
+        }
+
+
+        /* =====================================================
+           TABLE ROWS
+        ===================================================== */
+
+        tbody tr {
+
+            transition: 0.25s ease;
+        }
+
+
+        tbody tr:hover {
+
+            background:
+                linear-gradient(
+                    90deg,
+                    #1C0D10,
+                    #151010
+                );
+
+            transform: scale(1.005);
+        }
+
+
+        tbody tr:hover td {
+
+            color: #F5F1E8;
+
+            border-bottom-color: #7A1F2B;
+        }
+
+
+        /* =====================================================
+           APPOINTMENT ID
+        ===================================================== */
+
+        td:first-child {
+
+            color: #C9A227;
+
+            font-weight: bold;
+        }
+
+
+        /* =====================================================
+           STATUS
+        ===================================================== */
+
+        td:nth-child(6) {
+
+            font-weight: bold;
+
+            color: #D8C58A;
+        }
+
+
+        /* =====================================================
+           REASON
+        ===================================================== */
+
+        td:last-child {
+
+            color: #B8B1A5;
+        }
+
+
+        /* =====================================================
+           SCROLLBAR
+        ===================================================== */
+
+        ::-webkit-scrollbar {
+
+            width: 9px;
+
+            height: 9px;
+        }
+
+
+        ::-webkit-scrollbar-track {
+
+            background: #080808;
+        }
+
+
+        ::-webkit-scrollbar-thumb {
+
+            background: #4A0E16;
+
+            border-radius: 10px;
+        }
+
+
+        ::-webkit-scrollbar-thumb:hover {
+
+            background: #A52A3A;
+        }
+
+
+        /* =====================================================
+           TEXT SELECTION
+        ===================================================== */
+
+        ::selection {
+
+            background: #7A1F2B;
+
+            color: #F5F1E8;
+        }
+
+
+        /* =====================================================
+           FADE IN
+        ===================================================== */
+
+        .table-card {
+
+            animation:
+                fadeUp 0.8s ease forwards;
+        }
+
+
+        @keyframes fadeUp {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(20px);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 700px) {
+
+            header {
+
+                padding: 20px;
+            }
+
+
+            header h1 {
+
+                font-size: 23px;
+            }
+
+
+            .container {
+
+                width: 94%;
+
+                margin: 25px auto;
+            }
+
+
+            .table-card {
+
+                padding: 12px;
+            }
+
+
+            th,
+            td {
+
+                padding: 12px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header>
+
+        <h1>
+            📅 Appointment Management
+        </h1>
+
+        <p>
+            Hospital Appointment & Scheduling Records
+        </p>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN
+    ===================================================== -->
+
+    <div class="container">
+
+
+        <!-- BACK BUTTON -->
+
+        <a href="/" class="back">
+            ← Back to Dashboard
+        </a>
+
+
+        <!-- =================================================
+             APPOINTMENT TABLE
+        ================================================= -->
+
+        <div class="table-card">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>
+                            Appointment ID
+                        </th>
+
+                        <th>
+                            Patient ID
+                        </th>
+
+                        <th>
+                            Doctor ID
+                        </th>
+
+                        <th>
+                            Date
+                        </th>
+
+                        <th>
+                            Time
+                        </th>
+
+                        <th>
+                            Status
+                        </th>
+
+                        <th>
+                            Reason
+                        </th>
+
+                    </tr>
+
+                </thead>
+
+
+                <tbody>
+
+                    {% for appointment in appointments %}
+
+                    <tr>
+
+                        <td>
+                            {{ appointment.appointment_id }}
+                        </td>
+
+                        <td>
+                            {{ appointment.patient_id }}
+                        </td>
+
+                        <td>
+                            {{ appointment.doctor_id }}
+                        </td>
+
+                        <td>
+                            {{ appointment.date }}
+                        </td>
+
+                        <td>
+                            {{ appointment.time }}
+                        </td>
+
+                        <td>
+                            {{ appointment.status }}
+                        </td>
+
+                        <td>
+                            {{ appointment.reason }}
+                        </td>
+
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>

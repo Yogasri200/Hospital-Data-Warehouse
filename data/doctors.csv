@@ -1,0 +1,51 @@
+doctor_id,name,specialization,department,contact,experience_years
+D0001,Dr. Ethan Sinha,Pediatrics,Pediatrics,+910489635654,21
+D0002,Dr. Anya Om,General Medicine,General Medicine,09707628524,2
+D0003,Dr. Vidhi Shukla,Pediatrics,Pediatrics,8003569452,20
+D0004,Dr. Priya Warrior,Pediatrics,Pediatrics,4524348060,16
+D0005,Dr. Arya Merchant,Cardiology,Cardiology,+910529676128,9
+D0006,Dr. Yauvani Toor,Cardiology,Cardiology,+910959345806,10
+D0007,Dr. Simon Kalita,Gynecology,Gynecology,+913163682386,13
+D0008,Dr. Andrew Dalal,Pediatrics,Pediatrics,08986517886,10
+D0009,Dr. Falguni Maharaj,Gynecology,Gynecology,0408250022,1
+D0010,Dr. Yauvani Ram,Cardiology,Cardiology,04396002635,14
+D0011,Dr. Yoshita Grover,Gynecology,Gynecology,+914355360130,25
+D0012,Dr. Krisha Sheth,Cardiology,Cardiology,05419830614,27
+D0013,Dr. Orinder Khalsa,Cardiology,Cardiology,01006267751,3
+D0014,Dr. Jai Kade,Gynecology,Gynecology,03650812127,17
+D0015,Dr. Vanya Tara,Neurology,Neurology,01835517374,18
+D0016,Dr. Charvi Boase,Cardiology,Cardiology,0745426028,15
+D0017,Dr. Bhavna Sane,Pediatrics,Pediatrics,+910547908695,20
+D0018,Dr. Shaurya Jani,Neurology,Neurology,00553778442,5
+D0019,Dr. Nisha Bir,ENT,ENT,02284884113,15
+D0020,Dr. Omisha Goyal,Dermatology,Dermatology,+918584511276,1
+D0021,Dr. Indrajit Kota,Dermatology,Dermatology,01952888968,16
+D0022,Dr. Naksh Gole,Pediatrics,Pediatrics,0501698060,20
+D0023,Dr. Gunbir Madan,ENT,ENT,4984460633,15
+D0024,Dr. Kritika Khalsa,Neurology,Neurology,0805797578,25
+D0025,Dr. Yatan Doctor,Cardiology,Cardiology,05739973278,4
+D0026,Dr. Ekanta Sharma,Pediatrics,Pediatrics,03727841641,17
+D0027,Dr. Bina Bhatnagar,Cardiology,Cardiology,+910171498957,6
+D0028,Dr. Aayush Borra,Cardiology,Cardiology,+914108522479,16
+D0029,Dr. Vyanjana Sachar,ENT,ENT,+910616983160,30
+D0030,Dr. Bhavya Rao,Gynecology,Gynecology,03376313320,5
+D0031,Dr. Ridhi Contractor,Neurology,Neurology,+910165713380,21
+D0032,Dr. Gunbir Radhakrishnan,ENT,ENT,02802350581,23
+D0033,Dr. Anika Taneja,Oncology,Oncology,7106059819,4
+D0034,Dr. Atharv Bajaj,General Medicine,General Medicine,4099480251,14
+D0035,Dr. Shravya Thaman,Pediatrics,Pediatrics,03989609682,18
+D0036,Dr. Indira Kata,Gynecology,Gynecology,7997758194,21
+D0037,Dr. Onveer Bhatia,Pediatrics,Pediatrics,05117949778,3
+D0038,Dr. Siya Uppal,Neurology,Neurology,2170265623,8
+D0039,Dr. Nakul Chad,Pediatrics,Pediatrics,7604054456,26
+D0040,Dr. Harinakshi Saran,Gastroenterology,Gastroenterology,+910288696275,7
+D0041,Dr. Vedant Khosla,Oncology,Oncology,09216940988,21
+D0042,Dr. Darsh Bandi,Orthopedics,Orthopedics,+919500751638,4
+D0043,Dr. Guneet Hegde,Gastroenterology,Gastroenterology,1719953586,24
+D0044,Dr. Gagan Deshpande,Pediatrics,Pediatrics,06799552516,7
+D0045,Dr. Yoshita Acharya,Orthopedics,Orthopedics,+910868115015,9
+D0046,Dr. Aarav Bhakta,General Medicine,General Medicine,01285091857,22
+D0047,Dr. Bina Mangal,Oncology,Oncology,0582741780,5
+D0048,Dr. Aashi Dasgupta,Orthopedics,Orthopedics,08684747588,28
+D0049,Dr. Ucchal Mallick,Neurology,Neurology,0276838374,8
+D0050,Dr. Noah Mani,Dermatology,Dermatology,03108115262,28

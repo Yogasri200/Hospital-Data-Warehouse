@@ -1,0 +1,554 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Hospital Management System</title>
+
+
+    <style>
+
+        /* =====================================================
+           GLOBAL
+        ===================================================== */
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+
+        body {
+
+            font-family: Arial, sans-serif;
+
+            background:
+                radial-gradient(
+                    circle at top left,
+                    #2A0B10 0%,
+                    #080808 40%
+                ),
+                #080808;
+
+            color: #F5F1E8;
+
+            min-height: 100vh;
+        }
+
+
+        /* =====================================================
+           HEADER
+        ===================================================== */
+
+        header {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #24070A,
+                    #080808
+                );
+
+            color: #F5F1E8;
+
+            padding: 35px 25px;
+
+            text-align: center;
+
+            border-bottom:
+                2px solid #7A1F2B;
+
+            box-shadow:
+                0 5px 25px rgba(122, 31, 43, 0.35);
+
+            transition: 0.4s ease;
+        }
+
+
+        header:hover {
+
+            box-shadow:
+                0 8px 35px rgba(165, 42, 58, 0.40);
+        }
+
+
+        header h1 {
+
+            font-size: 30px;
+
+            margin-bottom: 8px;
+
+            transition: 0.3s ease;
+        }
+
+
+        header h1:hover {
+
+            transform: translateY(-2px);
+        }
+
+
+        header p {
+
+            font-size: 16px;
+
+            color: #B8B1A5;
+
+            margin-top: 5px;
+        }
+
+
+        /* =====================================================
+           MAIN CONTAINER
+        ===================================================== */
+
+        .container {
+
+            width: 90%;
+
+            max-width: 1000px;
+
+            margin: 45px auto;
+        }
+
+
+        /* =====================================================
+           CARDS GRID
+        ===================================================== */
+
+        .cards {
+
+            display: grid;
+
+            grid-template-columns:
+                repeat(2, 1fr);
+
+            gap: 25px;
+        }
+
+
+        /* =====================================================
+           CARD
+        ===================================================== */
+
+        .card {
+
+            background:
+                linear-gradient(
+                    145deg,
+                    #151515,
+                    #0F0F0F
+                );
+
+            padding: 32px;
+
+            border-radius: 14px;
+
+            text-align: center;
+
+            border:
+                1px solid #32151A;
+
+            box-shadow:
+                0 5px 20px
+                rgba(122, 31, 43, 0.18);
+
+            transition:
+                transform 0.3s ease,
+                box-shadow 0.3s ease,
+                border-color 0.3s ease;
+        }
+
+
+        /* =====================================================
+           CARD HOVER
+        ===================================================== */
+
+        .card:hover {
+
+            transform:
+                translateY(-7px);
+
+            border-color:
+                #7A1F2B;
+
+            box-shadow:
+                0 12px 30px
+                rgba(122, 31, 43, 0.35),
+
+                0 0 18px
+                rgba(201, 162, 39, 0.06);
+        }
+
+
+        /* =====================================================
+           CARD TITLE
+        ===================================================== */
+
+        .card h2 {
+
+            margin-bottom: 12px;
+
+            color: #F5F1E8;
+
+            font-size: 21px;
+
+            transition:
+                color 0.3s ease;
+        }
+
+
+        .card:hover h2 {
+
+            color: #C9A227;
+        }
+
+
+        /* =====================================================
+           CARD DESCRIPTION
+        ===================================================== */
+
+        .card p {
+
+            color: #B8B1A5;
+
+            font-size: 14px;
+
+            line-height: 1.6;
+
+            margin-bottom: 5px;
+        }
+
+
+        /* =====================================================
+           BUTTON
+        ===================================================== */
+
+        .btn {
+
+            display: inline-block;
+
+            margin-top: 18px;
+
+            padding: 11px 22px;
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #7A1F2B,
+                    #A52A3A
+                );
+
+            color: #F5F1E8;
+
+            text-decoration: none;
+
+            border-radius: 7px;
+
+            border:
+                1px solid #A52A3A;
+
+            font-size: 14px;
+
+            font-weight: bold;
+
+            transition:
+                0.3s ease;
+
+            box-shadow:
+                0 4px 12px
+                rgba(122, 31, 43, 0.25);
+        }
+
+
+        .btn:hover {
+
+            background:
+                linear-gradient(
+                    135deg,
+                    #A52A3A,
+                    #7A1F2B
+                );
+
+            color: #FFFFFF;
+
+            transform:
+                translateY(-2px);
+
+            box-shadow:
+                0 7px 18px
+                rgba(165, 42, 58, 0.40);
+        }
+
+
+        /* =====================================================
+           GOLD ACCENT
+        ===================================================== */
+
+        .card h2::first-letter {
+
+            color: #C9A227;
+        }
+
+
+        /* =====================================================
+           SCROLLBAR
+        ===================================================== */
+
+        ::-webkit-scrollbar {
+
+            width: 9px;
+        }
+
+
+        ::-webkit-scrollbar-track {
+
+            background: #080808;
+        }
+
+
+        ::-webkit-scrollbar-thumb {
+
+            background: #4A0E16;
+
+            border-radius: 10px;
+        }
+
+
+        ::-webkit-scrollbar-thumb:hover {
+
+            background: #A52A3A;
+        }
+
+
+        /* =====================================================
+           TEXT SELECTION
+        ===================================================== */
+
+        ::selection {
+
+            background: #7A1F2B;
+
+            color: #F5F1E8;
+        }
+
+
+        /* =====================================================
+           FADE IN
+        ===================================================== */
+
+        .card {
+
+            animation:
+                fadeUp 0.8s ease forwards;
+        }
+
+
+        @keyframes fadeUp {
+
+            from {
+
+                opacity: 0;
+
+                transform:
+                    translateY(20px);
+            }
+
+            to {
+
+                opacity: 1;
+
+                transform:
+                    translateY(0);
+            }
+        }
+
+
+        /* =====================================================
+           RESPONSIVE
+        ===================================================== */
+
+        @media (max-width: 700px) {
+
+            header {
+
+                padding: 25px 20px;
+            }
+
+
+            header h1 {
+
+                font-size: 23px;
+            }
+
+
+            header p {
+
+                font-size: 14px;
+            }
+
+
+            .container {
+
+                width: 94%;
+
+                margin: 30px auto;
+            }
+
+
+            .cards {
+
+                grid-template-columns:
+                    1fr;
+            }
+
+
+            .card {
+
+                padding: 27px;
+            }
+        }
+
+    </style>
+
+</head>
+
+
+<body>
+
+
+    <!-- =====================================================
+         HEADER
+    ===================================================== -->
+
+    <header>
+
+        <h1>
+            🏥 Hospital Management System
+        </h1>
+
+        <p>
+            Patient, Doctor, Appointment & Treatment Management
+        </p>
+
+    </header>
+
+
+    <!-- =====================================================
+         MAIN CONTAINER
+    ===================================================== -->
+
+    <div class="container">
+
+
+        <!-- =================================================
+             MANAGEMENT CARDS
+        ================================================= -->
+
+        <div class="cards">
+
+
+            <!-- PATIENTS -->
+
+            <div class="card">
+
+                <h2>
+                    👤 Patients
+                </h2>
+
+                <p>
+                    Manage patient information.
+                </p>
+
+                <a
+                    href="/patients"
+                    class="btn"
+                >
+                    View Patients
+                </a>
+
+            </div>
+
+
+            <!-- DOCTORS -->
+
+            <div class="card">
+
+                <h2>
+                    👨‍⚕️ Doctors
+                </h2>
+
+                <p>
+                    Manage doctors and departments.
+                </p>
+
+                <a
+                    href="/doctors"
+                    class="btn"
+                >
+                    View Doctors
+                </a>
+
+            </div>
+
+
+            <!-- APPOINTMENTS -->
+
+            <div class="card">
+
+                <h2>
+                    📅 Appointments
+                </h2>
+
+                <p>
+                    Manage hospital appointments.
+                </p>
+
+                <a
+                    href="/appointments"
+                    class="btn"
+                >
+                    View Appointments
+                </a>
+
+            </div>
+
+
+            <!-- TREATMENTS -->
+
+            <div class="card">
+
+                <h2>
+                    💊 Treatments
+                </h2>
+
+                <p>
+                    Manage treatment records.
+                </p>
+
+                <a
+                    href="/treatments"
+                    class="btn"
+                >
+                    View Treatments
+                </a>
+
+            </div>
+
+
+        </div>
+
+    </div>
+
+
+</body>
+
+</html>
